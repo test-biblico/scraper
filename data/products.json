@@ -2435,7 +2435,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO C/ FRUTA 200gr",
-    "price": 10600.0,
+    "price": 8000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/budin-bimbo-c-fruta-200gr-p65367",
@@ -17987,7 +17987,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TURRON ARCOR 27 GR",
-    "price": 1000.0,
+    "price": 900.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/21588.png",
     "url": "https://www.supermas.com.py/turron-arcor-27-gr-p2777",
@@ -32419,7 +32419,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ACEITE MIRASOL 900 ML",
-    "price": 21250.0,
+    "price": 13600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/24817.png",
     "url": "https://www.supermas.com.py/aceite-mirasol-900-ml-p3406",
@@ -49971,7 +49971,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "GALLETITA SALADIX PIZZA SACHET 40gr",
-    "price": 1050.0,
+    "price": 2100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/16545.png",
     "url": "https://www.supermas.com.py/galletita-saladix-pizza-sachet-40gr-p1925",
@@ -50179,7 +50179,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "GALLETITA SALADIX PIZZA (CAJITA) 100gr",
-    "price": 6100.0,
+    "price": 3050.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/18233.jpg",
     "url": "https://www.supermas.com.py/galletita-saladix-pizza-cajita-100gr-p2225",
@@ -57698,6 +57698,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "CEREAL FRUTI AROS 750gr TU CEREAL",
+    "price": 19000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/cereal-fruti-aros-750gr-tu-cereal-p64581",
+    "brand": "",
+    "measure": "750 GR",
+    "category": "CEREALES",
+    "subcategory": "CEREALES",
+    "category_path": [
+      "CEREALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "CEREAL FRISGO VAINILLA 750gr TU CEREAL",
     "price": 19000.0,
     "currency": "Gs.",
@@ -57705,6 +57721,54 @@
     "url": "https://www.supermas.com.py/cereal-frisgo-vainilla-750gr-tu-cereal-p64582",
     "brand": "",
     "measure": "750 GR",
+    "category": "CEREALES",
+    "subcategory": "CEREALES",
+    "category_path": [
+      "CEREALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CEREAL FRISGO VAINILLA 150gr TU CEREAL",
+    "price": 3600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/cereal-frisgo-vainilla-150gr-tu-cereal-p64583",
+    "brand": "",
+    "measure": "150 GR",
+    "category": "CEREALES",
+    "subcategory": "CEREALES",
+    "category_path": [
+      "CEREALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CEREAL AROS 150gr TU CEREAL",
+    "price": 3600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/cereal-aros-150gr-tu-cereal-p64584",
+    "brand": "",
+    "measure": "150 GR",
+    "category": "CEREALES",
+    "subcategory": "CEREALES",
+    "category_path": [
+      "CEREALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CEREAL MEGABOL CHOCOLATE 150gr TU CEREAL",
+    "price": 3600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/cereal-megabol-chocolate-150gr-tu-cereal-p64585",
+    "brand": "",
+    "measure": "150 GR",
     "category": "CEREALES",
     "subcategory": "CEREALES",
     "category_path": [
@@ -57769,6 +57833,22 @@
     "url": "https://www.supermas.com.py/cereal-crunch-chipa-100gr-tu-cereal-p64594",
     "brand": "",
     "measure": "100 GR",
+    "category": "CEREALES",
+    "subcategory": "CEREALES",
+    "category_path": [
+      "CEREALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CEREAL MEGABOL CHOCOLATE 750gr TU CEREAL",
+    "price": 19000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/cereal-megabol-chocolate-750gr-tu-cereal-p64595",
+    "brand": "",
+    "measure": "750 GR",
     "category": "CEREALES",
     "subcategory": "CEREALES",
     "category_path": [
@@ -64713,6 +64793,22 @@
     "url": "https://www.supermas.com.py/gelatina-copalsa-220-bloom-100-gr-p14095",
     "brand": "",
     "measure": "100 GR",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ALMIDON DULCE ZAELI 500gr",
+    "price": 9700.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/105972.jpg",
+    "url": "https://www.supermas.com.py/almidon-dulce-zaeli-500gr-p15158",
+    "brand": "",
+    "measure": "500 GR",
     "category": "PREPARADO POSTRES",
     "subcategory": "PREPARADO POSTRES",
     "category_path": [
@@ -74594,22 +74690,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "LOMITO ENVASADO FRESCO FRIGOCHACO X KG",
-    "price": 118850.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/6629.png",
-    "url": "https://www.supermas.com.py/lomito-envasado-fresco-frigochaco-x-kg-p6738",
-    "brand": "",
-    "measure": "KG",
-    "category": "CARNES Y POLLOS",
-    "subcategory": "CARNES Y POLLOS",
-    "category_path": [
-      "CARNES Y POLLOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PECETO INDIVIDUAL NEULAND X KG",
     "price": 66000.0,
     "currency": "Gs.",
@@ -74631,6 +74711,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7041.png",
     "url": "https://www.supermas.com.py/asadito-especial-neuland-x-kg-p7421",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "COLITA CUADRIL PUL X KG",
+    "price": 51900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7158.png",
+    "url": "https://www.supermas.com.py/colita-cuadril-pul-x-kg-p7682",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -75458,6 +75554,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "COSTELETA DE CERDO BANDEJ X KG",
+    "price": 21500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/57756.jpg",
+    "url": "https://www.supermas.com.py/costeleta-de-cerdo-bandej-x-kg-p40909",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "COSTILLA BANDERITA BANDEJA X KG",
     "price": 43500.0,
     "currency": "Gs.",
@@ -76039,6 +76151,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/6070.png",
     "url": "https://www.supermas.com.py/pollo-super-c-m-fresco-pechugon-x-kg-p6052",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "GRAN POLLO CONGELADO PECHUGON X KG",
+    "price": 14250.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/62413.png",
+    "url": "https://www.supermas.com.py/gran-pollo-congelado-pechugon-x-kg-p6267",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -76674,6 +76802,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "GARRITAS FRESCAS KZERO KG",
+    "price": 7400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/garritas-frescas-kzero-kg-p57679",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "MOLIDA POPULAR DE POLLO KZERO KG",
     "price": 11100.0,
     "currency": "Gs.",
@@ -77129,6 +77273,22 @@
     "url": "https://www.supermas.com.py/leche-dona-angela-diet-sachet1-lt-p1292",
     "brand": "Doña Angela",
     "measure": "1 LT",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CREMA LECHE LOS COLONOS X 350  GR",
+    "price": 12100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13104.png",
+    "url": "https://www.supermas.com.py/crema-leche-los-colonos-x-350-gr-p1311",
+    "brand": "",
+    "measure": "350 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -79650,6 +79810,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "YOGHURT LA PRADERA DIET BOTELLA VAINILLA 800 ML",
+    "price": 11200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13043.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-la-pradera-diet-botella-vainilla-800-ml-p1278",
+    "brand": "La Pradera",
+    "measure": "800 ML",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "YOGHURT LA PRADERA BEBIBLE  NATURAL X 1 LT",
     "price": 10800.0,
     "currency": "Gs.",
@@ -80163,7 +80339,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "YOGHURT YOGULAC FRUTILLA 500 ML",
-    "price": 3250.0,
+    "price": 3550.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13166.png",
     "url": "https://www.supermas.com.py/yoghurt-yogulac-frutilla-500-ml-p1345",
@@ -80355,7 +80531,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BEBIDA LACTEA YOGULAC VAINILLA 1 LT",
-    "price": 6400.0,
+    "price": 6450.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13184.jpg",
     "url": "https://www.supermas.com.py/bebida-lactea-yogulac-vainilla-1-lt-p1357",
@@ -80371,7 +80547,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "YOGHURT YOGULAC VAINILLA 500 ML",
-    "price": 3250.0,
+    "price": 3400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13185.png",
     "url": "https://www.supermas.com.py/yoghurt-yogulac-vainilla-500-ml-p1358",
@@ -80579,7 +80755,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BEBIDA YOGULAC LACTOLANDA COCO 500 ML",
-    "price": 3250.0,
+    "price": 3400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13203.jpeg",
     "url": "https://www.supermas.com.py/bebida-yogulac-lactolanda-coco-500-ml-p1372",
@@ -80601,6 +80777,22 @@
     "url": "https://www.supermas.com.py/yoghurt-fruttigurt-coco-1-lt-p1373",
     "brand": "",
     "measure": "1 LT",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT FRUTTIGURT COCO 500 ML",
+    "price": 4350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13205.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-fruttigurt-coco-500-ml-p1374",
+    "brand": "",
+    "measure": "500 ML",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -80633,6 +80825,22 @@
     "url": "https://www.supermas.com.py/yoghurt-lactolanda-pote-durazno-140-gr-p1376",
     "brand": "Lactolanda",
     "measure": "140 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT LACTOLANDA DURAZNO 350  GR",
+    "price": 4300.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13209.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-lactolanda-durazno-350-gr-p1377",
+    "brand": "Lactolanda",
+    "measure": "350 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -80739,7 +80947,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BEBIDA LACTEA YOGULAC DURAZNO 1 LT",
-    "price": 6400.0,
+    "price": 6450.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13220.jpg",
     "url": "https://www.supermas.com.py/bebida-lactea-yogulac-durazno-1-lt-p1384",
@@ -80755,7 +80963,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "YOGHURT YOGULAC DURAZNO 500 ML",
-    "price": 3250.0,
+    "price": 3400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13221.jpg",
     "url": "https://www.supermas.com.py/yoghurt-yogulac-durazno-500-ml-p1385",
@@ -81159,6 +81367,38 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71111.jpg",
     "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-coco-900-gr-p7561",
+    "brand": "",
+    "measure": "900 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT BIO VITAL LIGHT CIRUELA 900  GR",
+    "price": 12100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71112.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-ciruela-900-gr-p7562",
+    "brand": "",
+    "measure": "900 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT BIO VITAL LIGHT MANZANA KIWI 900  GR",
+    "price": 12100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71113.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-manzana-kiwi-900-gr-p7563",
     "brand": "",
     "measure": "900 GR",
     "category": "LACTEOS",
@@ -82418,6 +82658,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "YOGHURT ENT FRUTILLA LOS COLONOS 140  GR",
+    "price": 2200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/97246.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-ent-frutilla-los-colonos-140-gr-p14006",
+    "brand": "",
+    "measure": "140 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "YOGHURT ENT VAINILLA LOS COLONOS 140  GR",
     "price": 2200.0,
     "currency": "Gs.",
@@ -82626,11 +82882,59 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "BEBIDA FERM 350 GR VAINILLA LOS COLONOS",
+    "price": 3500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/102810.jpg",
+    "url": "https://www.supermas.com.py/bebida-ferm-350-gr-vainilla-los-colonos-p15446",
+    "brand": "",
+    "measure": "350 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "YOGHURT DOBLE PROTEINA FRUTILLA 180GR LA FORT",
     "price": 5450.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/106955.jpg",
     "url": "https://www.supermas.com.py/yoghurt-doble-proteina-frutilla-180gr-la-fort-p16014",
+    "brand": "",
+    "measure": "180 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT DOBLE PROTEINA MANZANA 180GR LA FORT",
+    "price": 5450.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/106956.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-doble-proteina-manzana-180gr-la-fort-p16015",
+    "brand": "",
+    "measure": "180 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT DOBLE PROTEINA MANGO 180GR LA FORT",
+    "price": 5450.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/106958.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-doble-proteina-mango-180gr-la-fort-p16017",
     "brand": "",
     "measure": "180 GR",
     "category": "LACTEOS",
@@ -83063,6 +83367,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/128315.jpg",
     "url": "https://www.supermas.com.py/yoghurt-semid-s-lact-lactolanda-vainilla-900gr-p38687",
+    "brand": "Lactolanda",
+    "measure": "900 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT SEMID S/LACT LACTOLANDA COCO 900GR",
+    "price": 12100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/128316.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-semid-s-lact-lactolanda-coco-900gr-p38688",
     "brand": "Lactolanda",
     "measure": "900 GR",
     "category": "LACTEOS",
@@ -83698,6 +84018,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "YOGHURT ENTERO LACTOLANDA PACK  6x1 700GR",
+    "price": 11350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13162.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-entero-lactolanda-pack-6x1-700gr-p57673",
+    "brand": "Lactolanda",
+    "measure": "700 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "BEBIDA LACTEA YOGULAC CITRUS 140  GR",
     "price": 1500.0,
     "currency": "Gs.",
@@ -83715,7 +84051,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BEBIDA YOGULAC SACHET CITRUS 1L",
-    "price": 6400.0,
+    "price": 6750.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/146702.jpg",
     "url": "https://www.supermas.com.py/bebida-yogulac-sachet-citrus-1l-p57677",
@@ -83794,12 +84130,44 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "YOGHURT LACTOLANDA ENTERO NATURAL 350GR",
+    "price": 4300.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/148065.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-lactolanda-entero-natural-350gr-p59091",
+    "brand": "Lactolanda",
+    "measure": "350 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "YOGHURT TIPO GRIEGO JOPOI 200Gr",
     "price": 6800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/148380.jpg",
     "url": "https://www.supermas.com.py/yoghurt-tipo-griego-jopoi-200gr-p59422",
     "brand": "",
+    "measure": "200 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "YOGHURT NATURAL JOPOI 200Gr",
+    "price": 4200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/148382.jpg",
+    "url": "https://www.supermas.com.py/yoghurt-natural-jopoi-200gr-p59424",
+    "brand": "Natura",
     "measure": "200 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
@@ -84146,22 +84514,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "SER PROTEIN FRUT/ARANDAN 190GR",
-    "price": 11900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/ser-protein-frut-arandan-190gr-p61596",
-    "brand": "",
-    "measure": "190 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YOGHURT ENTERO BANANA DOÑA ANGELA SACHET 1L",
     "price": 8900.0,
     "currency": "Gs.",
@@ -84409,6 +84761,22 @@
     "url": "https://www.supermas.com.py/arroz-con-leche-dona-angela-200-gr-p1296",
     "brand": "Doña Angela",
     "measure": "200 GR",
+    "category": "LACTEOS",
+    "subcategory": "LACTEOS",
+    "category_path": [
+      "LACTEOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "POSTRE KISSI KIDS CHOCOLATE 2 X 100  GR",
+    "price": 3650.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/65055.png",
+    "url": "https://www.supermas.com.py/postre-kissi-kids-chocolate-2-x-100-gr-p6581",
+    "brand": "",
+    "measure": "100 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -106306,6 +106674,38 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "QUESO RICOTA TCHE X KG",
+    "price": 19800.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/57030.jpg",
+    "url": "https://www.supermas.com.py/queso-ricota-tche-x-kg-p16708",
+    "brand": "",
+    "measure": "KG",
+    "category": "FIAMBRERIA",
+    "subcategory": "FIAMBRERIA",
+    "category_path": [
+      "FIAMBRERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "QUESO TOFU AHUMADO TCHE X KG",
+    "price": 39600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/queso-tofu-ahumado-tche-x-kg-p16709",
+    "brand": "",
+    "measure": "KG",
+    "category": "FIAMBRERIA",
+    "subcategory": "FIAMBRERIA",
+    "category_path": [
+      "FIAMBRERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "QUESO CREMON DOBLE LA SERENISIMA X 500 KG",
     "price": 71700.0,
     "currency": "Gs.",
@@ -106616,6 +107016,22 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/queso-muzzarella-supermas-x-kg-p43448",
     "brand": "Superma",
+    "measure": "KG",
+    "category": "FIAMBRERIA",
+    "subcategory": "FIAMBRERIA",
+    "category_path": [
+      "FIAMBRERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "QUESO RICOTA LAVALLEJA X KG",
+    "price": 15900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/32679.jpg",
+    "url": "https://www.supermas.com.py/queso-ricota-lavalleja-x-kg-p45841",
+    "brand": "",
     "measure": "KG",
     "category": "FIAMBRERIA",
     "subcategory": "FIAMBRERIA",
@@ -110275,7 +110691,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BANANA KARAPE KG",
-    "price": 4950.0,
+    "price": 4400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2520.png",
     "url": "https://www.supermas.com.py/banana-karape-kg-p3511",
@@ -110467,7 +110883,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PERA CHICA X KG",
-    "price": 12400.0,
+    "price": 11400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2680.png",
     "url": "https://www.supermas.com.py/pera-chica-x-kg-p3817",
@@ -110499,7 +110915,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MANZANA VERDE X KG",
-    "price": 19400.0,
+    "price": 18300.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2710.jpg",
     "url": "https://www.supermas.com.py/manzana-verde-x-kg-p3851",
@@ -110611,7 +111027,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LOCOTE VERDE KG",
-    "price": 13300.0,
+    "price": 12600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2810.png",
     "url": "https://www.supermas.com.py/locote-verde-kg-p4047",
@@ -110627,7 +111043,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LECHUGA REPOLLADA X KG",
-    "price": 32000.0,
+    "price": 24700.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2830.jpg",
     "url": "https://www.supermas.com.py/lechuga-repollada-x-kg-p4064",
@@ -110771,7 +111187,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BERENJENA X KG",
-    "price": 7200.0,
+    "price": 7400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2970.jpg",
     "url": "https://www.supermas.com.py/berenjena-x-kg-p4331",
@@ -110819,7 +111235,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "UVA NACIONAL X KG",
-    "price": 22900.0,
+    "price": 20500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/4200.png",
     "url": "https://www.supermas.com.py/uva-nacional-x-kg-p5468",
@@ -110931,7 +111347,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PEPINO KG",
-    "price": 3950.0,
+    "price": 3500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5070.jpg",
     "url": "https://www.supermas.com.py/pepino-kg-p5849",
@@ -111267,7 +111683,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ZAPALLITO ITALIANO X KG",
-    "price": 5750.0,
+    "price": 8300.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5840.png",
     "url": "https://www.supermas.com.py/zapallito-italiano-x-kg-p5931",
@@ -111587,7 +112003,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "POROTO MANTECA CON CASCARA KG",
-    "price": 19200.0,
+    "price": 18600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99915.png",
     "url": "https://www.supermas.com.py/poroto-manteca-con-cascara-kg-p14915",
@@ -111698,6 +112114,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "SANDIA BABY X KG",
+    "price": 5600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/24261.jpg",
+    "url": "https://www.supermas.com.py/sandia-baby-x-kg-p26237",
+    "brand": "",
+    "measure": "KG",
+    "category": "FRUTAS Y VERDURAS",
+    "subcategory": "FRUTAS Y VERDURAS",
+    "category_path": [
+      "FRUTAS Y VERDURAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "CURCUMA X KG",
     "price": 54900.0,
     "currency": "Gs.",
@@ -111719,6 +112151,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/55243.jpg",
     "url": "https://www.supermas.com.py/aguacate-import-x-kg-p36022",
+    "brand": "",
+    "measure": "KG",
+    "category": "FRUTAS Y VERDURAS",
+    "subcategory": "FRUTAS Y VERDURAS",
+    "category_path": [
+      "FRUTAS Y VERDURAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ARANDANOS X KG",
+    "price": 158400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/58898.jpg",
+    "url": "https://www.supermas.com.py/arandanos-x-kg-p38612",
     "brand": "",
     "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
@@ -114002,6 +114450,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "TARTA DE JAMON Y QUESO CONG MESTIZA 230G",
+    "price": 13900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/tarta-de-jamon-y-queso-cong-mestiza-230g-p65409",
+    "brand": "",
+    "measure": "230 GR",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "EMPANADA CONG 4QUESOS MESTIZA 460GR",
     "price": 30000.0,
     "currency": "Gs.",
@@ -114025,6 +114489,38 @@
     "url": "https://www.supermas.com.py/tarta-de-cebolla-cong-mestiza-230g-p65410",
     "brand": "",
     "measure": "230 GR",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "EMPANADA CONG JAMON Y QUESO MESTIZA 460GR",
+    "price": 30000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/empanada-cong-jamon-y-queso-mestiza-460gr-p65407",
+    "brand": "",
+    "measure": "460 GR",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "EMPANADA CONG POLLO MESTIZA 460GR",
+    "price": 30000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/empanada-cong-pollo-mestiza-460gr-p65408",
+    "brand": "",
+    "measure": "460 GR",
     "category": "CONGELADOS",
     "subcategory": "CONGELADOS",
     "category_path": [
@@ -114169,6 +114665,22 @@
     "url": "https://www.supermas.com.py/aros-de-cebolla-bolsa-1-5kg-p60499",
     "brand": "",
     "measure": "1,5 KG",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TARTA DE CHOCLO CONG MESTIZA 230G",
+    "price": 13900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/tarta-de-choclo-cong-mestiza-230g-p65411",
+    "brand": "",
+    "measure": "230 GR",
     "category": "CONGELADOS",
     "subcategory": "CONGELADOS",
     "category_path": [
@@ -115074,6 +115586,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "HAMBURGUESAS SO'O CONCEPCION X 6 UNIDADES",
+    "price": 9300.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96206.png",
+    "url": "https://www.supermas.com.py/hamburguesas-so-o-concepcion-x-6-unidades-p13712",
+    "brand": "",
+    "measure": "",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "HAMBURGUESAS PREMIUM X 12 UNIDADES",
     "price": 51850.0,
     "currency": "Gs.",
@@ -115369,6 +115897,22 @@
     "url": "https://www.supermas.com.py/hamb-chorti-carne-x-48un-p53086",
     "brand": "",
     "measure": "48 UN",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "HAMBURGUESA TILAPIA 3UNID OCHO FUENTES",
+    "price": 13050.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/hamburguesa-tilapia-3unid-ocho-fuentes-p56352",
+    "brand": "",
+    "measure": "3 UN",
     "category": "CONGELADOS",
     "subcategory": "CONGELADOS",
     "category_path": [
@@ -121250,6 +121794,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "HARINA DE MAIZ PRIMERA KG",
+    "price": 5500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2490.jpg",
+    "url": "https://www.supermas.com.py/harina-de-maiz-primera-kg-p3410",
+    "brand": "",
+    "measure": "KG",
+    "category": "OTROS ALIMENTOS",
+    "subcategory": "OTROS ALIMENTOS",
+    "category_path": [
+      "OTROS ALIMENTOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "GRASA CERDO MUTTI KG",
     "price": 28150.0,
     "currency": "Gs.",
@@ -121427,7 +121987,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "CREMA VEGETAL DELICATA 250  GR",
-    "price": 5300.0,
+    "price": 4350.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13315.png",
     "url": "https://www.supermas.com.py/crema-vegetal-delicata-250-gr-p1404",
@@ -171059,7 +171619,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "INSECTICIDA MATATODO ORGANICO MATIRIS 400 ML",
-    "price": 27400.0,
+    "price": 29200.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/95893.jpg",
     "url": "https://www.supermas.com.py/insecticida-matatodo-organico-matiris-400-ml-p13533",
@@ -181219,7 +181779,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DESENGRASANTE ACTIVO 100 500ml LIMON",
-    "price": 7100.0,
+    "price": 5850.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/136224.jpg",
     "url": "https://www.supermas.com.py/desengrasante-activo-100-500ml-limon-p46942",
@@ -181235,7 +181795,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DESENGRASANTE ACTIVO 100 500ml NEUTRO",
-    "price": 7100.0,
+    "price": 5850.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/136225.jpg",
     "url": "https://www.supermas.com.py/desengrasante-activo-100-500ml-neutro-p46943",
@@ -181251,7 +181811,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DETERG.ACTIVO 100 LIMON 950ml",
-    "price": 9450.0,
+    "price": 7750.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/136226.jpg",
     "url": "https://www.supermas.com.py/detergactivo-100-limon-950ml-p46944",
@@ -181347,7 +181907,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ANTIGRASA ACTIVO 100 750ml NEUTRO",
-    "price": 10500.0,
+    "price": 8600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/antigrasa-activo-100-750ml-neutro-p47524",
@@ -181363,7 +181923,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ANTIGRASA ACTIVO 100 750ml LIMON",
-    "price": 10500.0,
+    "price": 8600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/136789.jpg",
     "url": "https://www.supermas.com.py/antigrasa-activo-100-750ml-limon-p47526",
@@ -188003,7 +188563,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "JABON PAN P/ROPA PORA 180gr",
-    "price": 2450.0,
+    "price": 2050.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/122158.jpg",
     "url": "https://www.supermas.com.py/jabon-pan-p-ropa-pora-180gr-p32052",
@@ -188883,7 +189443,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "JABON PORA EN BARRA 5 x 180gr",
-    "price": 11350.0,
+    "price": 8750.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/jabon-pora-en-barra-5-x-180gr-p44405",
@@ -191043,7 +191603,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DESOD.AMBIENTE PINO LECHE CHICLE 950 ML",
-    "price": 9600.0,
+    "price": 8400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/27031_resultado.jpg",
     "url": "https://www.supermas.com.py/desodambiente-pino-leche-chicle-950-ml-p3846",
@@ -192387,7 +192947,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DESODORANTE PINO LECHE PRIMAVERA 950 ML",
-    "price": 8400.0,
+    "price": 9600.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/desodorante-pino-leche-primavera-950-ml-p7765",
@@ -192899,7 +193459,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "DESODORANTE PINO LECHE BRISA LAVANDA 950 CC",
-    "price": 8950.0,
+    "price": 10200.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/82390_resultado.jpg",
     "url": "https://www.supermas.com.py/desodorante-pino-leche-brisa-lavanda-950-cc-p9812",
@@ -195203,7 +195763,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIA SUPERFICIES LAVANDA,900 ML.",
-    "price": 9500.0,
+    "price": 6800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117334.jpg",
     "url": "https://www.supermas.com.py/limpia-superficies-lavanda-900-ml-p27038",
@@ -195219,7 +195779,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIA SUPERFICIES CAMPOS ALG.900ml",
-    "price": 9500.0,
+    "price": 6800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117335.jpg",
     "url": "https://www.supermas.com.py/limpia-superficies-campos-alg900ml-p27039",
@@ -195235,7 +195795,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIA SUPERFICIES  BRISAS DEL BOSQUE, 12/ 900 ML.",
-    "price": 9500.0,
+    "price": 6800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117336.jpg",
     "url": "https://www.supermas.com.py/limpia-superficies-brisas-del-bosque-12-900-ml-p27040",
@@ -195251,7 +195811,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIA SUPERFICIES,FLORES DEL JARDIN 900 ML",
-    "price": 9500.0,
+    "price": 6800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117337.jpg",
     "url": "https://www.supermas.com.py/limpia-superficies-flores-del-jardin-900-ml-p27041",
@@ -281025,6 +281585,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "WAFFER BAUDUCCO CHOCOLATE PAQUETE 140GR",
+    "price": 5850.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0214918_500.jpeg",
+    "url": "https://www.stock.com.py/products/35592-waffer-bauducco-chocolate-paq-140gr.aspx",
+    "brand": "",
+    "measure": "140 GR",
+    "category": "galletitas",
+    "subcategory": "Galletitas",
+    "category_path": [
+      "galletitas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "MAZZEI WAFER OBLEA CON RELLENO SABOR CHOCOLATE 80 GR",
     "price": 3500.0,
     "currency": "Gs.",
@@ -281745,22 +282321,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "GALLETITA RELL C/CHOCO 125GR RICHESTER",
-    "price": 3600.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0201219_500.jpeg",
-    "url": "https://www.stock.com.py/products/318161-galletita-rell-cchoco-125gr-richester.aspx",
-    "brand": "",
-    "measure": "125 GR",
-    "category": "galletitas",
-    "subcategory": "Galletitas",
-    "category_path": [
-      "galletitas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "GALLETITAS 7 SEMILLAS HOGAREN?AS 189GR",
     "price": 8000.0,
     "currency": "Gs.",
@@ -282088,6 +282648,22 @@
     "url": "https://www.stock.com.py/products/304470-cookies-con-chocolates-confitados-mazzei-100gr.aspx",
     "brand": "Ok",
     "measure": "100 GR",
+    "category": "galletitas",
+    "subcategory": "Galletitas",
+    "category_path": [
+      "galletitas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "GALLETITA ANILLOS DE COCO BIANCA 280GR",
+    "price": 5300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0195057_500.jpeg",
+    "url": "https://www.stock.com.py/products/306204-galletita-anillos-de-coco-bianca-280gr.aspx",
+    "brand": "Bianca",
+    "measure": "280 GR",
     "category": "galletitas",
     "subcategory": "Galletitas",
     "category_path": [
@@ -282760,6 +283336,22 @@
     "url": "https://www.stock.com.py/products/8089-80-gr.aspx",
     "brand": "",
     "measure": "80 GR",
+    "category": "galletitas",
+    "subcategory": "Galletitas",
+    "category_path": [
+      "galletitas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "GALLETITA RELLENA SAB/FRUTILLA TORTUGUITA 43GR PAQ",
+    "price": 1500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0178654_500.jpeg",
+    "url": "https://www.stock.com.py/products/292913-galletita-rellena-sabfrutilla-tortuguita-43gr-paq.aspx",
+    "brand": "",
+    "measure": "43 GR",
     "category": "galletitas",
     "subcategory": "Galletitas",
     "category_path": [
@@ -284797,23 +285389,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "HARINA SOL BLANCA LEUDANTE x 10",
-    "price": 7500.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0153063_500.jpeg",
-    "url": "https://www.stock.com.py/products/16379-harina-sol-blanca-leudante.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "harinas",
-    "subcategory": "almidon",
-    "category_path": [
-      "harinas",
-      "almidon"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "HARINA SOL BLANCA 0000 X 1KG x 10",
     "price": 5400.0,
     "currency": "Gs.",
@@ -285091,6 +285666,23 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0214564_500.jpeg",
     "url": "https://www.stock.com.py/products/302254-poroto-rojo-tiva-350-gr.aspx",
+    "brand": "",
+    "measure": "350 GR",
+    "category": "legumbres",
+    "subcategory": "secas",
+    "category_path": [
+      "legumbres",
+      "secas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "LENTEJA TIVA 350 GR",
+    "price": 15350.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0214517_500.jpeg",
+    "url": "https://www.stock.com.py/products/313613-lenteja-tiva-350-gr.aspx",
     "brand": "",
     "measure": "350 GR",
     "category": "legumbres",
@@ -287999,11 +288591,45 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "POLVO PARA BIZCOCHUELO SABOR NARANJA BIANCA 400GR",
+    "price": 8900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0188449_500.jpeg",
+    "url": "https://www.stock.com.py/products/299509-polvo-para-bizcochuelo-sabor-naranja-bianca-400gr.aspx",
+    "brand": "Bianca",
+    "measure": "400 GR",
+    "category": "reposteria",
+    "subcategory": "pasteleria",
+    "category_path": [
+      "reposteria",
+      "pasteleria"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "POLVO PARA BIZCOCHUELO SABOR CHOCOLATE BIANCA 400GR",
     "price": 8900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0188447_500.jpeg",
     "url": "https://www.stock.com.py/products/299530-polvo-para-bizcochuelo-sabor-chocolate-bianca-400gr.aspx",
+    "brand": "Bianca",
+    "measure": "400 GR",
+    "category": "reposteria",
+    "subcategory": "pasteleria",
+    "category_path": [
+      "reposteria",
+      "pasteleria"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "POLVO PARA BIZCOCHUELO SABOR VAINILLA BIANCA 400GR",
+    "price": 8900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0188445_500.jpeg",
+    "url": "https://www.stock.com.py/products/299506-polvo-para-bizcochuelo-sabor-vainilla-bianca-400gr.aspx",
     "brand": "Bianca",
     "measure": "400 GR",
     "category": "reposteria",
@@ -288040,6 +288666,23 @@
     "url": "https://www.stock.com.py/products/281788-mezcla-de-frutos-secos-zyma-150gr.aspx",
     "brand": "",
     "measure": "150 GR",
+    "category": "reposteria",
+    "subcategory": "pasteleria",
+    "category_path": [
+      "reposteria",
+      "pasteleria"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "FRUTAS DESECADAS CIRUELA SIN CAROZO ZYMA 250GR",
+    "price": 25750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0187794_500.jpeg",
+    "url": "https://www.stock.com.py/products/280676-frutas-desecadas-ciruela-sin-carozo-zyma-250gr.aspx",
+    "brand": "",
+    "measure": "250 GR",
     "category": "reposteria",
     "subcategory": "pasteleria",
     "category_path": [
@@ -291055,6 +291698,23 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "Duraznos en almíbar BIANCA 820 gr.",
+    "price": 14900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0216467_500.jpeg",
+    "url": "https://www.stock.com.py/products/6927-durazno-bianca-x-820-gr.aspx",
+    "brand": "Bianca",
+    "measure": "820 GR",
+    "category": "frutas",
+    "subcategory": "enlatadas",
+    "category_path": [
+      "frutas",
+      "enlatadas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "COCTEL DE FRUTAS NORTE 820GR",
     "price": 19000.0,
     "currency": "Gs.",
@@ -291146,23 +291806,6 @@
     "image": "https://www.stock.com.py/images/thumbs/0178355_500.jpeg",
     "url": "https://www.stock.com.py/products/369-durazno-arcor-amarillo-mitades-820-gr.aspx",
     "brand": "",
-    "measure": "820 GR",
-    "category": "frutas",
-    "subcategory": "enlatadas",
-    "category_path": [
-      "frutas",
-      "enlatadas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "DURAZNOS 820GR PRIMICIA LATA",
-    "price": 14850.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0162495_500.jpeg",
-    "url": "https://www.stock.com.py/products/227996-duraznos-820gr-primicia-lata.aspx",
-    "brand": "Primicia",
     "measure": "820 GR",
     "category": "frutas",
     "subcategory": "enlatadas",
@@ -293359,22 +294002,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "FINI GOMITAS DENTADURAS 80 GR",
-    "price": 6850.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0204668_500.jpeg",
-    "url": "https://www.stock.com.py/products/305087-fini-gomitas-dentaduras-80-gr.aspx",
-    "brand": "",
-    "measure": "80 GR",
-    "category": "carameloschicles",
-    "subcategory": "Caramelos/Chicles",
-    "category_path": [
-      "carameloschicles"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "FINI GOMITAS BANANITOS 80 GR",
     "price": 6850.0,
     "currency": "Gs.",
@@ -293647,6 +294274,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "MALVAVISCO FINI CAMPING 80 GR",
+    "price": 7900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0181814_500.jpeg",
+    "url": "https://www.stock.com.py/products/290271-malvavisco-fini-camping-80-gr.aspx",
+    "brand": "",
+    "measure": "80 GR",
+    "category": "carameloschicles",
+    "subcategory": "Caramelos/Chicles",
+    "category_path": [
+      "carameloschicles"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "CARAMELO MENTHOL 28 GR HALLS PLAS",
     "price": 2650.0,
     "currency": "Gs.",
@@ -293684,6 +294327,22 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0181203_500.jpeg",
     "url": "https://www.stock.com.py/products/283941-caramelo-frutilla-28gr-halls-plas.aspx",
+    "brand": "",
+    "measure": "28 GR",
+    "category": "carameloschicles",
+    "subcategory": "Caramelos/Chicles",
+    "category_path": [
+      "carameloschicles"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CARAMELOS HALLS SABOR SANDIA 28GR PLAS",
+    "price": 2650.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0181202_500.jpeg",
+    "url": "https://www.stock.com.py/products/284585-caramelos-halls-sabor-sandia-28gr-plas.aspx",
     "brand": "",
     "measure": "28 GR",
     "category": "carameloschicles",
@@ -293983,11 +294642,43 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "CARAMELO \"F.GOULOSEIMAS\" GUSANOS 100 GR",
+    "price": 6850.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0177895_500.jpeg",
+    "url": "https://www.stock.com.py/products/174886-caramelo-fgouloseimas-gusanos-100-gr.aspx",
+    "brand": "",
+    "measure": "100 GR",
+    "category": "carameloschicles",
+    "subcategory": "Caramelos/Chicles",
+    "category_path": [
+      "carameloschicles"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "CARAMELO \"F.GOULOSEIMAS\" OSO BRILLO 100G",
     "price": 6850.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0177894_500.jpeg",
     "url": "https://www.stock.com.py/products/174885-caramelo-fgouloseimas-oso-brillo-100g.aspx",
+    "brand": "",
+    "measure": "100 GR",
+    "category": "carameloschicles",
+    "subcategory": "Caramelos/Chicles",
+    "category_path": [
+      "carameloschicles"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CARAMELO \"F.GOULOSEIMAS\" DENTADURA 100GR",
+    "price": 6850.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0177893_500.jpeg",
+    "url": "https://www.stock.com.py/products/174879-caramelo-fgouloseimas-dentadura-100gr.aspx",
     "brand": "",
     "measure": "100 GR",
     "category": "carameloschicles",
@@ -294159,22 +294850,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "CARAMELO DORI HUEVITOS COLORIDOS 100GR",
-    "price": 6100.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0166261_500.jpeg",
-    "url": "https://www.stock.com.py/products/78574-caramelo-dori-huevitos-coloridos-100gr.aspx",
-    "brand": "",
-    "measure": "100 GR",
-    "category": "carameloschicles",
-    "subcategory": "Caramelos/Chicles",
-    "category_path": [
-      "carameloschicles"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "CARAMELO DORI GOMETS GUSANOS DE FRUTAS 100GR",
     "price": 4950.0,
     "currency": "Gs.",
@@ -294230,22 +294905,6 @@
     "url": "https://www.stock.com.py/products/5863-telamenta.aspx",
     "brand": "",
     "measure": "",
-    "category": "carameloschicles",
-    "subcategory": "Caramelos/Chicles",
-    "category_path": [
-      "carameloschicles"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "CHICLES TRIDENT PAQUETE 1 UN MORAN",
-    "price": 2750.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0154975_500.jpeg",
-    "url": "https://www.stock.com.py/products/5664-go.aspx",
-    "brand": "",
-    "measure": "1 UN",
     "category": "carameloschicles",
     "subcategory": "Caramelos/Chicles",
     "category_path": [
@@ -299503,6 +300162,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "ENELDO TÉ GUARANI 20GR",
+    "price": 2600.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0196150_500.jpeg",
+    "url": "https://www.stock.com.py/products/284386-eneldo-te-guarani-20gr.aspx",
+    "brand": "",
+    "measure": "20 GR",
+    "category": "te",
+    "subcategory": "Té",
+    "category_path": [
+      "te"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "AJENJO TÉ GUARANI 20GR",
     "price": 3500.0,
     "currency": "Gs.",
@@ -299615,6 +300290,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "ANIS ESTRELLADO TÉ GUARANI 20GR",
+    "price": 7100.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0196138_500.jpeg",
+    "url": "https://www.stock.com.py/products/284383-anis-estrellado-te-guarani-20gr.aspx",
+    "brand": "",
+    "measure": "20 GR",
+    "category": "te",
+    "subcategory": "Té",
+    "category_path": [
+      "te"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "ANIS TÉ GUARANI 50GR",
     "price": 7100.0,
     "currency": "Gs.",
@@ -299684,6 +300375,22 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0196105_500.jpeg",
     "url": "https://www.stock.com.py/products/120010-te-de-manzanilla-te-guarani-10unid.aspx",
+    "brand": "",
+    "measure": "10 UN",
+    "category": "te",
+    "subcategory": "Té",
+    "category_path": [
+      "te"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TÉ BOLDO TÉ GUARANI 10UNID",
+    "price": 5300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0196103_500.jpeg",
+    "url": "https://www.stock.com.py/products/120797-te-boldo-te-guarani-10unid.aspx",
     "brand": "",
     "measure": "10 UN",
     "category": "te",
@@ -301279,6 +301986,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "TE FRUTOS ROJOS 20GR HINDU S/E",
+    "price": 18700.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0166528_500.jpeg",
+    "url": "https://www.stock.com.py/products/244682-te-frutos-rojos-20gr-hindu-se.aspx",
+    "brand": "",
+    "measure": "20 GR",
+    "category": "te",
+    "subcategory": "Té",
+    "category_path": [
+      "te"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "TE VERDE SABOR PIÑA 13 GR HINDU CJA",
     "price": 10700.0,
     "currency": "Gs.",
@@ -302838,6 +303561,22 @@
     "url": "https://www.stock.com.py/products/259785-yerba-mate-compuesta-con-anis-kurupi-500gr.aspx",
     "brand": "",
     "measure": "500 GR",
+    "category": "yerba",
+    "subcategory": "Yerba",
+    "category_path": [
+      "yerba"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "YERBA KURUPI ENERGIZANTE 250GR",
+    "price": 7550.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0214888_500.jpeg",
+    "url": "https://www.stock.com.py/products/17799-yerba-kurupi-energizante-250gr.aspx",
+    "brand": "",
+    "measure": "250 GR",
     "category": "yerba",
     "subcategory": "Yerba",
     "category_path": [
@@ -305407,22 +306146,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "YERBA MATE CAMPESINO CLASSIC DE 1000 GRAMOS",
-    "price": 16500.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0168154_500.jpeg",
-    "url": "https://www.stock.com.py/products/12456-yerba-campesino-paq-1000-gr.aspx",
-    "brand": "Campesino",
-    "measure": "",
-    "category": "yerba",
-    "subcategory": "Yerba",
-    "category_path": [
-      "yerba"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "COCIDO ARTESANAL 150GR DULCESAR BSA",
     "price": 6600.0,
     "currency": "Gs.",
@@ -306462,6 +307185,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "YES YES PAQUETE 70 GR QUESO",
+    "price": 2000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0174103_500.jpeg",
+    "url": "https://www.stock.com.py/products/1582-yes-yes-paq-70-gr-queso.aspx",
+    "brand": "",
+    "measure": "70 GR",
+    "category": "almacen",
+    "subcategory": "bocaditos",
+    "category_path": [
+      "almacen",
+      "alimentos",
+      "secos",
+      "bocaditos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "GALLETITAS SALADAS MINI FISH 350GR GULLON POT",
     "price": 22900.0,
     "currency": "Gs.",
@@ -306469,6 +307211,25 @@
     "url": "https://www.stock.com.py/products/272465-galletitas-saladas-mini-fish-350gr-gullon-pot.aspx",
     "brand": "",
     "measure": "350 GR",
+    "category": "almacen",
+    "subcategory": "bocaditos",
+    "category_path": [
+      "almacen",
+      "alimentos",
+      "secos",
+      "bocaditos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "YES YES DE QUESO PAQUETE 150 GR SN",
+    "price": 4000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0158004_500.jpeg",
+    "url": "https://www.stock.com.py/products/2443-yes-yes-de-queso-paq-150-gr.aspx",
+    "brand": "",
+    "measure": "150 GR",
     "category": "almacen",
     "subcategory": "bocaditos",
     "category_path": [
@@ -306792,6 +307553,25 @@
     "url": "https://www.stock.com.py/products/300714-castanas-de-caju-con-sal-nutrinuts-100gr.aspx",
     "brand": "",
     "measure": "100 GR",
+    "category": "almacen",
+    "subcategory": "encurtidos",
+    "category_path": [
+      "almacen",
+      "encurtido",
+      "otros",
+      "encurtidos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SNACK YES YES QUESO 25GR",
+    "price": 800.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0191828_500.jpeg",
+    "url": "https://www.stock.com.py/products/6943-snack-yes-yes-queso-25-gr.aspx",
+    "brand": "",
+    "measure": "25 GR",
     "category": "almacen",
     "subcategory": "encurtidos",
     "category_path": [
@@ -309009,6 +309789,46 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "BOMBILLA ALPACA BLANCA 19CM P3000 GARIBALDI BLIS",
+    "price": 12000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/278105-bombilla-alpaca-blanca-19cm-p3000-garibaldi-blis.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "no",
+    "subcategory": "tereremate",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "aire",
+      "libre",
+      "tereremate"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "BOMBILLA LISA NEGRO GARIBALDI 1UN BLIS",
+    "price": 7900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/279042-bombilla-lisa-negro-garibaldi-1un-blis.aspx",
+    "brand": "",
+    "measure": "1 UN",
+    "category": "no",
+    "subcategory": "tereremate",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "aire",
+      "libre",
+      "tereremate"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "BOMBILLA D/ ACERO INOX. LARGA ROSE GOLD SUPERUTIL BLIS",
     "price": 27700.0,
     "currency": "Gs.",
@@ -309196,46 +310016,6 @@
     "url": "https://www.stock.com.py/products/278098-bombilla-alpaca-blanca-16cm-p8000-garibaldi-blis.aspx",
     "brand": "",
     "measure": "",
-    "category": "no",
-    "subcategory": "tereremate",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "aire",
-      "libre",
-      "tereremate"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "BOMBILLA ALPACA BLANCA 19CM P3000 GARIBALDI BLIS",
-    "price": 12000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/278105-bombilla-alpaca-blanca-19cm-p3000-garibaldi-blis.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "no",
-    "subcategory": "tereremate",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "aire",
-      "libre",
-      "tereremate"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "BOMBILLA LISA NEGRO GARIBALDI 1UN BLIS",
-    "price": 7900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279042-bombilla-lisa-negro-garibaldi-1un-blis.aspx",
-    "brand": "",
-    "measure": "1 UN",
     "category": "no",
     "subcategory": "tereremate",
     "category_path": [
@@ -310890,11 +311670,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PLATO HONDO GOURMET FLINT RIGOLLEAU S/E 62301",
+    "name": "PLATO PLAYO GOURMET FLINT RIGOLLEAU S/E 62300",
     "price": 7250.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/255216-plato-hondo-gourmet-flint-rigolleau-se-62301.aspx",
+    "url": "https://www.stock.com.py/products/255226-plato-playo-gourmet-flint-rigolleau-se-62300.aspx",
     "brand": "",
     "measure": "",
     "category": "bazar",
@@ -310908,11 +311688,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PLATO PLAYO GOURMET FLINT RIGOLLEAU S/E 62300",
+    "name": "PLATO HONDO GOURMET FLINT RIGOLLEAU S/E 62301",
     "price": 7250.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/255226-plato-playo-gourmet-flint-rigolleau-se-62300.aspx",
+    "url": "https://www.stock.com.py/products/255216-plato-hondo-gourmet-flint-rigolleau-se-62301.aspx",
     "brand": "",
     "measure": "",
     "category": "bazar",
@@ -311610,24 +312390,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "CUCHILLO P/COCINA MANGO PLASTICO DAYO 10 REF PU323",
-    "price": 19900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/281945-cuchillo-pcocina-mango-plastico-dayo-10-ref-pu323.aspx",
-    "brand": "Dayo",
-    "measure": "",
-    "category": "bazar",
-    "subcategory": "cubiertos",
-    "category_path": [
-      "bazar",
-      "cocina",
-      "cubiertos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "CUCHARA D/MESA NEW COLOR NEGRO X UN TRAMONTINA S/E",
     "price": 3600.0,
     "currency": "Gs.",
@@ -311653,6 +312415,24 @@
     "url": "https://www.stock.com.py/products/316746-tenedor-tramontina-ipnema-azul-x-un.aspx",
     "brand": "",
     "measure": "UN",
+    "category": "bazar",
+    "subcategory": "cubiertos",
+    "category_path": [
+      "bazar",
+      "cocina",
+      "cubiertos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CUCHILLO P/COCINA MANGO PLASTICO DAYO 10 REF PU323",
+    "price": 19900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/281945-cuchillo-pcocina-mango-plastico-dayo-10-ref-pu323.aspx",
+    "brand": "Dayo",
+    "measure": "",
     "category": "bazar",
     "subcategory": "cubiertos",
     "category_path": [
@@ -312402,12 +313182,30 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "CUCHARA P/ESPAGUETTI SAN REMO REF SR587",
-    "price": 5900.0,
+    "name": "ABRIDOR S/E DAYO REF OP0015",
+    "price": 9900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/309000-cuchara-pespaguetti-san-remo-ref-sr587.aspx",
-    "brand": "",
+    "url": "https://www.stock.com.py/products/276272-abridor-se-dayo-ref-op0015.aspx",
+    "brand": "Dayo",
+    "measure": "",
+    "category": "bazar",
+    "subcategory": "utensilios",
+    "category_path": [
+      "bazar",
+      "cocina",
+      "utensilios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "MARTILLO P/CARNE INOX S/E DAYO REF KG1601",
+    "price": 25500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/276257-martillo-pcarne-inox-se-dayo-ref-kg1601.aspx",
+    "brand": "Dayo",
     "measure": "",
     "category": "bazar",
     "subcategory": "utensilios",
@@ -312438,12 +313236,12 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "MARTILLO P/CARNE INOX S/E DAYO REF KG1601",
-    "price": 25500.0,
+    "name": "CUCHARA P/ESPAGUETTI SAN REMO REF SR587",
+    "price": 5900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/276257-martillo-pcarne-inox-se-dayo-ref-kg1601.aspx",
-    "brand": "Dayo",
+    "url": "https://www.stock.com.py/products/309000-cuchara-pespaguetti-san-remo-ref-sr587.aspx",
+    "brand": "",
     "measure": "",
     "category": "bazar",
     "subcategory": "utensilios",
@@ -312564,24 +313362,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "ABRIDOR S/E DAYO REF OP0015",
-    "price": 9900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/276272-abridor-se-dayo-ref-op0015.aspx",
-    "brand": "Dayo",
-    "measure": "",
-    "category": "bazar",
-    "subcategory": "utensilios",
-    "category_path": [
-      "bazar",
-      "cocina",
-      "utensilios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "VELA SUPER PAPA 1 UN ARGOS",
     "price": 34700.0,
     "currency": "Gs.",
@@ -312649,26 +313429,6 @@
     "url": "https://www.stock.com.py/products/282058-vela-bengala-2-uni-corinter-blis.aspx",
     "brand": "",
     "measure": "",
-    "category": "no",
-    "subcategory": "decoracion",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "cotillon",
-      "decoracion"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "VELA  AZUL BLISTER 1 UNID. CORINTER",
-    "price": 7250.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0212719_500.png",
-    "url": "https://www.stock.com.py/products/312916-vela-azul-blister-1-unid-corinter.aspx",
-    "brand": "",
-    "measure": "1 UN",
     "category": "no",
     "subcategory": "decoracion",
     "category_path": [
@@ -315142,6 +315902,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "JUG. FUSCA GORDO 8 UNID. CORINTER",
+    "price": 7650.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/314548-jug-fusca-gordo-8-unid-corinter.aspx",
+    "brand": "",
+    "measure": "8 UN",
+    "category": "no",
+    "subcategory": "decoracion",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "cotillon",
+      "decoracion"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "VELA MINNIE 1 UN ARGOS",
     "price": 18800.0,
     "currency": "Gs.",
@@ -315262,26 +316042,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "JUG. FUSCA GORDO 8 UNID. CORINTER",
-    "price": 7650.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/314548-jug-fusca-gordo-8-unid-corinter.aspx",
-    "brand": "",
-    "measure": "8 UN",
-    "category": "no",
-    "subcategory": "decoracion",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "cotillon",
-      "decoracion"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "GLOBO Nº 7 ROJO 50UND ARGOS PLA",
     "price": 21900.0,
     "currency": "Gs.",
@@ -315309,6 +316069,26 @@
     "url": "https://www.stock.com.py/products/145050-vela-pcumpleanos-primarias-n-9-argos-bli.aspx",
     "brand": "",
     "measure": "",
+    "category": "no",
+    "subcategory": "decoracion",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "cotillon",
+      "decoracion"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "GLOBO PRO PARTY AZUL 9\" CORINTER 25 UN",
+    "price": 15350.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/323513-globo-pro-party-azul-9-corinter-25-un.aspx",
+    "brand": "",
+    "measure": "25 UN",
     "category": "no",
     "subcategory": "decoracion",
     "category_path": [
@@ -315402,46 +316182,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VELA PALITO ROSA BLISTER 10 UND CORINTER",
-    "price": 7050.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/314525-vela-palito-rosa-blister-10-und-corinter.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "decoracion",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "cotillon",
-      "decoracion"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "GLOBO PRO PARTY AZUL 9\" CORINTER 25 UN",
-    "price": 15350.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/323513-globo-pro-party-azul-9-corinter-25-un.aspx",
-    "brand": "",
-    "measure": "25 UN",
-    "category": "no",
-    "subcategory": "decoracion",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "cotillon",
-      "decoracion"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "PIÑATA MAXI ROSA 350X1UN PIC PIC BLIS",
     "price": 22600.0,
     "currency": "Gs.",
@@ -315469,6 +316209,26 @@
     "url": "https://www.stock.com.py/products/285796-vela-cuernos-de-unicornio-4-un-argos.aspx",
     "brand": "",
     "measure": "4 UN",
+    "category": "no",
+    "subcategory": "decoracion",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "cotillon",
+      "decoracion"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "VELA PALITO ROSA BLISTER 10 UND CORINTER",
+    "price": 7050.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/314525-vela-palito-rosa-blister-10-und-corinter.aspx",
+    "brand": "",
+    "measure": "10 UN",
     "category": "no",
     "subcategory": "decoracion",
     "category_path": [
@@ -315662,6 +316422,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "JUG. MINI FORMULA UNO 8 UNID.",
+    "price": 8000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/314547-jug-mini-formula-uno-8-unid.aspx",
+    "brand": "",
+    "measure": "8 UN",
+    "category": "no",
+    "subcategory": "decoracion",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "cotillon",
+      "decoracion"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "GLOBOS 5UN DAYO REF.ATS-23011",
     "price": 6400.0,
     "currency": "Gs.",
@@ -315689,26 +316469,6 @@
     "url": "https://www.stock.com.py/products/302356-vela-pcump-n-0-dayo-ref-gl2120.aspx",
     "brand": "Dayo",
     "measure": "",
-    "category": "no",
-    "subcategory": "decoracion",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "cotillon",
-      "decoracion"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "JUG. MINI FORMULA UNO 8 UNID.",
-    "price": 8000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/314547-jug-mini-formula-uno-8-unid.aspx",
-    "brand": "",
-    "measure": "8 UN",
     "category": "no",
     "subcategory": "decoracion",
     "category_path": [
@@ -318159,11 +318919,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "SOPORTE P/GLOBOS 10 UN CELESTE CORINTER BLIS",
+    "name": "SOPORTE P/GLOBOS 10 UN ROSA CORINTER BLIS",
     "price": 7150.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279594-soporte-pglobos-10-un-celeste-corinter-blis.aspx",
+    "url": "https://www.stock.com.py/products/279589-soporte-pglobos-10-un-rosa-corinter-blis.aspx",
     "brand": "",
     "measure": "10 UN",
     "category": "no",
@@ -318179,13 +318939,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "TENEDORCITO CORINTER ROSADO X 25UN",
+    "name": "PLATO CELESTE 15 CM 10 UNID. CORINTER",
     "price": 3900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/37214-tenedorcito-corinter-rosado-x-25un.aspx",
+    "url": "https://www.stock.com.py/products/288566-plato-celeste-15-cm-10-unid-corinter.aspx",
     "brand": "",
-    "measure": "25 UN",
+    "measure": "10 UN",
     "category": "no",
     "subcategory": "descartables",
     "category_path": [
@@ -318199,51 +318959,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "TENEDOR DESCARTABLE ROJO 25UN CORINTER",
-    "price": 3900.0,
+    "name": "VASO DESCARTABLE NEGRO 200 ML ASIPLAST BSA",
+    "price": 8900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/260219-tenedor-descartable-rojo-25un-corinter.aspx",
-    "brand": "",
-    "measure": "25 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "VASO DESCARTABLE TRANS 400 ML ASIPLAST BSA",
-    "price": 20900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/148445-vaso-descartable-trans-400-ml-asiplast-bsa.aspx",
-    "brand": "",
-    "measure": "400 ML",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "VASO DESCARTABLE AMARILLO 200 ML ASIPLAST BSA",
-    "price": 10300.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/148453-vaso-descartable-amarillo-200-ml-asiplast-bsa.aspx",
+    "url": "https://www.stock.com.py/products/148454-vaso-descartable-negro-200-ml-asiplast-bsa.aspx",
     "brand": "",
     "measure": "200 ML",
     "category": "no",
@@ -318259,13 +318979,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VASO DESCARTABLE TRANS 500 ML ASIPLAST BSA",
-    "price": 26800.0,
+    "name": "VASOS DESCARTABLE 50ML X 100UN ASIPLAST BLIS",
+    "price": 6500.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/148457-vaso-descartable-trans-500-ml-asiplast-bsa.aspx",
+    "url": "https://www.stock.com.py/products/269921-vasos-descartable-50ml-x-100un-asiplast-blis.aspx",
     "brand": "",
-    "measure": "500 ML",
+    "measure": "50 ML",
     "category": "no",
     "subcategory": "descartables",
     "category_path": [
@@ -318279,11 +318999,71 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PLATO ROJO 15 CM 10 UNID. CORINTER",
-    "price": 3900.0,
+    "name": "BANDEJA CARTON PEQ NRO 1 ROSA 10 UN FIESTA BLIS",
+    "price": 8000.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/288556-plato-rojo-15-cm-10-unid-corinter.aspx",
+    "url": "https://www.stock.com.py/products/274259-bandeja-carton-peq-nro-1-rosa-10-un-fiesta-blis.aspx",
+    "brand": "",
+    "measure": "10 UN",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SOPORTE P/GLOBOS 10 UN AZUL CORINTER BLIS",
+    "price": 7150.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/279592-soporte-pglobos-10-un-azul-corinter-blis.aspx",
+    "brand": "",
+    "measure": "10 UN",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SOPORTE P/GLOBOS 10 UN BLANCO CORINTER BLIS",
+    "price": 7150.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/279596-soporte-pglobos-10-un-blanco-corinter-blis.aspx",
+    "brand": "",
+    "measure": "10 UN",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "VASO BIOD. CORINTER X10UNID. ROSA NEON",
+    "price": 10100.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/288532-vaso-biod-corinter-x10unid-rosa-neon.aspx",
     "brand": "",
     "measure": "10 UN",
     "category": "no",
@@ -318419,11 +319199,31 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VASO DESCARTABLE NEGRO 200 ML ASIPLAST BSA",
-    "price": 8900.0,
+    "name": "VASO DESCARTABLE TRANS 400 ML ASIPLAST BSA",
+    "price": 20900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/148454-vaso-descartable-negro-200-ml-asiplast-bsa.aspx",
+    "url": "https://www.stock.com.py/products/148445-vaso-descartable-trans-400-ml-asiplast-bsa.aspx",
+    "brand": "",
+    "measure": "400 ML",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "VASO DESCARTABLE AMARILLO 200 ML ASIPLAST BSA",
+    "price": 10300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/148453-vaso-descartable-amarillo-200-ml-asiplast-bsa.aspx",
     "brand": "",
     "measure": "200 ML",
     "category": "no",
@@ -318439,13 +319239,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VASOS DESCARTABLE 50ML X 100UN ASIPLAST BLIS",
-    "price": 6500.0,
+    "name": "VASO DESCARTABLE TRANS 500 ML ASIPLAST BSA",
+    "price": 26800.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/269921-vasos-descartable-50ml-x-100un-asiplast-blis.aspx",
+    "url": "https://www.stock.com.py/products/148457-vaso-descartable-trans-500-ml-asiplast-bsa.aspx",
     "brand": "",
-    "measure": "50 ML",
+    "measure": "500 ML",
     "category": "no",
     "subcategory": "descartables",
     "category_path": [
@@ -318459,111 +319259,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "BANDEJA CARTON PEQ NRO 1 ROSA 10 UN FIESTA BLIS",
-    "price": 8000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/274259-bandeja-carton-peq-nro-1-rosa-10-un-fiesta-blis.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "SOPORTE P/GLOBOS 10 UN AZUL CORINTER BLIS",
-    "price": 7150.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279592-soporte-pglobos-10-un-azul-corinter-blis.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "SOPORTE P/GLOBOS 10 UN BLANCO CORINTER BLIS",
-    "price": 7150.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279596-soporte-pglobos-10-un-blanco-corinter-blis.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "VASO BIOD. CORINTER X10UNID. ROSA NEON",
-    "price": 10100.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/288532-vaso-biod-corinter-x10unid-rosa-neon.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "SOPORTE P/GLOBOS 10 UN ROSA CORINTER BLIS",
-    "price": 7150.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279589-soporte-pglobos-10-un-rosa-corinter-blis.aspx",
-    "brand": "",
-    "measure": "10 UN",
-    "category": "no",
-    "subcategory": "descartables",
-    "category_path": [
-      "no",
-      "tradicionales",
-      "cotillon",
-      "vajillas",
-      "descartables"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PLATO CELESTE 15 CM 10 UNID. CORINTER",
+    "name": "PLATO ROJO 15 CM 10 UNID. CORINTER",
     "price": 3900.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/288566-plato-celeste-15-cm-10-unid-corinter.aspx",
+    "url": "https://www.stock.com.py/products/288556-plato-rojo-15-cm-10-unid-corinter.aspx",
     "brand": "",
     "measure": "10 UN",
     "category": "no",
@@ -318606,6 +319306,66 @@
     "url": "https://www.stock.com.py/products/148460-vaso-descartable-rosa-200-ml-asiplast-bsa.aspx",
     "brand": "",
     "measure": "200 ML",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TENEDORCITO CORINTER ROSADO X 25UN",
+    "price": 3900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/37214-tenedorcito-corinter-rosado-x-25un.aspx",
+    "brand": "",
+    "measure": "25 UN",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TENEDOR DESCARTABLE ROJO 25UN CORINTER",
+    "price": 3900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/260219-tenedor-descartable-rojo-25un-corinter.aspx",
+    "brand": "",
+    "measure": "25 UN",
+    "category": "no",
+    "subcategory": "descartables",
+    "category_path": [
+      "no",
+      "tradicionales",
+      "cotillon",
+      "vajillas",
+      "descartables"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SOPORTE P/GLOBOS 10 UN CELESTE CORINTER BLIS",
+    "price": 7150.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/279594-soporte-pglobos-10-un-celeste-corinter-blis.aspx",
+    "brand": "",
+    "measure": "10 UN",
     "category": "no",
     "subcategory": "descartables",
     "category_path": [
@@ -321905,13 +322665,31 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VASO MANCHESTER LD 310ML SAN MARINO",
-    "price": 4900.0,
+    "name": "SALERO D/ PLASTICO JAGUAR REF 1402",
+    "price": 2500.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/288489-vaso-manchester-ld-310ml-san-marino.aspx",
+    "url": "https://www.stock.com.py/products/293194-salero-d-plastico-jaguar-ref-1402.aspx",
     "brand": "",
-    "measure": "310 ML",
+    "measure": "",
+    "category": "bazar",
+    "subcategory": "vidrio",
+    "category_path": [
+      "bazar",
+      "cocina",
+      "vidrio"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "ACEITERO D/VID C/TAPA 250CC RENGA 152068",
+    "price": 14100.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/300749-aceitero-dvid-ctapa-250cc-renga-152068.aspx",
+    "brand": "",
+    "measure": "250 CC",
     "category": "bazar",
     "subcategory": "vidrio",
     "category_path": [
@@ -321959,24 +322737,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "MANIJA ACRI P/CER 450ML SANREMO SR3010/1                     x 40",
-    "price": 8600.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/305583-manija-acri-pcer-450ml-sanremo-sr30101-x-40.aspx",
-    "brand": "",
-    "measure": "450 ML",
-    "category": "bazar",
-    "subcategory": "vidrio",
-    "category_path": [
-      "bazar",
-      "cocina",
-      "vidrio"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "COPA D/VIDRIO P/VINO ESPUMANTE 235ML DAYO REF 11SJ1808",
     "price": 16900.0,
     "currency": "Gs.",
@@ -322002,6 +322762,24 @@
     "url": "https://www.stock.com.py/products/305568-vaso-acri-pcer-300ml-san-remo-sr30121.aspx",
     "brand": "",
     "measure": "300 ML",
+    "category": "bazar",
+    "subcategory": "vidrio",
+    "category_path": [
+      "bazar",
+      "cocina",
+      "vidrio"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "VASO MANCHESTER LD 310ML SAN MARINO",
+    "price": 4900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/288489-vaso-manchester-ld-310ml-san-marino.aspx",
+    "brand": "",
+    "measure": "310 ML",
     "category": "bazar",
     "subcategory": "vidrio",
     "category_path": [
@@ -322049,13 +322827,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "SALERO D/ PLASTICO JAGUAR REF 1402",
-    "price": 2500.0,
+    "name": "MANIJA ACRI P/CER 450ML SANREMO SR3010/1                     x 40",
+    "price": 8600.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/293194-salero-d-plastico-jaguar-ref-1402.aspx",
+    "url": "https://www.stock.com.py/products/305583-manija-acri-pcer-450ml-sanremo-sr30101-x-40.aspx",
     "brand": "",
-    "measure": "",
+    "measure": "450 ML",
     "category": "bazar",
     "subcategory": "vidrio",
     "category_path": [
@@ -322067,13 +322845,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "ACEITERO D/VID C/TAPA 250CC RENGA 152068",
-    "price": 14100.0,
+    "name": "COPA ROYAL 615ML SAN MARINO",
+    "price": 11700.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/300749-aceitero-dvid-ctapa-250cc-renga-152068.aspx",
+    "url": "https://www.stock.com.py/products/288469-copa-royal-615ml-san-marino.aspx",
     "brand": "",
-    "measure": "250 CC",
+    "measure": "615 ML",
     "category": "bazar",
     "subcategory": "vidrio",
     "category_path": [
@@ -322110,24 +322888,6 @@
     "url": "https://www.stock.com.py/products/276165-copa-pvino-life-y-living-ref-11sj3119.aspx",
     "brand": "",
     "measure": "",
-    "category": "bazar",
-    "subcategory": "vidrio",
-    "category_path": [
-      "bazar",
-      "cocina",
-      "vidrio"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "COPA ROYAL 615ML SAN MARINO",
-    "price": 11700.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/288469-copa-royal-615ml-san-marino.aspx",
-    "brand": "",
-    "measure": "615 ML",
     "category": "bazar",
     "subcategory": "vidrio",
     "category_path": [
@@ -329008,6 +329768,96 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "SIDRA ESPUMANTE MORANGO 660ML CERESER BOTELLA",
+    "price": 20250.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0169734_500.jpeg",
+    "url": "https://www.stock.com.py/products/236003-sidra-espumante-morango-660ml-cereser-botella.aspx",
+    "brand": "",
+    "measure": "660 ML",
+    "category": "bebidas",
+    "subcategory": "sidras",
+    "category_path": [
+      "bebidas",
+      "alcoholicas",
+      "sidras"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SIDRA SABOR DURAZNO CERESER 660ML",
+    "price": 20250.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0169733_500.png",
+    "url": "https://www.stock.com.py/products/234881-sidra-sabor-durazno-cereser-660ml.aspx",
+    "brand": "",
+    "measure": "660 ML",
+    "category": "bebidas",
+    "subcategory": "sidras",
+    "category_path": [
+      "bebidas",
+      "alcoholicas",
+      "sidras"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SIDRA SIN ALCOHOL CERESER FRUTILLA BOTELLA 660ML",
+    "price": 14750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0155567_500.jpeg",
+    "url": "https://www.stock.com.py/products/32624-sidra-sin-alcohol-cereser-frutilla-bot-660ml.aspx",
+    "brand": "",
+    "measure": "660 ML",
+    "category": "bebidas",
+    "subcategory": "sidras",
+    "category_path": [
+      "bebidas",
+      "alcoholicas",
+      "sidras"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SIDRA SIN ALCOHOL CERESER DURAZNO BOTELLA 660ML",
+    "price": 14750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0155566_500.jpeg",
+    "url": "https://www.stock.com.py/products/31412-sidra-sin-alcohol-cereser-durazno-bot-660ml.aspx",
+    "brand": "",
+    "measure": "660 ML",
+    "category": "bebidas",
+    "subcategory": "sidras",
+    "category_path": [
+      "bebidas",
+      "alcoholicas",
+      "sidras"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SIDRA SIN ALCOHOL CERESER MANZANA BOTELLA 660ML",
+    "price": 14750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0155565_500.jpeg",
+    "url": "https://www.stock.com.py/products/33464-sidra-sin-alcohol-cereser-manzana-bot-660ml.aspx",
+    "brand": "",
+    "measure": "660 ML",
+    "category": "bebidas",
+    "subcategory": "sidras",
+    "category_path": [
+      "bebidas",
+      "alcoholicas",
+      "sidras"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "LICOR SABORIZADO CUSENIER BOTELLA 700 CC MENTA",
     "price": 55000.0,
     "currency": "Gs.",
@@ -333572,6 +334422,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "AGUA MINERAL CON GAS SODA SELTZ 2LT",
+    "price": 11000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0198281_500.jpeg",
+    "url": "https://www.stock.com.py/products/15097-agua-mineral-con-gas-soda-seltz-2lt.aspx",
+    "brand": "",
+    "measure": "2 LT",
+    "category": "bebidas",
+    "subcategory": "mineralizadas",
+    "category_path": [
+      "bebidas",
+      "no",
+      "alcoholicas",
+      "aguas",
+      "mineralizadas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "AGUA MINERAL CON GAS SELTZ 500ML",
     "price": 2300.0,
     "currency": "Gs.",
@@ -335174,25 +336044,6 @@
     "url": "https://www.stock.com.py/products/315295-agua-bes-tonica-light-1lts.aspx",
     "brand": "Bes",
     "measure": "1 LTS",
-    "category": "bebidas",
-    "subcategory": "isotonicos",
-    "category_path": [
-      "bebidas",
-      "no",
-      "alcoholicas",
-      "isotonicos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "BESPOWER CERO BEBIDA ISOTONICA SABOR ACAI 660 ML",
-    "price": 8400.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0203810_500.jpeg",
-    "url": "https://www.stock.com.py/products/318139-bespower-cero-bebida-isotonica-sabor-acai-660-ml.aspx",
-    "brand": "Bes",
-    "measure": "660 ML",
     "category": "bebidas",
     "subcategory": "isotonicos",
     "category_path": [
@@ -337110,25 +337961,6 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0199115_500.jpeg",
     "url": "https://www.stock.com.py/products/16270-gaseosa-cero-calorias-sabor-naranja-piri-2lts.aspx",
-    "brand": "",
-    "measure": "2 LTS",
-    "category": "bebidas",
-    "subcategory": "normal",
-    "category_path": [
-      "bebidas",
-      "no",
-      "alcoholicas",
-      "normal"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "GASEOSA CERO CALORIAS SABOR POMELO PIRI 2LTS",
-    "price": 4850.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0199114_500.jpeg",
-    "url": "https://www.stock.com.py/products/16269-gaseosa-cero-calorias-sabor-pomelo-piri-2lts.aspx",
     "brand": "",
     "measure": "2 LTS",
     "category": "bebidas",
@@ -340822,6 +341654,24 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "MOLLEJA DE POLLO CONGELADO PECHUGON xKG",
+    "price": 18850.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0216298_500.jpeg",
+    "url": "https://www.stock.com.py/products/300668-molleja-de-pollo-congelado-pechugon-xkg.aspx",
+    "brand": "",
+    "measure": "KG",
+    "category": "perecedero",
+    "subcategory": "pollos",
+    "category_path": [
+      "perecedero",
+      "carnes",
+      "pollos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "PECHUGA DE POLLO CONGELADO PECHUGON xKG",
     "price": 20150.0,
     "currency": "Gs.",
@@ -341693,6 +342543,24 @@
     "url": "https://www.stock.com.py/products/1812-muslo-de-pollo-fresco-kzero-bja-1-kg-bandeja.aspx",
     "brand": "",
     "measure": "",
+    "category": "perecedero",
+    "subcategory": "pollos",
+    "category_path": [
+      "perecedero",
+      "carnes",
+      "pollos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "PUCHERO DE POLLO FRESCO KZERO 1 KG GRANEL",
+    "price": 7950.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0173811_500.png",
+    "url": "https://www.stock.com.py/products/1802-puchero-de-pollo-fresco-kzero-se-1-kg-granel.aspx",
+    "brand": "",
+    "measure": "1 KG",
     "category": "perecedero",
     "subcategory": "pollos",
     "category_path": [
@@ -344192,6 +345060,28 @@
     "url": "https://www.stock.com.py/products/279006-chorizos-de-carne-vacuna-premium-brangus-sp-x-kg.aspx",
     "brand": "",
     "measure": "KG",
+    "category": "perecedero",
+    "subcategory": "blanca",
+    "category_path": [
+      "perecedero",
+      "congelados",
+      "a",
+      "base",
+      "de",
+      "carne",
+      "blanca"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CARNE D/POLLO REBOZADA 120GR SADIA PACK",
+    "price": 19750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/256001-carne-dpollo-rebozada-120gr-sadia-pack.aspx",
+    "brand": "",
+    "measure": "120 GR",
     "category": "perecedero",
     "subcategory": "blanca",
     "category_path": [
@@ -347021,6 +347911,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "SALCHICHA HOT DOG RIKITOS X KG",
+    "price": 27300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0173597_500.jpeg",
+    "url": "https://www.stock.com.py/products/273155-salchicha-hot-dog-rikitos-x-kg.aspx",
+    "brand": "",
+    "measure": "KG",
+    "category": "perecedero",
+    "subcategory": "despacho",
+    "category_path": [
+      "perecedero",
+      "fiambreria",
+      "embutidos",
+      "al",
+      "despacho"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "CHORIZO TIPO MORCILLA 1 KG",
     "price": 33500.0,
     "currency": "Gs.",
@@ -347821,6 +348731,25 @@
     "url": "https://www.stock.com.py/products/256424-pancho-al-vacio-6und-franz-se.aspx",
     "brand": "Franz",
     "measure": "6 UN",
+    "category": "perecedero",
+    "subcategory": "envasadosautoservic",
+    "category_path": [
+      "perecedero",
+      "fiambreria",
+      "embutidos",
+      "envasadosautoservic"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "BUTIFARRA FRANZ X KG",
+    "price": 41450.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0202291_500.jpeg",
+    "url": "https://www.stock.com.py/products/146337-butifarra-franz-x-kg.aspx",
+    "brand": "Franz",
+    "measure": "KG",
     "category": "perecedero",
     "subcategory": "envasadosautoservic",
     "category_path": [
@@ -348845,25 +349774,6 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0157730_500.jpeg",
     "url": "https://www.stock.com.py/products/615-panceta-ochsi-ev-1-kg.aspx",
-    "brand": "",
-    "measure": "1 KG",
-    "category": "perecedero",
-    "subcategory": "envasadosautoservici",
-    "category_path": [
-      "perecedero",
-      "fiambreria",
-      "fiambres",
-      "envasadosautoservici"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "JAMON COCIDO OCHSI EN V 1 KG",
-    "price": 93700.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0157727_500.jpeg",
-    "url": "https://www.stock.com.py/products/644-jamon-cocido-ochsi-ev-1-kg.aspx",
     "brand": "",
     "measure": "1 KG",
     "category": "perecedero",
@@ -352522,27 +353432,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "TOMATE TIPO HOLANDES X KG",
-    "price": 14950.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0215224_500.jpeg",
-    "url": "https://www.stock.com.py/products/235545-tomate-tipo-holandes-x-kg.aspx",
-    "brand": "",
-    "measure": "KG",
-    "category": "perecedero",
-    "subcategory": "frutos",
-    "category_path": [
-      "perecedero",
-      "frutas",
-      "y",
-      "verduras",
-      "de",
-      "frutos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "ZAPALLITO ITALIANO EN BANDEJA 1 KG",
     "price": 8950.0,
     "currency": "Gs.",
@@ -353033,27 +353922,6 @@
     "url": "https://www.stock.com.py/products/127198-berenjena-en-bandeja-bja-1-kg.aspx",
     "brand": "",
     "measure": "1 KG",
-    "category": "perecedero",
-    "subcategory": "frutos",
-    "category_path": [
-      "perecedero",
-      "frutas",
-      "y",
-      "verduras",
-      "de",
-      "frutos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TOMATE TIPO HOLANDES X KG",
-    "price": 14950.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/235544-tomate-tipo-holandes-x-kg.aspx",
-    "brand": "",
-    "measure": "KG",
     "category": "perecedero",
     "subcategory": "frutos",
     "category_path": [
@@ -353998,6 +354866,28 @@
     "url": "https://www.stock.com.py/products/59360-repollo-en-bandeja-bja-1-kg-bl.aspx",
     "brand": "",
     "measure": "1 KG",
+    "category": "perecedero",
+    "subcategory": "hoja",
+    "category_path": [
+      "perecedero",
+      "frutas",
+      "y",
+      "verduras",
+      "verduras",
+      "de",
+      "hoja"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "FLOR DE COCO",
+    "price": 7950.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/169729-flor-de-coco.aspx",
+    "brand": "",
+    "measure": "",
     "category": "perecedero",
     "subcategory": "hoja",
     "category_path": [
@@ -359555,6 +360445,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "CREMA ACIDA TREBOL X350GR",
+    "price": 14400.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0148503_500.jpeg",
+    "url": "https://www.stock.com.py/products/15076-crema-acida-trebol-x350gr.aspx",
+    "brand": "Trebol",
+    "measure": "350 GR",
+    "category": "perecedero",
+    "subcategory": "refrigeradas",
+    "category_path": [
+      "perecedero",
+      "lacteos",
+      "cremas",
+      "refrigeradas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "CREMA DE LECHE TREBOL SACHET 1 LITRO",
     "price": 23650.0,
     "currency": "Gs.",
@@ -360499,6 +361408,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "LECHE ENTERA TREBOL 1 LITRO SACHET",
+    "price": 5900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0148460_500.jpeg",
+    "url": "https://www.stock.com.py/products/2000-leche-en-sachet-trebol-sch-1-lt-entera.aspx",
+    "brand": "Trebol",
+    "measure": "1 LITRO",
+    "category": "perecedero",
+    "subcategory": "refrigeradas",
+    "category_path": [
+      "perecedero",
+      "lacteos",
+      "leches",
+      "refrigeradas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "CHOCOLATADA PARMALAT 200ML",
     "price": 2300.0,
     "currency": "Gs.",
@@ -361150,24 +362078,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "POSTRE GELATINA D/MANZANA VERDE 120GR LA PRADERA POTE",
-    "price": 1850.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0171867_500.png",
-    "url": "https://www.stock.com.py/products/148957-postre-gelatina-dmanzana-verde-120gr-la-pradera-pote.aspx",
-    "brand": "La Pradera",
-    "measure": "120 GR",
-    "category": "perecedero",
-    "subcategory": "gelatinas",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "gelatinas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "PUDDING SABOR DULCE DE LECHE LACTOLANDA 120gr",
     "price": 2900.0,
     "currency": "Gs.",
@@ -361403,6 +362313,25 @@
     "url": "https://www.stock.com.py/products/269580-yogurt-diet-la-pradera-vainilla-500ml-sachet.aspx",
     "brand": "La Pradera",
     "measure": "500 ML",
+    "category": "perecedero",
+    "subcategory": "descremados",
+    "category_path": [
+      "perecedero",
+      "lacteos",
+      "yogures",
+      "descremados"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "YOGHURT DESCREMADO SIN LACTOSA NATURAL 350GR TREBOL",
+    "price": 5200.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0205445_500.jpeg",
+    "url": "https://www.stock.com.py/products/270281-yoghurt-descremado-sin-lactosa-natural-350gr-trebol.aspx",
+    "brand": "Natura",
+    "measure": "350 GR",
     "category": "perecedero",
     "subcategory": "descremados",
     "category_path": [
@@ -361681,25 +362610,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "YOGURT DIET LA PRADERA FRUTILLA 1L SACHET",
-    "price": 9450.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0173692_500.png",
-    "url": "https://www.stock.com.py/products/269592-yogurt-diet-la-pradera-frutilla-1l-sachet.aspx",
-    "brand": "La Pradera",
-    "measure": "1 LT",
-    "category": "perecedero",
-    "subcategory": "descremados",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "descremados"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "YOGHURT DIETETICO VAINILLA LA PRADERA POTE DE 350 GR",
     "price": 4700.0,
     "currency": "Gs.",
@@ -361916,25 +362826,6 @@
     "url": "https://www.stock.com.py/products/72764-yoghurt-desc-coco-180gr-lactolanda-bio-pote.aspx",
     "brand": "Lactolanda",
     "measure": "180 GR",
-    "category": "perecedero",
-    "subcategory": "descremados",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "descremados"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "YOGURT DESC FRUTILLA 900GR LACTOLANDA BIO POTE",
-    "price": 12650.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0161606_500.png",
-    "url": "https://www.stock.com.py/products/72189-yoghurt-desc-frutilla-900gr-lactolanda-bio-pote.aspx",
-    "brand": "Lactolanda",
-    "measure": "900 GR",
     "category": "perecedero",
     "subcategory": "descremados",
     "category_path": [
@@ -362303,6 +363194,25 @@
       "lacteos",
       "yogures",
       "descremados"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "YOGURT SABOR VAINILLA SACHET SAN LOREN 1LT",
+    "price": 8650.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0216712_500.jpeg",
+    "url": "https://www.stock.com.py/products/20843-yogurt-sabor-vainilla-sachet-san-loren-1lt.aspx",
+    "brand": "",
+    "measure": "1 LT",
+    "category": "perecedero",
+    "subcategory": "enteros",
+    "category_path": [
+      "perecedero",
+      "lacteos",
+      "yogures",
+      "enteros"
     ]
   },
   {
@@ -363201,25 +364111,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "YOGURT DOÑA ANGELA NATURAL POTE 350GR",
-    "price": 4950.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0178590_500.jpeg",
-    "url": "https://www.stock.com.py/products/9237-culinario.aspx",
-    "brand": "Doña Angela",
-    "measure": "350 GR",
-    "category": "perecedero",
-    "subcategory": "enteros",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "enteros"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "YOGURT DONA ANGELA POTE 200 GR",
     "price": 5350.0,
     "currency": "Gs.",
@@ -363265,25 +364156,6 @@
     "url": "https://www.stock.com.py/products/5534-frutilla.aspx",
     "brand": "",
     "measure": "6 UN",
-    "category": "perecedero",
-    "subcategory": "enteros",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "enteros"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "YOGURT XABOR ENTERO POTE 140 GR COCO",
-    "price": 2300.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0178524_500.jpeg",
-    "url": "https://www.stock.com.py/products/6509-yoghurt-xabor-pot-140-gr-coco.aspx",
-    "brand": "",
-    "measure": "140 GR",
     "category": "perecedero",
     "subcategory": "enteros",
     "category_path": [
@@ -364056,25 +364928,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "YOGURT LACTOLANDA BEBIBLE ENTERO VAIN BOTELLA 900GR",
-    "price": 11450.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0161623_500.png",
-    "url": "https://www.stock.com.py/products/14664-yoghurt-lactolanda-beb-ent-vain-bot-900gr.aspx",
-    "brand": "Lactolanda",
-    "measure": "900 GR",
-    "category": "perecedero",
-    "subcategory": "enteros",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "enteros"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "YOGURT LACTOLANDA POTE 350 GR",
     "price": 4400.0,
     "currency": "Gs.",
@@ -364417,6 +365270,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "YOGURT TREBOLIN POTE 350 GR MB",
+    "price": 5200.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0148496_500.jpeg",
+    "url": "https://www.stock.com.py/products/4064-yoghurt-pot-350-gr.aspx",
+    "brand": "Trebol",
+    "measure": "350 GR",
+    "category": "perecedero",
+    "subcategory": "enteros",
+    "category_path": [
+      "perecedero",
+      "lacteos",
+      "yogures",
+      "enteros"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "YOGURT TREBOL ENTERO GROSELLA 350GR",
     "price": 5200.0,
     "currency": "Gs.",
@@ -364443,25 +365315,6 @@
     "url": "https://www.stock.com.py/products/818-yoghurt-trebol-sch-1-lt-durazno.aspx",
     "brand": "Trebol",
     "measure": "1 LITRO",
-    "category": "perecedero",
-    "subcategory": "enteros",
-    "category_path": [
-      "perecedero",
-      "lacteos",
-      "yogures",
-      "enteros"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "YOGURT SABOR VAINILLA SACHET SAN LOREN 1LT",
-    "price": 8650.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/20843-yogurt-sabor-vainilla-sachet-san-loren-1lt.aspx",
-    "brand": "",
-    "measure": "1 LT",
     "category": "perecedero",
     "subcategory": "enteros",
     "category_path": [
@@ -366689,11 +367542,65 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "SET D/LAPIZ C/BORRADOR/SACAPUNTA FABER",
-    "price": 15300.0,
+    "name": "CINTA SCOTCH MARRON 48MM",
+    "price": 9250.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/306846-set-dlapiz-cborradorsacapunta-faber.aspx",
+    "url": "https://www.stock.com.py/products/157854-cinta-scotch-marron-48mm.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CINTA ADHESIVA ARO CHICO TRANSPARENTE 24MMX10MTS EDES BLI",
+    "price": 3250.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/144022-cinta-adhesiva-aro-chico-transparente-24mmx10mts-edes-bli.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "CINTA \"ADELBRAS\" PAPEL CREPESIL 50MX12M",
+    "price": 16950.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/183248-cinta-adelbras-papel-crepesil-50mx12m.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "PALITO D/MAD EN COLOR DY REF.3042533",
+    "price": 7500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/326335-palito-dmad-en-color-dy-ref3042533.aspx",
     "brand": "",
     "measure": "",
     "category": "libreria",
@@ -366714,6 +367621,24 @@
     "url": "https://www.stock.com.py/products/266250-tizas-blancas-12un-real-cja.aspx",
     "brand": "",
     "measure": "12 UN",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "SET D/LAPIZ C/BORRADOR/SACAPUNTA FABER",
+    "price": 15300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/306846-set-dlapiz-cborradorsacapunta-faber.aspx",
+    "brand": "",
+    "measure": "",
     "category": "libreria",
     "subcategory": "varios",
     "category_path": [
@@ -366786,78 +367711,6 @@
     "url": "https://www.stock.com.py/products/134124-plasticola-blanca-40gr-bic-bli.aspx",
     "brand": "",
     "measure": "40 GR",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PALITO D/MAD EN COLOR DY REF.3042533",
-    "price": 7500.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/326335-palito-dmad-en-color-dy-ref3042533.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "CINTA SCOTCH MARRON 48MM",
-    "price": 9250.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/157854-cinta-scotch-marron-48mm.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "CINTA ADHESIVA ARO CHICO TRANSPARENTE 24MMX10MTS EDES BLI",
-    "price": 3250.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/144022-cinta-adhesiva-aro-chico-transparente-24mmx10mts-edes-bli.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "CINTA \"ADELBRAS\" PAPEL CREPESIL 50MX12M",
-    "price": 16950.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/183248-cinta-adelbras-papel-crepesil-50mx12m.aspx",
-    "brand": "",
-    "measure": "",
     "category": "libreria",
     "subcategory": "varios",
     "category_path": [
@@ -366977,6 +367830,24 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "PALITOS C/ COLOR 4CM DY REF.3042542",
+    "price": 8000.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/326263-palitos-c-color-4cm-dy-ref3042542.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "PALITOS 4CM DY REF.3042543",
     "price": 8000.0,
     "currency": "Gs.",
@@ -367001,24 +367872,6 @@
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
     "url": "https://www.stock.com.py/products/326412-mini-cuter-disnubes-dy-ref3042227.aspx",
     "brand": "Bes",
-    "measure": "",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PALITOS C/ COLOR 4CM DY REF.3042542",
-    "price": 8000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/326263-palitos-c-color-4cm-dy-ref3042542.aspx",
-    "brand": "",
     "measure": "",
     "category": "libreria",
     "subcategory": "varios",
@@ -367056,6 +367909,24 @@
     "url": "https://www.stock.com.py/products/184446-cinta-adelbras-dob-faz-polip30mx25m.aspx",
     "brand": "",
     "measure": "",
+    "category": "libreria",
+    "subcategory": "varios",
+    "category_path": [
+      "libreria",
+      "escolar",
+      "varios"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "FUNDAS PORTA PAP/ARTESCO TRANSP A4/10UN",
+    "price": 6500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/325441-fundas-porta-papartesco-transp-a410un.aspx",
+    "brand": "",
+    "measure": "10 UN",
     "category": "libreria",
     "subcategory": "varios",
     "category_path": [
@@ -367344,24 +368215,6 @@
     "url": "https://www.stock.com.py/products/320231-sticker-9105.aspx",
     "brand": "",
     "measure": "",
-    "category": "libreria",
-    "subcategory": "varios",
-    "category_path": [
-      "libreria",
-      "escolar",
-      "varios"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "FUNDAS PORTA PAP/ARTESCO TRANSP A4/10UN",
-    "price": 6500.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/325441-fundas-porta-papartesco-transp-a410un.aspx",
-    "brand": "",
-    "measure": "10 UN",
     "category": "libreria",
     "subcategory": "varios",
     "category_path": [
@@ -374884,24 +375737,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "RULO VIRULANA BRONCE 1UN VIRULANA",
-    "price": 3850.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0146453_500.jpeg",
-    "url": "https://www.stock.com.py/products/3694-rulo-virulana-bronce-1un.aspx",
-    "brand": "",
-    "measure": "1 UN",
-    "category": "limpieza",
-    "subcategory": "esponjas",
-    "category_path": [
-      "limpieza",
-      "hogar",
-      "esponjas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "LANA DE ACERO VIRULANA ROLLITOS 6UN",
     "price": 4300.0,
     "currency": "Gs.",
@@ -374999,24 +375834,6 @@
     "url": "https://www.stock.com.py/products/7045-rollitos-jaspe-x-10.aspx",
     "brand": "",
     "measure": "",
-    "category": "limpieza",
-    "subcategory": "esponjas",
-    "category_path": [
-      "limpieza",
-      "hogar",
-      "esponjas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "RULOS JASPE PAQUETE 1 UN CHATITA",
-    "price": 14400.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0142728_500.jpeg",
-    "url": "https://www.stock.com.py/products/2199-rulos-jaspe-paq-1-un.aspx",
-    "brand": "",
-    "measure": "1 UN",
     "category": "limpieza",
     "subcategory": "esponjas",
     "category_path": [
@@ -376916,6 +377733,24 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "TRAPO DE PISO ECONOMICO LAVA 1000 45CM X 70CM",
+    "price": 6750.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/290430-trapo-de-piso-economico-lava-1000-45cm-x-70cm.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "limpieza",
+    "subcategory": "panosfranelarejillas",
+    "category_path": [
+      "limpieza",
+      "hogar",
+      "panosfranelarejillas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "TRAPO DE PISO ELSON DE PRIMERA 45X50 CM",
     "price": 6100.0,
     "currency": "Gs.",
@@ -377083,24 +377918,6 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
     "url": "https://www.stock.com.py/products/312985-pano-absorbente-multiuso-3uni.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "limpieza",
-    "subcategory": "panosfranelarejillas",
-    "category_path": [
-      "limpieza",
-      "hogar",
-      "panosfranelarejillas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TRAPO DE PISO ECONOMICO LAVA 1000 45CM X 70CM",
-    "price": 6750.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/290430-trapo-de-piso-economico-lava-1000-45cm-x-70cm.aspx",
     "brand": "",
     "measure": "",
     "category": "limpieza",
@@ -382948,6 +383765,22 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "CREMA ORIGINAL 750ML + LIMPIADOR DE BAÑO 450ML GRATIS CIF",
+    "price": 23500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0182071_500.jpeg",
+    "url": "https://www.stock.com.py/products/280222-crema-original-750ml-limpiador-de-bano-450ml-gratis-cif.aspx",
+    "brand": "",
+    "measure": "750 ML",
+    "category": "limpiadores",
+    "subcategory": "Limpiadores",
+    "category_path": [
+      "limpiadores"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "VAIS LIMPIAVIDRIOS EP 500 ML G",
     "price": 18600.0,
     "currency": "Gs.",
@@ -385653,6 +386486,26 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0176022_500.jpeg",
     "url": "https://www.stock.com.py/products/133954-pomada-liquida-cuerocuerina-blanco-60cm-wassington-plas.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "limpieza",
+    "subcategory": "calzados",
+    "category_path": [
+      "limpieza",
+      "ropa",
+      "accesorios",
+      "p",
+      "calzados"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "ESPONJA PARA ZAPATOS WASSINGTON MARRON",
+    "price": 27950.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0176021_500.jpeg",
+    "url": "https://www.stock.com.py/products/12763-esponja-brillo-was-marron.aspx",
     "brand": "",
     "measure": "",
     "category": "limpieza",
@@ -389968,22 +390821,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VELA RILAPE BLANCO N12  PAQUETE 4 UNIDADES",
-    "price": 15000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/258397-vela-rilape-blanco-n12-paquete-4-unidades.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "velasfosforo",
-    "subcategory": "Velas/Fosforo",
-    "category_path": [
-      "velasfosforo"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "VELAS AMARILLO 06I PAQUETE",
     "price": 8150.0,
     "currency": "Gs.",
@@ -390000,11 +390837,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "CAJA AHUMADORA INOX GRILLCO CJA",
-    "price": 57100.0,
+    "name": "VELA RILAPE BLANCO N12  PAQUETE 4 UNIDADES",
+    "price": 15000.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/280229-caja-ahumadora-inox-grillco-cja.aspx",
+    "url": "https://www.stock.com.py/products/258397-vela-rilape-blanco-n12-paquete-4-unidades.aspx",
     "brand": "",
     "measure": "",
     "category": "velasfosforo",
@@ -390016,13 +390853,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "ENCENDEDOR P/CARBON /LEÑA 9UN GRILLCO CJA",
-    "price": 12900.0,
+    "name": "VELA \"RILAPE\" TRNEADA CERA",
+    "price": 6100.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/268862-encendedor-pcarbon-lena-9un-grillco-cja.aspx",
+    "url": "https://www.stock.com.py/products/179152-vela-rilape-trneada-cera.aspx",
     "brand": "",
-    "measure": "9 UN",
+    "measure": "",
     "category": "velasfosforo",
     "subcategory": "Velas/Fosforo",
     "category_path": [
@@ -390032,13 +390869,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VELA \"RILAPE\" AMARILLO 4UN Nº 22",
-    "price": 22600.0,
+    "name": "ALCOHOL E/PASTILLA 180GR CARIMBO 77 PLAS",
+    "price": 22350.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/179591-vela-rilape-amarillo-4un-no-22.aspx",
+    "url": "https://www.stock.com.py/products/122347-alcohol-epastilla-180gr-carimbo-77-plas.aspx",
     "brand": "",
-    "measure": "4 UN",
+    "measure": "180 GR",
     "category": "velasfosforo",
     "subcategory": "Velas/Fosforo",
     "category_path": [
@@ -390080,13 +390917,13 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "ALCOHOL E/PASTILLA 180GR CARIMBO 77 PLAS",
-    "price": 22350.0,
+    "name": "CAJA AHUMADORA INOX GRILLCO CJA",
+    "price": 57100.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/122347-alcohol-epastilla-180gr-carimbo-77-plas.aspx",
+    "url": "https://www.stock.com.py/products/280229-caja-ahumadora-inox-grillco-cja.aspx",
     "brand": "",
-    "measure": "180 GR",
+    "measure": "",
     "category": "velasfosforo",
     "subcategory": "Velas/Fosforo",
     "category_path": [
@@ -390096,13 +390933,29 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "VELA \"RILAPE\" TRNEADA CERA",
-    "price": 6100.0,
+    "name": "VELA \"RILAPE\" AMARILLO 4UN Nº 22",
+    "price": 22600.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/179152-vela-rilape-trneada-cera.aspx",
+    "url": "https://www.stock.com.py/products/179591-vela-rilape-amarillo-4un-no-22.aspx",
     "brand": "",
-    "measure": "",
+    "measure": "4 UN",
+    "category": "velasfosforo",
+    "subcategory": "Velas/Fosforo",
+    "category_path": [
+      "velasfosforo"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "ENCENDEDOR P/CARBON /LEÑA 9UN GRILLCO CJA",
+    "price": 12900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/268862-encendedor-pcarbon-lena-9un-grillco-cja.aspx",
+    "brand": "",
+    "measure": "9 UN",
     "category": "velasfosforo",
     "subcategory": "Velas/Fosforo",
     "category_path": [
@@ -403799,6 +404652,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "COQUITOS A LA MANTECA X KG PL",
+    "price": 13900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0208348_500.jpeg",
+    "url": "https://www.stock.com.py/products/313869-coquitos-a-la-manteca-x-kg-pl.aspx",
+    "brand": "",
+    "measure": "KG",
+    "category": "perecedero",
+    "subcategory": "frescos",
+    "category_path": [
+      "perecedero",
+      "panaderia",
+      "secos",
+      "frescos"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "ROSQUITA A LA MANTECA KG",
     "price": 24200.0,
     "currency": "Gs.",
@@ -404523,6 +405395,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "PANETTONE SABOR CHOCOLATE BAUDUCCO 80GR",
+    "price": 7900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0212327_500.jpeg",
+    "url": "https://www.stock.com.py/products/323662-panettone-sabor-chocolate-bauducco-80gr.aspx",
+    "brand": "",
+    "measure": "80 GR",
+    "category": "perecedero",
+    "subcategory": "molde",
+    "category_path": [
+      "perecedero",
+      "panaderia",
+      "pan",
+      "de",
+      "molde"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "PAN SANDWICH SALVADO PANTODOS 850GR",
     "price": 19900.0,
     "currency": "Gs.",
@@ -404650,6 +405542,26 @@
     "url": "https://www.stock.com.py/products/1721-pan-para-sandwich-pantodos-850gr.aspx",
     "brand": "",
     "measure": "850 GR",
+    "category": "perecedero",
+    "subcategory": "molde",
+    "category_path": [
+      "perecedero",
+      "panaderia",
+      "pan",
+      "de",
+      "molde"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "PANETTONE C/GOTAS DE CHOC BAUDUCCO 680GR",
+    "price": 38300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0207474_500.jpeg",
+    "url": "https://www.stock.com.py/products/325261-panettone-cgotas-de-choc-bauducco-680gr.aspx",
+    "brand": "",
+    "measure": "680 GR",
     "category": "perecedero",
     "subcategory": "molde",
     "category_path": [
@@ -404943,46 +405855,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PAN SANDW. BLANCO 900 GR LA NEGRITA BSA",
-    "price": 16600.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0192157_500.jpeg",
-    "url": "https://www.stock.com.py/products/285057-pan-sandw-blanco-900-gr-la-negrita-bsa.aspx",
-    "brand": "",
-    "measure": "900 GR",
-    "category": "perecedero",
-    "subcategory": "molde",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "pan",
-      "de",
-      "molde"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PAN PARA SANDWICH BLANCO 450 GR LA NEGRITA BSA",
-    "price": 9000.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0192156_500.jpeg",
-    "url": "https://www.stock.com.py/products/282652-pan-para-sandwich-blanco-450-gr-la-negrita-bsa.aspx",
-    "brand": "",
-    "measure": "450 GR",
-    "category": "perecedero",
-    "subcategory": "molde",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "pan",
-      "de",
-      "molde"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "PAN PARA HAMBURGUESA EDWARD",
     "price": 10000.0,
     "currency": "Gs.",
@@ -405010,26 +405882,6 @@
     "url": "https://www.stock.com.py/products/6942-pan-de-gluten-el-germano-300gr.aspx",
     "brand": "",
     "measure": "300 GR",
-    "category": "perecedero",
-    "subcategory": "molde",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "pan",
-      "de",
-      "molde"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PAN DE HAMBURGUESA MY FRIEND P",
-    "price": 7700.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0178000_500.jpeg",
-    "url": "https://www.stock.com.py/products/7827-pan-de-hamburguesa-paq-6-un.aspx",
-    "brand": "",
-    "measure": "",
     "category": "perecedero",
     "subcategory": "molde",
     "category_path": [
@@ -405123,46 +405975,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PAN P/SANWICH DESCORTEZADO BLANCO PAQ",
-    "price": 13300.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/287600-pan-psanwich-descortezado-blanco-paq.aspx",
-    "brand": "",
-    "measure": "",
-    "category": "perecedero",
-    "subcategory": "molde",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "pan",
-      "de",
-      "molde"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PAN SANDWICH EDWARD 500GR",
-    "price": 10200.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/159819-pan-sandwich-edward-500gr.aspx",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "perecedero",
-    "subcategory": "molde",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "pan",
-      "de",
-      "molde"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "EDWARD PAN LACTEADO 400 GR",
     "price": 11700.0,
     "currency": "Gs.",
@@ -405190,6 +406002,26 @@
     "url": "https://www.stock.com.py/products/305384-edward-pan-con-harina-integral-400-gr.aspx",
     "brand": "",
     "measure": "400 GR",
+    "category": "perecedero",
+    "subcategory": "molde",
+    "category_path": [
+      "perecedero",
+      "panaderia",
+      "pan",
+      "de",
+      "molde"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "PAN SANDWICH EDWARD 500GR",
+    "price": 10200.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/159819-pan-sandwich-edward-500gr.aspx",
+    "brand": "",
+    "measure": "500 GR",
     "category": "perecedero",
     "subcategory": "molde",
     "category_path": [
@@ -405305,25 +406137,6 @@
     "url": "https://www.stock.com.py/products/7184-galleta-de-avena-el-germano-210gr.aspx",
     "brand": "",
     "measure": "210 GR",
-    "category": "perecedero",
-    "subcategory": "integrales",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "panes",
-      "integrales"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "PAN INTEGRAL ESPECIAL",
-    "price": 7300.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0192155_500.jpeg",
-    "url": "https://www.stock.com.py/products/6769-pan-integral-especial.aspx",
-    "brand": "",
-    "measure": "",
     "category": "perecedero",
     "subcategory": "integrales",
     "category_path": [
@@ -405632,24 +406445,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "COQUITO INTEGRAL EL GERMANO 400GR",
-    "price": 20900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0187173_500.jpeg",
-    "url": "https://www.stock.com.py/products/139454-coquito-integral-el-germano-400gr.aspx",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "perecedero",
-    "subcategory": "secos",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "secos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "ROSQUITA SAN PABLO 350 GR",
     "price": 13400.0,
     "currency": "Gs.",
@@ -405675,24 +406470,6 @@
     "url": "https://www.stock.com.py/products/11194-palito-kokito-rosq-croccante-seco-500gr.aspx",
     "brand": "Ok",
     "measure": "500 GR",
-    "category": "perecedero",
-    "subcategory": "secos",
-    "category_path": [
-      "perecedero",
-      "panaderia",
-      "secos"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "SECOS A LA MANTECA LA NEGRITA PAQUETE 250GR",
-    "price": 8600.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0151189_500.jpeg",
-    "url": "https://www.stock.com.py/products/28112-secos-a-la-manteca-la-negrita-paq-250gr.aspx",
-    "brand": "",
-    "measure": "250 GR",
     "category": "perecedero",
     "subcategory": "secos",
     "category_path": [
@@ -405812,11 +406589,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PALITIN CON SEMILLA DE SESAMO 400GR EDWARD BSA",
+    "name": "PALITO CON TRES SEMILLAS EDWARD 400GR BSA",
     "price": 10500.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279474-palitin-con-semilla-de-sesamo-400gr-edward-bsa.aspx",
+    "url": "https://www.stock.com.py/products/279151-palito-con-tres-semillas-edward-400gr-bsa.aspx",
     "brand": "",
     "measure": "400 GR",
     "category": "perecedero",
@@ -405848,11 +406625,11 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "PALITO CON TRES SEMILLAS EDWARD 400GR BSA",
+    "name": "PALITIN CON SEMILLA DE SESAMO 400GR EDWARD BSA",
     "price": 10500.0,
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/279151-palito-con-tres-semillas-edward-400gr-bsa.aspx",
+    "url": "https://www.stock.com.py/products/279474-palitin-con-semilla-de-sesamo-400gr-edward-bsa.aspx",
     "brand": "",
     "measure": "400 GR",
     "category": "perecedero",
@@ -406292,6 +407069,25 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "RAVIOLES DE VERDURA BETTINI 500GR",
+    "price": 22300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0187204_500.jpeg",
+    "url": "https://www.stock.com.py/products/245771-ravioles-de-verdura-bettini-500gr.aspx",
+    "brand": "",
+    "measure": "500 GR",
+    "category": "perecedero",
+    "subcategory": "ppascualinas",
+    "category_path": [
+      "perecedero",
+      "pastas",
+      "tapas",
+      "ppascualinas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "RAVIOLES C/POLLO/CARNE/ESPINACA 500GR BETTINI BSA",
     "price": 26300.0,
     "currency": "Gs.",
@@ -406354,6 +407150,25 @@
     "currency": "Gs.",
     "image": "https://www.stock.com.py/images/thumbs/0138530_500.jpeg",
     "url": "https://www.stock.com.py/products/3107-tapa-ppascualina-bianca-500gr.aspx",
+    "brand": "",
+    "measure": "500 GR",
+    "category": "perecedero",
+    "subcategory": "ppascualinas",
+    "category_path": [
+      "perecedero",
+      "pastas",
+      "tapas",
+      "ppascualinas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "RAVIOLES C/VERDURA 500 GR",
+    "price": 22300.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/245770-ravioles-cverdura-500-gr.aspx",
     "brand": "",
     "measure": "500 GR",
     "category": "perecedero",
@@ -421092,6 +421907,26 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "ORAL-B PACK CEPILLO DE DIENTES PRO DOBLE ACCION LIMPIEZA 2 UNIDADES",
+    "price": 32950.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0203377_500.jpeg",
+    "url": "https://www.stock.com.py/products/318282-oral-b-pack-cepillo-de-dientes-pro-doble-accion-limpieza-2-unidades.aspx",
+    "brand": "",
+    "measure": "",
+    "category": "perfumeria",
+    "subcategory": "dentales",
+    "category_path": [
+      "perfumeria",
+      "cuidado",
+      "personal",
+      "cepillos",
+      "dentales"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "ORAL-B PACK CEPILLO DE DIENTES PRO DOBLE ACCION PROFILE 2 UNIDADES",
     "price": 32950.0,
     "currency": "Gs.",
@@ -426219,22 +427054,6 @@
   {
     "site": "Stock",
     "site_id": "stock",
-    "name": "SUAVIZANTE TROPICAL ORIGINAL 800ML",
-    "price": 8900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/0215345_500.png",
-    "url": "https://www.stock.com.py/products/335093-suavizante-tropical-original-800ml.aspx",
-    "brand": "",
-    "measure": "800 ML",
-    "category": "1081-los-imbatibles.aspx?utm_source=WebStock&utm_medium=Banner_principal",
-    "subcategory": "",
-    "category_path": [
-      "1081-los-imbatibles.aspx?utm_source=WebStock&utm_medium=Banner_principal"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
     "name": "Conservadora Navideña Familiar rojo",
     "price": 199900.0,
     "currency": "Gs.",
@@ -426406,6 +427225,24 @@
     "subcategory": "",
     "category_path": [
       "1166-palmolive-smoothies.aspx?utm_source=Stock&utm_medium=banner_web&utm_campaign=Palmolive+Smoothies&utm_id=4"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "PANCITO CHIPS BIANCA 600 GR",
+    "price": 12500.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/0216632_500.jpeg",
+    "url": "https://www.stock.com.py/products/332308-pancito-chips-bianca-600-gr.aspx",
+    "brand": "Bianca",
+    "measure": "600 GR",
+    "category": "mision",
+    "subcategory": "ofertas",
+    "category_path": [
+      "mision",
+      "de",
+      "ofertas"
     ]
   },
   {
@@ -428949,6 +429786,78 @@
   {
     "site": "Stock",
     "site_id": "stock",
+    "name": "TERMO D/INOX DAYO AZUL C/TAP 2L REF E003",
+    "price": 68900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/334416-termo-dinox-dayo-azul-ctap-2l-ref-e003.aspx",
+    "brand": "Dayo",
+    "measure": "2 LT",
+    "category": "mision",
+    "subcategory": "ofertas",
+    "category_path": [
+      "mision",
+      "de",
+      "ofertas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TERMO D/INOX DAYO BLAN C/TAP 2L REF E002",
+    "price": 68900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/334417-termo-dinox-dayo-blan-ctap-2l-ref-e002.aspx",
+    "brand": "Dayo",
+    "measure": "2 LT",
+    "category": "mision",
+    "subcategory": "ofertas",
+    "category_path": [
+      "mision",
+      "de",
+      "ofertas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TAZA TERM DAYO TURQUESA 150ML REF A004",
+    "price": 34900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/334434-taza-term-dayo-turquesa-150ml-ref-a004.aspx",
+    "brand": "Dayo",
+    "measure": "150 ML",
+    "category": "mision",
+    "subcategory": "ofertas",
+    "category_path": [
+      "mision",
+      "de",
+      "ofertas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
+    "name": "TAZA TERMICA DAYO AZUL 150ML REF A003",
+    "price": 34900.0,
+    "currency": "Gs.",
+    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
+    "url": "https://www.stock.com.py/products/334435-taza-termica-dayo-azul-150ml-ref-a003.aspx",
+    "brand": "Dayo",
+    "measure": "150 ML",
+    "category": "mision",
+    "subcategory": "ofertas",
+    "category_path": [
+      "mision",
+      "de",
+      "ofertas"
+    ]
+  },
+  {
+    "site": "Stock",
+    "site_id": "stock",
     "name": "FIAMBRE TIPO MORTADELA UPISA X KG",
     "price": 31700.0,
     "currency": "Gs.",
@@ -429208,78 +430117,6 @@
     "url": "https://www.stock.com.py/products/334322-mezcla-pchipa-guasu-jakaru-conge-750gr.aspx",
     "brand": "",
     "measure": "750 GR",
-    "category": "mision",
-    "subcategory": "ofertas",
-    "category_path": [
-      "mision",
-      "de",
-      "ofertas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TERMO D/INOX DAYO AZUL C/TAP 2L REF E003",
-    "price": 68900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/334416-termo-dinox-dayo-azul-ctap-2l-ref-e003.aspx",
-    "brand": "Dayo",
-    "measure": "2 LT",
-    "category": "mision",
-    "subcategory": "ofertas",
-    "category_path": [
-      "mision",
-      "de",
-      "ofertas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TERMO D/INOX DAYO BLAN C/TAP 2L REF E002",
-    "price": 68900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/334417-termo-dinox-dayo-blan-ctap-2l-ref-e002.aspx",
-    "brand": "Dayo",
-    "measure": "2 LT",
-    "category": "mision",
-    "subcategory": "ofertas",
-    "category_path": [
-      "mision",
-      "de",
-      "ofertas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TAZA TERM DAYO TURQUESA 150ML REF A004",
-    "price": 34900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/334434-taza-term-dayo-turquesa-150ml-ref-a004.aspx",
-    "brand": "Dayo",
-    "measure": "150 ML",
-    "category": "mision",
-    "subcategory": "ofertas",
-    "category_path": [
-      "mision",
-      "de",
-      "ofertas"
-    ]
-  },
-  {
-    "site": "Stock",
-    "site_id": "stock",
-    "name": "TAZA TERMICA DAYO AZUL 150ML REF A003",
-    "price": 34900.0,
-    "currency": "Gs.",
-    "image": "https://www.stock.com.py/images/thumbs/noDefaultImage_stock_500.gif",
-    "url": "https://www.stock.com.py/products/334435-taza-termica-dayo-azul-150ml-ref-a003.aspx",
-    "brand": "Dayo",
-    "measure": "150 ML",
     "category": "mision",
     "subcategory": "ofertas",
     "category_path": [
