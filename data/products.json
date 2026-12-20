@@ -1155,7 +1155,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO CHIPS CHOCOLATE 200gr",
-    "price": 10000.0,
+    "price": 9300.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/103388.png",
     "url": "https://www.supermas.com.py/budin-bimbo-chips-chocolate-200gr-p15646",
@@ -2403,7 +2403,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO C/ FRUTA 200gr",
-    "price": 10000.0,
+    "price": 9300.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/65521.jpg",
     "url": "https://www.supermas.com.py/budin-bimbo-c-fruta-200gr-p65367",
@@ -70963,7 +70963,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MERMELADA SAB. DE AREGUA 0 AZUCAR CIRUELA 400 GR",
-    "price": 16550.0,
+    "price": 10250.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/93838.jpg",
     "url": "https://www.supermas.com.py/mermelada-sab-de-aregua-0-azucar-ciruela-400-gr-p12813",
@@ -155123,7 +155123,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ACONDICIONADOR OLIO ORTIGA 420 ML",
-    "price": 27100.0,
+    "price": 33550.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90613.jpg",
     "url": "https://www.supermas.com.py/acondicionador-olio-ortiga-420-ml-p11708",
@@ -155155,7 +155155,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ACONDICIONADOR OLIO KERATINA 420 ML",
-    "price": 27100.0,
+    "price": 33550.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/acondicionador-olio-keratina-420-ml-p11710",
@@ -155171,7 +155171,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "SHAMPOO OLIO SEMILLA LINO 420 ML",
-    "price": 33550.0,
+    "price": 27100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90623.jpg",
     "url": "https://www.supermas.com.py/shampoo-olio-semilla-lino-420-ml-p11717",
@@ -196706,6 +196706,54 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "ALIMENTO P/GATO ATILA MIX 20kg BOLSA",
+    "price": 219200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/105085.jpg",
+    "url": "https://www.supermas.com.py/alimento-p-gato-atila-mix-20kg-bolsa-p26355",
+    "brand": "",
+    "measure": "20 KG",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ALIMENTO P/GATO CAT CHOW ADULTO xKG",
+    "price": 23500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/48532.jpg",
+    "url": "https://www.supermas.com.py/alimento-p-gato-cat-chow-adulto-xkg-p26698",
+    "brand": "",
+    "measure": "KG",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "PRONTO CAT 15 Kg. BOLSA",
+    "price": 143000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117817.jpg",
+    "url": "https://www.supermas.com.py/pronto-cat-15-kg-bolsa-p27357",
+    "brand": "",
+    "measure": "15 KG",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "ALIMENTO GATO PRONTO CAT  500 Gr.",
     "price": 9950.0,
     "currency": "Gs.",
@@ -197026,6 +197074,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "ALIM.P/ GATO PATITAS 500gr ADULTO",
+    "price": 14600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/135269.jpg",
+    "url": "https://www.supermas.com.py/alimp-gato-patitas-500gr-adulto-p45960",
+    "brand": "",
+    "measure": "500 GR",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "ALIM.GATO MASTER CAT RELLENO 3kg",
     "price": 83500.0,
     "currency": "Gs.",
@@ -197337,6 +197401,38 @@
     "url": "https://www.supermas.com.py/alim-gato-master-cat-gatitos-85gr-p66062",
     "brand": "",
     "measure": "85 GR",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ALIMENTO PARA PAJAROS IDEAL 400  GR",
+    "price": 11700.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31808.png",
+    "url": "https://www.supermas.com.py/alimento-para-pajaros-ideal-400-gr-p4695",
+    "brand": "",
+    "measure": "400 GR",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "SEMILLA MIJO FOODY 400GR",
+    "price": 9150.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31868.jpg",
+    "url": "https://www.supermas.com.py/semilla-mijo-foody-400gr-p4698",
+    "brand": "",
+    "measure": "400 GR",
     "category": "MASCOTAS",
     "subcategory": "MASCOTAS",
     "category_path": [
@@ -198946,6 +199042,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "GUIA Y PECHERA EXTENSIBLE 1.5X135 CM",
+    "price": 48900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/guia-y-pechera-extensible-15x135-cm-p46969",
+    "brand": "",
+    "measure": "",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "JUGUETE RATON DE PELUCHE A CUERDA - 12CM",
     "price": 25800.0,
     "currency": "Gs.",
@@ -199266,6 +199378,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "P´LUDOS COLONIA CON REPELENTE 150ML",
+    "price": 23000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/p-ludos-colonia-con-repelente-150ml-p56475",
+    "brand": "",
+    "measure": "150 ML",
+    "category": "MASCOTAS",
+    "subcategory": "MASCOTAS",
+    "category_path": [
+      "MASCOTAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "P´LUDOS COLONIA P/ MASCOTAS UNISEX 200CC",
     "price": 17850.0,
     "currency": "Gs.",
@@ -199469,118 +199597,6 @@
     "subcategory": "MASCOTAS",
     "category_path": [
       "MASCOTAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ALIMENTO P/GATO ATILA MIX 20kg BOLSA",
-    "price": 219200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/105085.jpg",
-    "url": "https://www.supermas.com.py/alimento-p-gato-atila-mix-20kg-bolsa-p26355",
-    "brand": "",
-    "measure": "20 KG",
-    "category": "ALIMENTO PARA GATOS",
-    "subcategory": "ALIMENTO PARA GATOS",
-    "category_path": [
-      "ALIMENTO PARA GATOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PRONTO CAT 15 Kg. BOLSA",
-    "price": 143000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117817.jpg",
-    "url": "https://www.supermas.com.py/pronto-cat-15-kg-bolsa-p27357",
-    "brand": "",
-    "measure": "15 KG",
-    "category": "ALIMENTO PARA GATOS",
-    "subcategory": "ALIMENTO PARA GATOS",
-    "category_path": [
-      "ALIMENTO PARA GATOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ALIM.P/ GATO PATITAS 500gr ADULTO",
-    "price": 14600.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/135269.jpg",
-    "url": "https://www.supermas.com.py/alimp-gato-patitas-500gr-adulto-p45960",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "ALIMENTO PARA GATOS",
-    "subcategory": "ALIMENTO PARA GATOS",
-    "category_path": [
-      "ALIMENTO PARA GATOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ALIMENTO PARA PAJAROS IDEAL 400  GR",
-    "price": 11700.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31808.png",
-    "url": "https://www.supermas.com.py/alimento-para-pajaros-ideal-400-gr-p4695",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "ALIMENTO PARA OTROS",
-    "subcategory": "ALIMENTO PARA OTROS",
-    "category_path": [
-      "ALIMENTO PARA OTROS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "SEMILLA MIJO FOODY 400GR",
-    "price": 9150.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31868.jpg",
-    "url": "https://www.supermas.com.py/semilla-mijo-foody-400gr-p4698",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "ALIMENTO PARA OTROS",
-    "subcategory": "ALIMENTO PARA OTROS",
-    "category_path": [
-      "ALIMENTO PARA OTROS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "GUIA Y PECHERA EXTENSIBLE 1.5X135 CM",
-    "price": 48900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/guia-y-pechera-extensible-15x135-cm-p46969",
-    "brand": "",
-    "measure": "",
-    "category": "HIGIENE DE MASCOTAS",
-    "subcategory": "HIGIENE DE MASCOTAS",
-    "category_path": [
-      "HIGIENE DE MASCOTAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "P´LUDOS COLONIA CON REPELENTE 150ML",
-    "price": 23000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/p-ludos-colonia-con-repelente-150ml-p56475",
-    "brand": "",
-    "measure": "150 ML",
-    "category": "HIGIENE DE MASCOTAS",
-    "subcategory": "HIGIENE DE MASCOTAS",
-    "category_path": [
-      "HIGIENE DE MASCOTAS"
     ]
   },
   {
