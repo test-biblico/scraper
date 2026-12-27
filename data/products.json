@@ -899,7 +899,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAN DULCE VENETO C/ FRUTAS 400gr",
-    "price": 10550.0,
+    "price": 9700.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/92379.png",
     "url": "https://www.supermas.com.py/pan-dulce-veneto-c-frutas-400gr-p12435",
@@ -1091,7 +1091,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO VAINILLA 200gr",
-    "price": 9300.0,
+    "price": 10000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/103390.png",
     "url": "https://www.supermas.com.py/budin-bimbo-vainilla-200gr-p15644",
@@ -1107,7 +1107,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO CHIPS CHOCOLATE 200gr",
-    "price": 9300.0,
+    "price": 10000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/103388.png",
     "url": "https://www.supermas.com.py/budin-bimbo-chips-chocolate-200gr-p15646",
@@ -2163,7 +2163,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BUDIN BIMBO C/ FRUTA 200gr",
-    "price": 9300.0,
+    "price": 10000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/65521.jpg",
     "url": "https://www.supermas.com.py/budin-bimbo-c-fruta-200gr-p65367",
@@ -13442,22 +13442,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "FIDEOS NAPOLI NIDO FINO 400GR",
-    "price": 4100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23254.jpeg",
-    "url": "https://www.supermas.com.py/fideos-napoli-nido-fino-400gr-p3007",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "FIDEOS NAPOLI CORTADITO 400  GR",
     "price": 4100.0,
     "currency": "Gs.",
@@ -13554,43 +13538,11 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "FIDEOS NAPOLI CORTADO  GRANDE 400  GR",
-    "price": 4100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23265.jpg",
-    "url": "https://www.supermas.com.py/fideos-napoli-cortado-grande-400-gr-p3017",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "FIDEOS NAPOLI MOSTACHOLI 400  GR",
     "price": 4100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23266.jpeg",
     "url": "https://www.supermas.com.py/fideos-napoli-mostacholi-400-gr-p3018",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "FIDEOS NAPOLI MOSTACHOLIN 400  GR",
-    "price": 4100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23267.jpeg",
-    "url": "https://www.supermas.com.py/fideos-napoli-mostacholin-400-gr-p3019",
     "brand": "",
     "measure": "400 GR",
     "category": "ALMACEN",
@@ -32002,6 +31954,54 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "POROTO SAN FRANCISCO 500 GRAMOS TIVA",
+    "price": 11150.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/138436.jpg",
+    "url": "https://www.supermas.com.py/poroto-san-francisco-500-gramos-tiva-p49213",
+    "brand": "",
+    "measure": "",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "POROTO CIDACOS ALUBIA EXTRA 290gr FCO",
+    "price": 13500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/poroto-cidacos-alubia-extra-290gr-fco-p61742",
+    "brand": "",
+    "measure": "290 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "POROTO CIDACOS ALUBIA EXTRA 570gr FCO",
+    "price": 17500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/poroto-cidacos-alubia-extra-570gr-fco-p61743",
+    "brand": "",
+    "measure": "570 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "ACEITE COCINERO OLIVA 1 LT",
     "price": 136300.0,
     "currency": "Gs.",
@@ -32377,22 +32377,6 @@
     "url": "https://www.supermas.com.py/aceite-ok-15-lt-p3401",
     "brand": "Ok",
     "measure": "1.5 LT",
-    "category": "ACEITES",
-    "subcategory": "ACEITES",
-    "category_path": [
-      "ACEITES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ACEITE MIRASOL 900 ML",
-    "price": 14550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/24817.png",
-    "url": "https://www.supermas.com.py/aceite-mirasol-900-ml-p3406",
-    "brand": "Mirasol",
-    "measure": "900 ML",
     "category": "ACEITES",
     "subcategory": "ACEITES",
     "category_path": [
@@ -72514,54 +72498,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "POROTO SAN FRANCISCO 500 GRAMOS TIVA",
-    "price": 11150.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/138436.jpg",
-    "url": "https://www.supermas.com.py/poroto-san-francisco-500-gramos-tiva-p49213",
-    "brand": "",
-    "measure": "",
-    "category": "LEGUMBRES",
-    "subcategory": "LEGUMBRES",
-    "category_path": [
-      "LEGUMBRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POROTO CIDACOS ALUBIA EXTRA 290gr FCO",
-    "price": 13500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/poroto-cidacos-alubia-extra-290gr-fco-p61742",
-    "brand": "",
-    "measure": "290 GR",
-    "category": "LEGUMBRES",
-    "subcategory": "LEGUMBRES",
-    "category_path": [
-      "LEGUMBRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POROTO CIDACOS ALUBIA EXTRA 570gr FCO",
-    "price": 17500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/poroto-cidacos-alubia-extra-570gr-fco-p61743",
-    "brand": "",
-    "measure": "570 GR",
-    "category": "LEGUMBRES",
-    "subcategory": "LEGUMBRES",
-    "category_path": [
-      "LEGUMBRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "MAIZ DULCE CIDACOS CONS.300gr FCO",
     "price": 15500.0,
     "currency": "Gs.",
@@ -105474,6 +105410,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PAN CHIP SUPERMAS PAQ",
+    "price": 6000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/12252.png",
+    "url": "https://www.supermas.com.py/pan-chip-supermas-paq-p1110",
+    "brand": "Superma",
+    "measure": "",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "COQUITO SUPERMAS X KG",
     "price": 13500.0,
     "currency": "Gs.",
@@ -105922,6 +105874,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PAN INTEGRAL SEMILLAS SUPERMAS PAQ 400GR",
+    "price": 7000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98547.png",
+    "url": "https://www.supermas.com.py/pan-integral-semillas-supermas-paq-400gr-p14369",
+    "brand": "Superma",
+    "measure": "400 GR",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "MASA PARA MBEJU SUPERMAS KG*",
     "price": 33800.0,
     "currency": "Gs.",
@@ -106114,6 +106082,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PAN TORTUGUITA SUPERMAS PAQ 4UN",
+    "price": 4000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/pan-tortuguita-supermas-paq-4un-p32770",
+    "brand": "Superma",
+    "measure": "4 UN",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "PAN DULCE SIN FRUTAS SUPERMAS 800GR",
     "price": 12500.0,
     "currency": "Gs.",
@@ -106162,12 +106146,44 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "LENGUA DE GATO X KG",
+    "price": 29900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/lengua-de-gato-x-kg-p1154",
+    "brand": "",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "MEDIALUNA SIN RELLENO SUPERMAS X KG",
     "price": 29000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/16309.jpg",
     "url": "https://www.supermas.com.py/medialuna-sin-relleno-supermas-x-kg-p1898",
     "brand": "Superma",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TORTA ECONOMICA SUPER MAS X KG",
+    "price": 30000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/210.png",
+    "url": "https://www.supermas.com.py/torta-economica-super-mas-x-kg-p2723",
+    "brand": "",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
     "subcategory": "PANADERIA Y CONFITERIA",
@@ -106290,6 +106306,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "TORTA DE CHOCOLATE MAS KG",
+    "price": 50900.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/torta-de-chocolate-mas-kg-p8220",
+    "brand": "",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "GALLETITA DE VAINILLA SUPERMAS KG",
     "price": 19000.0,
     "currency": "Gs.",
@@ -106327,6 +106359,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/94154.jpg",
     "url": "https://www.supermas.com.py/bollito-supermas-paq-x-kg-p12895",
+    "brand": "Superma",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "BOLLO CON DULCE DE LECHE SUPERMAS X KG",
+    "price": 29000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/95405.png",
+    "url": "https://www.supermas.com.py/bollo-con-dulce-de-leche-supermas-x-kg-p13332",
     "brand": "Superma",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
@@ -106391,6 +106439,38 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96947.jpg",
     "url": "https://www.supermas.com.py/pie-limon-kg-p13916",
+    "brand": "",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TORTA SUPERMAS X KG",
+    "price": 39000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/97028.jpg",
+    "url": "https://www.supermas.com.py/torta-supermas-x-kg-p13972",
+    "brand": "Superma",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "BOMBA DE QUESO X KG",
+    "price": 44700.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/bomba-de-queso-x-kg-p14132",
     "brand": "",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
@@ -106600,6 +106680,22 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/torta-personalizada-supermas-x-kg-p44929",
     "brand": "Superma",
+    "measure": "KG",
+    "category": "PANADERIA Y CONFITERIA",
+    "subcategory": "PANADERIA Y CONFITERIA",
+    "category_path": [
+      "PANADERIA Y CONFITERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TARTA DE DURAZNO X KG",
+    "price": 31400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/tarta-de-durazno-x-kg-p52788",
+    "brand": "",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
     "subcategory": "PANADERIA Y CONFITERIA",
