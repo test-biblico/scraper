@@ -2355,7 +2355,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAN DULCE DEUBEL C/FRUTA 400gr",
-    "price": 12500.0,
+    "price": 14500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/155622.jpg",
     "url": "https://www.supermas.com.py/pan-dulce-deubel-c-fruta-400gr-p66822",
@@ -2857,6 +2857,22 @@
     "url": "https://www.supermas.com.py/arroz-campobelo-500gr-p3126",
     "brand": "",
     "measure": "500 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ARROZ PRIMICIA ROJO 5 KG",
+    "price": 120650.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23580.jpg",
+    "url": "https://www.supermas.com.py/arroz-primicia-rojo-5-kg-p3128",
+    "brand": "Primicia",
+    "measure": "5 KG",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -4706,6 +4722,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "CONDIMENTO P/POLLO MOSTAZA ARCOIRIS 25 GR",
+    "price": 6545.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101223.jpg",
+    "url": "https://www.supermas.com.py/condimento-p-pollo-mostaza-arcoiris-25-gr-p599",
+    "brand": "",
+    "measure": "25 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "CONDIMENTO P/ POLLO CURRY ARCOIRIS 25 GR",
     "price": 6545.0,
     "currency": "Gs.",
@@ -5810,6 +5842,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "SALSA DE SOJA PRIMICIA 250 CC",
+    "price": 3750.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/25082.png",
+    "url": "https://www.supermas.com.py/salsa-de-soja-primicia-250-cc-p3444",
+    "brand": "Primicia",
+    "measure": "250 CC",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "SALSA DE SOJA PRIMICIA 450 CC",
     "price": 5100.0,
     "currency": "Gs.",
@@ -5865,38 +5913,6 @@
     "url": "https://www.supermas.com.py/salsa-de-soja-sanken-5lt-p3449",
     "brand": "",
     "measure": "5 LT",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "SALSA DE SOJA SANKEN 250 CC",
-    "price": 3400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/25089.jpg",
-    "url": "https://www.supermas.com.py/salsa-de-soja-sanken-250-cc-p3450",
-    "brand": "",
-    "measure": "250 CC",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "SALSA DE SOJA SANKEN 3 LT",
-    "price": 23000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/25090.jpeg",
-    "url": "https://www.supermas.com.py/salsa-de-soja-sanken-3-lt-p3451",
-    "brand": "",
-    "measure": "3 LT",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -8226,6 +8242,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "MANZANILLA ARCO IRIS 30  GR",
+    "price": 6450.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/77863.jpg",
+    "url": "https://www.supermas.com.py/manzanilla-arco-iris-30-gr-p8913",
+    "brand": "",
+    "measure": "30 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "KA'A HE'E ARCO IRIS 30  GR",
     "price": 3300.0,
     "currency": "Gs.",
@@ -9378,6 +9410,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PIMIENTA MOLIDA ARCOIRIS 50  GR",
+    "price": 11350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96198.jpg",
+    "url": "https://www.supermas.com.py/pimienta-molida-arcoiris-50-gr-p13706",
+    "brand": "",
+    "measure": "50 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "SALSA PICANTE VERDE TABASCO 150 ML",
     "price": 56150.0,
     "currency": "Gs.",
@@ -9401,6 +9449,22 @@
     "url": "https://www.supermas.com.py/condimento-para-guiso-arcoiris-25-gr-p14202",
     "brand": "",
     "measure": "25 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "PIMENTON DULCE ARCOIRIS 50  GR",
+    "price": 5500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98242.jpg",
+    "url": "https://www.supermas.com.py/pimenton-dulce-arcoiris-50-gr-p14206",
+    "brand": "",
+    "measure": "50 GR",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -9705,6 +9769,22 @@
     "url": "https://www.supermas.com.py/condimento-knorr-horno-limon-oregano-21gr-p15890",
     "brand": "",
     "measure": "21 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CONDIMENTO ARCOIRIS P/CERDO AL HORNO 25gr",
+    "price": 6290.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/107581.jpg",
+    "url": "https://www.supermas.com.py/condimento-arcoiris-p-cerdo-al-horno-25gr-p16692",
+    "brand": "",
+    "measure": "25 GR",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -23906,22 +23986,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ALFAJOR HAVANNA FLOW PACK CACAO",
-    "price": 9350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/70256.jpg",
-    "url": "https://www.supermas.com.py/alfajor-havanna-flow-pack-cacao-p61386",
-    "brand": "",
-    "measure": "",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "CARAMELO EMABRE CHOCOLATE 150gr 23un",
     "price": 6600.0,
     "currency": "Gs.",
@@ -26386,6 +26450,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "GALLETA MOLIDA ARCO IRIS 800  GR",
+    "price": 7608.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23000.jpg",
+    "url": "https://www.supermas.com.py/galleta-molida-arco-iris-800-gr-p2959",
+    "brand": "",
+    "measure": "800 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "AZUCAR ARCO IRIS IMPALPABLE 250  GR",
     "price": 4250.0,
     "currency": "Gs.",
@@ -26393,6 +26473,22 @@
     "url": "https://www.supermas.com.py/azucar-arco-iris-impalpable-250-gr-p2960",
     "brand": "",
     "measure": "250 GR",
+    "category": "ALMACEN",
+    "subcategory": "ALMACEN",
+    "category_path": [
+      "ALMACEN"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "AZUCAR ARCO IRIS IMPALPABLE 500  GR",
+    "price": 8400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23009.jpg",
+    "url": "https://www.supermas.com.py/azucar-arco-iris-impalpable-500-gr-p2961",
+    "brand": "",
+    "measure": "500 GR",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -27369,22 +27465,6 @@
     "url": "https://www.supermas.com.py/harina-p-pizza-morixe-1kg-p38467",
     "brand": "",
     "measure": "1 KG",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "AZUCAR PRIMICIA SAQUITOS 100x5gr",
-    "price": 16500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/azucar-primicia-saquitos-100x5gr-p38680",
-    "brand": "Primicia",
-    "measure": "5 GR",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -29335,22 +29415,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/132205.png",
     "url": "https://www.supermas.com.py/refr-caricia-frutilla-10lts-100g-30-p42775",
-    "brand": "",
-    "measure": "10 LTS",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "REFR. CARICIA NARANJA 10LTS 100G (30)",
-    "price": 7950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/132206.png",
-    "url": "https://www.supermas.com.py/refr-caricia-naranja-10lts-100g-30-p42776",
     "brand": "",
     "measure": "10 LTS",
     "category": "ALMACEN",
@@ -31330,22 +31394,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "POROTO SAN FRANCISCO 500 G MICKEY",
-    "price": 13800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/117849.jpg",
-    "url": "https://www.supermas.com.py/poroto-san-francisco-500-g-mickey-p27410",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "POROTO COLORADO MICKEY 200 G",
     "price": 7400.0,
     "currency": "Gs.",
@@ -31945,54 +31993,6 @@
     "url": "https://www.supermas.com.py/champinon-bon-gusto-en-lata-114gr-p64000",
     "brand": "",
     "measure": "114 GR",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POROTO ROJO EL CARRETERO 1kg",
-    "price": 11550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/poroto-rojo-el-carretero-1kg-p66611",
-    "brand": "",
-    "measure": "1 KG",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "CHOCLO BOM GUSTO 2 KG",
-    "price": 43450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/choclo-bom-gusto-2-kg-p66994",
-    "brand": "",
-    "measure": "2 KG",
-    "category": "ALMACEN",
-    "subcategory": "ALMACEN",
-    "category_path": [
-      "ALMACEN"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PULPA TAMIZADA PONTEVEDRA 1.020 KG",
-    "price": 9350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/100833.png",
-    "url": "https://www.supermas.com.py/pulpa-tamizada-pontevedra-1020-kg-p379",
-    "brand": "",
-    "measure": "1.020 KG",
     "category": "ALMACEN",
     "subcategory": "ALMACEN",
     "category_path": [
@@ -36323,7 +36323,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "SALSA BARBACOA LINEA S/AZ 350gr POTE",
-    "price": 46550.0,
+    "price": 18620.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/salsa-barbacoa-linea-s-az-350gr-pote-p63258",
@@ -36339,7 +36339,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "KETCHUP LINEA S/AZ 350gr POTE",
-    "price": 35350.0,
+    "price": 14140.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/ketchup-linea-s-az-350gr-pote-p63259",
@@ -36355,7 +36355,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MOSTAZA LINEA S/AZ 350gr POTE",
-    "price": 41600.0,
+    "price": 16640.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/mostaza-linea-s-az-350gr-pote-p63260",
@@ -39378,22 +39378,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YERBA TARAGUI NARANJA 500GR",
-    "price": 22800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/18093.jpg",
-    "url": "https://www.supermas.com.py/yerba-taragui-naranja-500gr-p2216",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YERBA MATE CAMPESINO X 1 KG",
     "price": 15000.0,
     "currency": "Gs.",
@@ -39705,22 +39689,6 @@
     "url": "https://www.supermas.com.py/mate-cocido-pajarito-soluble-75-gr-p2359",
     "brand": "",
     "measure": "75 GR",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YERBA COLON TRAD SEMI GR 500  GR",
-    "price": 6950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/19091.png",
-    "url": "https://www.supermas.com.py/yerba-colon-trad-semi-gr-500-gr-p2389",
-    "brand": "",
-    "measure": "500 GR",
     "category": "YERBA",
     "subcategory": "YERBA",
     "category_path": [
@@ -42114,22 +42082,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YERBA INDEGA MOL. FINA 5 KG",
-    "price": 68350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/120960.jpg",
-    "url": "https://www.supermas.com.py/yerba-indega-mol-fina-5-kg-p30759",
-    "brand": "",
-    "measure": "5 KG",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YERBA MATE ORGANICA JEROVIA 500gr BOLSA",
     "price": 15650.0,
     "currency": "Gs.",
@@ -42185,22 +42137,6 @@
     "url": "https://www.supermas.com.py/yerba-menta-limon-santo-tomas-500gr-p31401",
     "brand": "",
     "measure": "500 GR",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YERBA MATE CLASICA  SANTO TOMAS 250gr",
-    "price": 4250.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121568.png",
-    "url": "https://www.supermas.com.py/yerba-mate-clasica-santo-tomas-250gr-p31403",
-    "brand": "",
-    "measure": "250 GR",
     "category": "YERBA",
     "subcategory": "YERBA",
     "category_path": [
@@ -42599,22 +42535,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/133917.png",
     "url": "https://www.supermas.com.py/yerba-mate-santo-tomas-menta-y-boldo-100-gr-x20un-p44543",
-    "brand": "",
-    "measure": "100 GR",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YERBA MATE SANTO TOMAS MENTA Y LIMON 100 GR X20UN",
-    "price": 2100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/133918.png",
-    "url": "https://www.supermas.com.py/yerba-mate-santo-tomas-menta-y-limon-100-gr-x20un-p44544",
     "brand": "",
     "measure": "100 GR",
     "category": "YERBA",
@@ -43474,22 +43394,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YERBA S.TOMAS FRUTOS ROJOS 500GR",
-    "price": 12350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/150506.png",
-    "url": "https://www.supermas.com.py/yerba-stomas-frutos-rojos-500gr-p61615",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "YERBA",
-    "subcategory": "YERBA",
-    "category_path": [
-      "YERBA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YERBA S.TOMAS POMELO 500GR",
     "price": 12350.0,
     "currency": "Gs.",
@@ -44169,6 +44073,22 @@
     "url": "https://www.supermas.com.py/oblea-arcor-bon-o-bon-blanco-30gr-p2219",
     "brand": "",
     "measure": "30 GR",
+    "category": "GALLETITAS",
+    "subcategory": "GALLETITAS",
+    "category_path": [
+      "GALLETITAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "BIZCOCHO 9 DE ORO A GRIDULCE 100  GR",
+    "price": 3150.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/18466.jpg",
+    "url": "https://www.supermas.com.py/bizcocho-9-de-oro-a-gridulce-100-gr-p2256",
+    "brand": "",
+    "measure": "100 GR",
     "category": "GALLETITAS",
     "subcategory": "GALLETITAS",
     "category_path": [
@@ -53394,6 +53314,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PICADILLO DE CARNE INDEGA 90 gr.",
+    "price": 3400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/26130.png",
+    "url": "https://www.supermas.com.py/picadillo-de-carne-indega-90-gr-p3718",
+    "brand": "",
+    "measure": "90 GR",
+    "category": "ENLATADOS",
+    "subcategory": "ENLATADOS",
+    "category_path": [
+      "ENLATADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "SARDINA NORTE ACEITE 125 GR",
     "price": 6400.0,
     "currency": "Gs.",
@@ -53714,22 +53650,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ATUN RALLADO EN ACEITE INDEMAR 160g",
-    "price": 7600.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/120300.jpg",
-    "url": "https://www.supermas.com.py/atun-rallado-en-aceite-indemar-160g-p30069",
-    "brand": "Indemar",
-    "measure": "160 GR",
-    "category": "ENLATADOS",
-    "subcategory": "ENLATADOS",
-    "category_path": [
-      "ENLATADOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ATUN RALLADO EN AGUA INDEMAR 160g",
     "price": 7600.0,
     "currency": "Gs.",
@@ -53816,22 +53736,6 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121879.jpg",
     "url": "https://www.supermas.com.py/atun-del-mar-desmal-aceite-170gr-arcor-p31755",
     "brand": "Del Mar",
-    "measure": "170 GR",
-    "category": "ENLATADOS",
-    "subcategory": "ENLATADOS",
-    "category_path": [
-      "ENLATADOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ATUN DEL MAR DESM.AL NATURAL 170gr ARCOR",
-    "price": 8350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121880.jpg",
-    "url": "https://www.supermas.com.py/atun-del-mar-desmal-natural-170gr-arcor-p31756",
-    "brand": "Natura",
     "measure": "170 GR",
     "category": "ENLATADOS",
     "subcategory": "ENLATADOS",
@@ -54061,6 +53965,22 @@
     "subcategory": "ENLATADOS",
     "category_path": [
       "ENLATADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "PULPA TAMIZADA PONTEVEDRA 1.020 KG",
+    "price": 9350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/100833.png",
+    "url": "https://www.supermas.com.py/pulpa-tamizada-pontevedra-1020-kg-p379",
+    "brand": "",
+    "measure": "1.020 KG",
+    "category": "TOMATES",
+    "subcategory": "TOMATES",
+    "category_path": [
+      "TOMATES"
     ]
   },
   {
@@ -57081,22 +57001,6 @@
     "url": "https://www.supermas.com.py/cereal-nesquik-duo-210gr-p60474",
     "brand": "",
     "measure": "210 GR",
-    "category": "CEREALES",
-    "subcategory": "CEREALES",
-    "category_path": [
-      "CEREALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "CEREAL FRUTI AROS 750gr TU CEREAL",
-    "price": 19000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/cereal-fruti-aros-750gr-tu-cereal-p64581",
-    "brand": "",
-    "measure": "750 GR",
     "category": "CEREALES",
     "subcategory": "CEREALES",
     "category_path": [
@@ -60658,22 +60562,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "EXPECTORANTE 2 X 25 GR AMAMBY ,EUCALIPTO ,JAGUARUN",
-    "price": 2050.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/118789.jpg",
-    "url": "https://www.supermas.com.py/expectorante-2-x-25-gr-amamby-eucalipto-jaguarun-p28445",
-    "brand": "",
-    "measure": "25 GR",
-    "category": "TÉ",
-    "subcategory": "TÉ",
-    "category_path": [
-      "TÉ"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "COLESTEROL X 25 ÑANDUPA.BURRO,KAA",
     "price": 1980.0,
     "currency": "Gs.",
@@ -62242,6 +62130,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "ESENCIA  AZAHAR COPALSA 120 ML",
+    "price": 4200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/17338_resultado.jpg",
+    "url": "https://www.supermas.com.py/esencia-azahar-copalsa-120-ml-p2054",
+    "brand": "",
+    "measure": "120 ML",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "ESENCIA COPALSA NARANJA 120 CC",
     "price": 4200.0,
     "currency": "Gs.",
@@ -62338,6 +62242,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "COLORANTE COPALSA AMARILLO 1 LT",
+    "price": 15600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/17350.jpg",
+    "url": "https://www.supermas.com.py/colorante-copalsa-amarillo-1-lt-p2066",
+    "brand": "",
+    "measure": "1 LT",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "POLVO DE HORNEAR COPALSA 1 KG",
     "price": 21850.0,
     "currency": "Gs.",
@@ -62375,6 +62295,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/17356.jpg",
     "url": "https://www.supermas.com.py/esencia-copalsa-banana-120-cc-p2070",
+    "brand": "",
+    "measure": "120 CC",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "COLORANTE COPALSA AMARILLO 120 CC",
+    "price": 4400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/17357.jpg",
+    "url": "https://www.supermas.com.py/colorante-copalsa-amarillo-120-cc-p2071",
     "brand": "",
     "measure": "120 CC",
     "category": "PREPARADO POSTRES",
@@ -63106,6 +63042,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "GRANA ARCO IRIS VERDE 50 GR",
+    "price": 3000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/17460.jpg",
+    "url": "https://www.supermas.com.py/grana-arco-iris-verde-50-gr-p2124",
+    "brand": "",
+    "measure": "50 GR",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "GRANA ARCO IRIS MULTICOLOR 50  GR",
     "price": 3150.0,
     "currency": "Gs.",
@@ -63497,6 +63449,22 @@
     "url": "https://www.supermas.com.py/esencia-copalsa-panettone-1-lt-p5933",
     "brand": "",
     "measure": "1 LT",
+    "category": "PREPARADO POSTRES",
+    "subcategory": "PREPARADO POSTRES",
+    "category_path": [
+      "PREPARADO POSTRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "EXTRACTO DE MALTA COPALSA 1 KG",
+    "price": 33700.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/58675.jpg",
+    "url": "https://www.supermas.com.py/extracto-de-malta-copalsa-1-kg-p5934",
+    "brand": "",
+    "measure": "1 KG",
     "category": "PREPARADO POSTRES",
     "subcategory": "PREPARADO POSTRES",
     "category_path": [
@@ -65159,22 +65127,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/mezcla-p-torta-apti-choco-400g-p47426",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "PREPARADO POSTRES",
-    "subcategory": "PREPARADO POSTRES",
-    "category_path": [
-      "PREPARADO POSTRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "APTI MEZCLA P/TORTA VAINILLA 400G",
-    "price": 7300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/136682.jpg",
-    "url": "https://www.supermas.com.py/apti-mezcla-p-torta-vainilla-400g-p47444",
     "brand": "",
     "measure": "400 GR",
     "category": "PREPARADO POSTRES",
@@ -68082,22 +68034,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "VINAGRE ALCAZAR DE ALCOHOL X 500  GR",
-    "price": 7450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/24570.jpg",
-    "url": "https://www.supermas.com.py/vinagre-alcazar-de-alcohol-x-500-gr-p3354",
-    "brand": "Alcazar",
-    "measure": "500 GR",
-    "category": "VINAGRES",
-    "subcategory": "VINAGRES",
-    "category_path": [
-      "VINAGRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "VINAGRE ABADIA DE VINO TINTO X 500  GR",
     "price": 4950.0,
     "currency": "Gs.",
@@ -68329,38 +68265,6 @@
     "url": "https://www.supermas.com.py/vinagre-castelo-limon-750-ml-p3371",
     "brand": "",
     "measure": "750 ML",
-    "category": "VINAGRES",
-    "subcategory": "VINAGRES",
-    "category_path": [
-      "VINAGRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "VINAGRE CASTELO ALCOHOL 500 ML",
-    "price": 4450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/62006.jpg",
-    "url": "https://www.supermas.com.py/vinagre-castelo-alcohol-500-ml-p6222",
-    "brand": "",
-    "measure": "500 ML",
-    "category": "VINAGRES",
-    "subcategory": "VINAGRES",
-    "category_path": [
-      "VINAGRES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "VINAGRE DE ALCOHOL LA COPA 4.075 CC",
-    "price": 28950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/6585.jpg",
-    "url": "https://www.supermas.com.py/vinagre-de-alcohol-la-copa-4075-cc-p6684",
-    "brand": "",
-    "measure": "4.075 CC",
     "category": "VINAGRES",
     "subcategory": "VINAGRES",
     "category_path": [
@@ -68745,6 +68649,22 @@
     "url": "https://www.supermas.com.py/vinagre-primicia-alcohol-5lt-p64400",
     "brand": "Primicia",
     "measure": "5 LT",
+    "category": "VINAGRES",
+    "subcategory": "VINAGRES",
+    "category_path": [
+      "VINAGRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "VINAGRE ALCOHOL PRIMICIA 750CC",
+    "price": 7300.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/vinagre-alcohol-primicia-750cc-p65219",
+    "brand": "Primicia",
+    "measure": "750 CC",
     "category": "VINAGRES",
     "subcategory": "VINAGRES",
     "category_path": [
@@ -69177,6 +69097,38 @@
     "url": "https://www.supermas.com.py/dulce-leche-lactolanda-1-kg-p2406",
     "brand": "Lactolanda",
     "measure": "1 KG",
+    "category": "DULCES Y MERMELADAS",
+    "subcategory": "DULCES Y MERMELADAS",
+    "category_path": [
+      "DULCES Y MERMELADAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "MIEL DE ABEJA INDEMIEL 300  GR",
+    "price": 24050.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/19124.jpg",
+    "url": "https://www.supermas.com.py/miel-de-abeja-indemiel-300-gr-p2412",
+    "brand": "",
+    "measure": "300 GR",
+    "category": "DULCES Y MERMELADAS",
+    "subcategory": "DULCES Y MERMELADAS",
+    "category_path": [
+      "DULCES Y MERMELADAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "MIEL DE ABEJA INDEMIEL 500  GR",
+    "price": 32250.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/19125.png",
+    "url": "https://www.supermas.com.py/miel-de-abeja-indemiel-500-gr-p2413",
+    "brand": "",
+    "measure": "500 GR",
     "category": "DULCES Y MERMELADAS",
     "subcategory": "DULCES Y MERMELADAS",
     "category_path": [
@@ -70345,6 +70297,22 @@
     "url": "https://www.supermas.com.py/dulce-de-leche-la-fortuna-450gr-p8300",
     "brand": "La Fortuna",
     "measure": "450 GR",
+    "category": "DULCES Y MERMELADAS",
+    "subcategory": "DULCES Y MERMELADAS",
+    "category_path": [
+      "DULCES Y MERMELADAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "DULCE DE LECHE SAN LOREN 190  GR",
+    "price": 6250.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/75357.jpg",
+    "url": "https://www.supermas.com.py/dulce-de-leche-san-loren-190-gr-p8455",
+    "brand": "",
+    "measure": "190 GR",
     "category": "DULCES Y MERMELADAS",
     "subcategory": "DULCES Y MERMELADAS",
     "category_path": [
@@ -72626,6 +72594,54 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "POROTO SAN FRANCISCO INDEGA 500  GR",
+    "price": 17350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/23880.jpeg",
+    "url": "https://www.supermas.com.py/poroto-san-francisco-indega-500-gr-p3196",
+    "brand": "",
+    "measure": "500 GR",
+    "category": "LEGUMBRES",
+    "subcategory": "LEGUMBRES",
+    "category_path": [
+      "LEGUMBRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "POROTO ROJO EL CARRETERO 1kg",
+    "price": 11550.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/poroto-rojo-el-carretero-1kg-p66611",
+    "brand": "",
+    "measure": "1 KG",
+    "category": "LEGUMBRES",
+    "subcategory": "LEGUMBRES",
+    "category_path": [
+      "LEGUMBRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CHOCLO BOM GUSTO 2 KG",
+    "price": 43450.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/choclo-bom-gusto-2-kg-p66994",
+    "brand": "",
+    "measure": "2 KG",
+    "category": "LEGUMBRES",
+    "subcategory": "LEGUMBRES",
+    "category_path": [
+      "LEGUMBRES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "RABADILLA X KG",
     "price": 66900.0,
     "currency": "Gs.",
@@ -72675,7 +72691,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "CARNAZA NEGRA X KG",
-    "price": 65900.0,
+    "price": 54500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/1020.png",
     "url": "https://www.supermas.com.py/carnaza-negra-x-kg-p982",
@@ -72691,7 +72707,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "BOLA DE LOMO X KG",
-    "price": 59900.0,
+    "price": 52900.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/1030.png",
     "url": "https://www.supermas.com.py/bola-de-lomo-x-kg-p1018",
@@ -72899,7 +72915,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PALETA DE CERDO X KG",
-    "price": 17900.0,
+    "price": 14900.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/1320.png",
     "url": "https://www.supermas.com.py/paleta-de-cerdo-x-kg-p1368",
@@ -72978,24 +72994,8 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "LOMITO CERDO X KG",
-    "price": 31500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/1410.jpg",
-    "url": "https://www.supermas.com.py/lomito-cerdo-x-kg-p1530",
-    "brand": "",
-    "measure": "KG",
-    "category": "CARNES Y POLLOS",
-    "subcategory": "CARNES Y POLLOS",
-    "category_path": [
-      "CARNES Y POLLOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "HIGADO X KG",
-    "price": 14900.0,
+    "price": 12900.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/1700.jpg",
     "url": "https://www.supermas.com.py/higado-x-kg-p2008",
@@ -73075,7 +73075,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "COLITA CUADRIL PUL X KG",
-    "price": 57500.0,
+    "price": 53500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7158.png",
     "url": "https://www.supermas.com.py/colita-cuadril-pul-x-kg-p7682",
@@ -73138,11 +73138,11 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "BOLA DE LOMO ENTERO X KG",
-    "price": 51500.0,
+    "name": "LOMITO ENVASADO NEULAND X KG",
+    "price": 154800.0,
     "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/80443.png",
-    "url": "https://www.supermas.com.py/bola-de-lomo-entero-x-kg-p9428",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7885.png",
+    "url": "https://www.supermas.com.py/lomito-envasado-neuland-x-kg-p9080",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -73266,6 +73266,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PUCHERO ESPECIAL CONGELADO NEULAND X KG",
+    "price": 20950.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98917.png",
+    "url": "https://www.supermas.com.py/puchero-especial-congelado-neuland-x-kg-p14451",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "MOLIDA ESPECIAL NEULAND X 450",
     "price": 26450.0,
     "currency": "Gs.",
@@ -73287,6 +73303,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98962.png",
     "url": "https://www.supermas.com.py/costeleta-vacuna-x-kg-p14487",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "MILANESA ESPECIAL NEULAND X KG",
+    "price": 90000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99103.png",
+    "url": "https://www.supermas.com.py/milanesa-especial-neuland-x-kg-p14528",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -73383,6 +73415,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99726.png",
     "url": "https://www.supermas.com.py/lomo-entero-envasado-x-kg-p14782",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "ENTRECOSTILLA NEULAND  X KG",
+    "price": 102000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99762.jpg",
+    "url": "https://www.supermas.com.py/entrecostilla-neuland-x-kg-p14813",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -73763,7 +73811,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TAPA CUADRIL C PUL X KG",
-    "price": 72500.0,
+    "price": 64900.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87813.jpg",
     "url": "https://www.supermas.com.py/tapa-cuadril-c-pul-x-kg-p41348",
@@ -73847,6 +73895,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/costilla-encuadre-cong-x-kg-p44157",
+    "brand": "",
+    "measure": "KG",
+    "category": "CARNES Y POLLOS",
+    "subcategory": "CARNES Y POLLOS",
+    "category_path": [
+      "CARNES Y POLLOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "RABO ESPECIAL NEULAND X KG",
+    "price": 28750.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90923.jpg",
+    "url": "https://www.supermas.com.py/rabo-especial-neuland-x-kg-p46204",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -74498,22 +74562,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "POLLO ENTERO DESH PECHUGON UNID",
-    "price": 35200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5540.jpg",
-    "url": "https://www.supermas.com.py/pollo-entero-desh-pechugon-unid-p5910",
-    "brand": "",
-    "measure": "",
-    "category": "CARNES Y POLLOS",
-    "subcategory": "CARNES Y POLLOS",
-    "category_path": [
-      "CARNES Y POLLOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "POLLO SUPER C/M FRESCO PECHUGON X KG",
     "price": 14850.0,
     "currency": "Gs.",
@@ -74754,22 +74802,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PECHUMILA PECHUGON PAQUETE X UNIDAD",
-    "price": 4000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98519.png",
-    "url": "https://www.supermas.com.py/pechumila-pechugon-paquete-x-unidad-p14349",
-    "brand": "",
-    "measure": "",
-    "category": "CARNES Y POLLOS",
-    "subcategory": "CARNES Y POLLOS",
-    "category_path": [
-      "CARNES Y POLLOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PECHUMILA  PECHUGON 800  GR",
     "price": 27100.0,
     "currency": "Gs.",
@@ -74887,22 +74919,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/67629.jpg",
     "url": "https://www.supermas.com.py/puchero-mixto-cong-pechugon-kg-p40047",
-    "brand": "",
-    "measure": "KG",
-    "category": "CARNES Y POLLOS",
-    "subcategory": "CARNES Y POLLOS",
-    "category_path": [
-      "CARNES Y POLLOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POLLO ESPECIAL S/M PECHUGON X KG",
-    "price": 17300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/pollo-especial-s-m-pechugon-x-kg-p40926",
     "brand": "",
     "measure": "KG",
     "category": "CARNES Y POLLOS",
@@ -76088,22 +76104,6 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/6669.png",
     "url": "https://www.supermas.com.py/leche-crecimiento-los-colonos-1-lt-p6817",
     "brand": "",
-    "measure": "1 LT",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "LECHE TREBOL ULTRA DESCREMADA  SACHET 1 LT",
-    "price": 6050.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71035.png",
-    "url": "https://www.supermas.com.py/leche-trebol-ultra-descremada-sachet-1-lt-p7546",
-    "brand": "Trebol",
     "measure": "1 LT",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
@@ -78978,22 +78978,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YOGURT LACTOLANDA VAINILLA 900 GR",
-    "price": 10800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13188.png",
-    "url": "https://www.supermas.com.py/yogurt-lactolanda-vainilla-900-gr-p1361",
-    "brand": "Lactolanda",
-    "measure": "900 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YOGHURT LACTOLANDA POTE COCO 140  GR",
     "price": 2200.0,
     "currency": "Gs.",
@@ -79394,22 +79378,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YOGHURT LACTOLANDA POTE PIÑA 350  GR",
-    "price": 4300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13227.jpg",
-    "url": "https://www.supermas.com.py/yoghurt-lactolanda-pote-pina-350-gr-p1389",
-    "brand": "Lactolanda",
-    "measure": "350 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YOGHURT FRUTTIGURT BANANA 1 LT",
     "price": 8150.0,
     "currency": "Gs.",
@@ -79746,43 +79714,11 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YOGHURT BIO VITAL LIGHT FRUTILLA 900  GR",
-    "price": 12100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71105.jpg",
-    "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-frutilla-900-gr-p7558",
-    "brand": "",
-    "measure": "900 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YOGHURT BIO VITAL LIGHT VAINILLA 900  GR",
     "price": 12100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71108.jpg",
     "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-vainilla-900-gr-p7559",
-    "brand": "",
-    "measure": "900 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YOGHURT BIO VITAL LIGHT COCO 900  GR",
-    "price": 12100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/71111.jpg",
-    "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-coco-900-gr-p7561",
     "brand": "",
     "measure": "900 GR",
     "category": "LACTEOS",
@@ -79801,22 +79737,6 @@
     "url": "https://www.supermas.com.py/yoghurt-bio-vital-light-manzana-kiwi-900-gr-p7563",
     "brand": "",
     "measure": "900 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YOGHURT DIET TREBOL COCO 140 GR",
-    "price": 2350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7290.png",
-    "url": "https://www.supermas.com.py/yoghurt-diet-trebol-coco-140-gr-p7946",
-    "brand": "Trebol",
-    "measure": "140 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -80418,22 +80338,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "YOGHURT KISSY COCO SACHET 1 LT",
-    "price": 8150.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87507.jpg",
-    "url": "https://www.supermas.com.py/yoghurt-kissy-coco-sachet-1-lt-p10847",
-    "brand": "",
-    "measure": "1 LT",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "YOGHURT LA PRADERA COCO  1 LT",
     "price": 7950.0,
     "currency": "Gs.",
@@ -80455,38 +80359,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90493.jpg",
     "url": "https://www.supermas.com.py/bebida-tambo-blanco-vainilla-500-ml-p11638",
-    "brand": "",
-    "measure": "500 ML",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "BEBIDA TAMBO BLANCO COCO 500 ML",
-    "price": 3050.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90494.jpg",
-    "url": "https://www.supermas.com.py/bebida-tambo-blanco-coco-500-ml-p11639",
-    "brand": "",
-    "measure": "500 ML",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "BEBIDA TAMBO BLANCO FRUTILLA 500 ML",
-    "price": 3050.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90495.jpg",
-    "url": "https://www.supermas.com.py/bebida-tambo-blanco-frutilla-500-ml-p11640",
     "brand": "",
     "measure": "500 ML",
     "category": "LACTEOS",
@@ -80770,22 +80642,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "BEBIDA FERMENTADA FRUTILLA LOS COLONOS 1 LT",
-    "price": 6600.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96353.jpg",
-    "url": "https://www.supermas.com.py/bebida-fermentada-frutilla-los-colonos-1-lt-p13733",
-    "brand": "",
-    "measure": "1 LT",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "BEBIDA FERMENTADA FRUTILLA LOS COLONOS 500 ML",
     "price": 3450.0,
     "currency": "Gs.",
@@ -80951,22 +80807,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/97250.jpg",
     "url": "https://www.supermas.com.py/yoghurt-ent-frutilla-los-colonos-350-gr-p14010",
-    "brand": "",
-    "measure": "350 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "YOGHURT ENT VAINILLA LOS COLONOS 350  GR",
-    "price": 4400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/97251.jpg",
-    "url": "https://www.supermas.com.py/yoghurt-ent-vainilla-los-colonos-350-gr-p14011",
     "brand": "",
     "measure": "350 GR",
     "category": "LACTEOS",
@@ -83170,22 +83010,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ARROZ CON LECHE DOÑA ANGELA 200  GR",
-    "price": 4100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13080.png",
-    "url": "https://www.supermas.com.py/arroz-con-leche-dona-angela-200-gr-p1296",
-    "brand": "Doña Angela",
-    "measure": "200 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "POSTRE KISSI KIDS VAINILLA 2 X 100  GR",
     "price": 3650.0,
     "currency": "Gs.",
@@ -83225,22 +83049,6 @@
     "url": "https://www.supermas.com.py/gelatina-dietalat-manzana-verde-180-gr-p9558",
     "brand": "",
     "measure": "180 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "GELATINA LA PRADERA FRUTILLA 120 GR",
-    "price": 1650.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/84002.jpg",
-    "url": "https://www.supermas.com.py/gelatina-la-pradera-frutilla-120-gr-p10107",
-    "brand": "La Pradera",
-    "measure": "120 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -83320,22 +83128,6 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/93266.jpg",
     "url": "https://www.supermas.com.py/postre-la-pradera-chocolate-120-gr-p12659",
     "brand": "La Pradera",
-    "measure": "120 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "LACTOMIX PULPA DURAZNO EN POTE 120  GR",
-    "price": 2750.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96141.jpg",
-    "url": "https://www.supermas.com.py/lactomix-pulpa-durazno-en-pote-120-gr-p13654",
-    "brand": "",
     "measure": "120 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
@@ -83577,22 +83369,6 @@
     "url": "https://www.supermas.com.py/postre-cremoso-vainilla-120gr-la-fortuna-p33438",
     "brand": "La Fortuna",
     "measure": "120 GR",
-    "category": "LACTEOS",
-    "subcategory": "LACTEOS",
-    "category_path": [
-      "LACTEOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POSTRE CREMOSO CHOCOLATE DOÑA ANGELA 110GR",
-    "price": 3300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/129870.jpg",
-    "url": "https://www.supermas.com.py/postre-cremoso-chocolate-dona-angela-110gr-p40323",
-    "brand": "Doña Angela",
-    "measure": "110 GR",
     "category": "LACTEOS",
     "subcategory": "LACTEOS",
     "category_path": [
@@ -87522,22 +87298,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "AGUA BES SIN GAS 10 LT",
-    "price": 14950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/70366.jpg",
-    "url": "https://www.supermas.com.py/agua-bes-sin-gas-10-lt-p7405",
-    "brand": "Bes",
-    "measure": "10 LT",
-    "category": "BEBIDAS",
-    "subcategory": "BEBIDAS",
-    "category_path": [
-      "BEBIDAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "AGUA BES SIN GAS 5 LT",
     "price": 7250.0,
     "currency": "Gs.",
@@ -90866,22 +90626,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PACK X2 FRUTIKA DURAZNO 1 LT",
-    "price": 14400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/92558.png",
-    "url": "https://www.supermas.com.py/pack-x2-frutika-durazno-1-lt-p15862",
-    "brand": "",
-    "measure": "1 LT",
-    "category": "BEBIDAS",
-    "subcategory": "BEBIDAS",
-    "category_path": [
-      "BEBIDAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PACK X2 FRUTIKA MANZANA 1 LT",
     "price": 14400.0,
     "currency": "Gs.",
@@ -90905,22 +90649,6 @@
     "url": "https://www.supermas.com.py/pack-jugo-del-valle-naranja-pet-6x250ml-p26380",
     "brand": "",
     "measure": "250 ML",
-    "category": "BEBIDAS",
-    "subcategory": "BEBIDAS",
-    "category_path": [
-      "BEBIDAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "JUGO DEL VALLE FRUTAS TROPICALES 1,5Lt",
-    "price": 8200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/116711.jpg",
-    "url": "https://www.supermas.com.py/jugo-del-valle-frutas-tropicales-1-5lt-p26381",
-    "brand": "",
-    "measure": "1,5 LT",
     "category": "BEBIDAS",
     "subcategory": "BEBIDAS",
     "category_path": [
@@ -91433,22 +91161,6 @@
     "url": "https://www.supermas.com.py/jugo-ades-natural-c-calcio-1lt-p64092",
     "brand": "Natura",
     "measure": "1 LT",
-    "category": "BEBIDAS",
-    "subcategory": "BEBIDAS",
-    "category_path": [
-      "BEBIDAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "JUGO Del Valle Fresh Naranja 2L REF PET X8",
-    "price": 9000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/jugo-del-valle-fresh-naranja-2l-ref-pet-x8-p66238",
-    "brand": "",
-    "measure": "2 LT",
     "category": "BEBIDAS",
     "subcategory": "BEBIDAS",
     "category_path": [
@@ -96386,22 +96098,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "SIDRA CERESER S/ALCOHOL DURAZNO 660 ML",
-    "price": 14250.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/16099.png",
-    "url": "https://www.supermas.com.py/sidra-cereser-s-alcohol-durazno-660-ml-p1888",
-    "brand": "",
-    "measure": "660 ML",
-    "category": "BEBIDAS",
-    "subcategory": "BEBIDAS",
-    "category_path": [
-      "BEBIDAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "SIDRA CERESER S/ALCOHOL FRUTILLA 660 ML",
     "price": 14250.0,
     "currency": "Gs.",
@@ -100803,7 +100499,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "CHORIZO PARRILLERO UPISA X KG",
-    "price": 28300.0,
+    "price": 28700.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/12047.png",
     "url": "https://www.supermas.com.py/chorizo-parrillero-upisa-x-kg-p1079",
@@ -100963,7 +100659,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "CHORIZO VIENA UPISA X KG",
-    "price": 25450.0,
+    "price": 23450.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2340.jpg",
     "url": "https://www.supermas.com.py/chorizo-viena-upisa-x-kg-p3064",
@@ -101641,22 +101337,6 @@
     "url": "https://www.supermas.com.py/chorizo-4-quesos-franz-x-4-und-p15411",
     "brand": "Franz",
     "measure": "4 UN",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PANCHO FRANZ AL VACIO X 6 UNID",
-    "price": 14950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101907.jpg",
-    "url": "https://www.supermas.com.py/pancho-franz-al-vacio-x-6-unid-p15415",
-    "brand": "Franz",
-    "measure": "6 UN",
     "category": "FIAMBRERIA",
     "subcategory": "FIAMBRERIA",
     "category_path": [
@@ -102946,22 +102626,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "JAMON LIGHT GUARANI FETAS 200 GR",
-    "price": 13550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/81617.png",
-    "url": "https://www.supermas.com.py/jamon-light-guarani-fetas-200-gr-p9681",
-    "brand": "",
-    "measure": "200 GR",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "JAMONADA MUTTI PRIMERA KG",
     "price": 28500.0,
     "currency": "Gs.",
@@ -103522,22 +103186,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "FIAMBRE PRIMAVERA FET ENV UPISA X 200GR",
-    "price": 32350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/fiambre-primavera-fet-env-upisa-x-200gr-p40393",
-    "brand": "",
-    "measure": "200 GR",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "SANDWICH CLASICO UPISA (MIXTO JYQ)",
     "price": 59900.0,
     "currency": "Gs.",
@@ -103817,22 +103465,6 @@
     "url": "https://www.supermas.com.py/paq-jamonada-en-fetas-200-gr-guarani-p65802",
     "brand": "",
     "measure": "200 GR",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PRACTIPACK MIXTO- JAMON y QUESO GUARANI",
-    "price": 19950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/practipack-mixto-jamon-y-queso-guarani-p65803",
-    "brand": "",
-    "measure": "",
     "category": "FIAMBRERIA",
     "subcategory": "FIAMBRERIA",
     "category_path": [
@@ -104505,22 +104137,6 @@
     "url": "https://www.supermas.com.py/queso-paraguay-lactolanda-x-kg-p14923",
     "brand": "Lactolanda",
     "measure": "KG",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "QUESO CREAM CHEASE 1,5 POLENGUI",
-    "price": 137200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101730.jpg",
-    "url": "https://www.supermas.com.py/queso-cream-chease-1-5-polengui-p15407",
-    "brand": "",
-    "measure": "",
     "category": "FIAMBRERIA",
     "subcategory": "FIAMBRERIA",
     "category_path": [
@@ -105378,6 +104994,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "QUESO PROVOLONE PROCOLE KG",
+    "price": 78200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/queso-provolone-procole-kg-p66574",
+    "brand": "",
+    "measure": "KG",
+    "category": "FIAMBRERIA",
+    "subcategory": "FIAMBRERIA",
+    "category_path": [
+      "FIAMBRERIA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "QUESO CONAPROLE REQUESON NORMAL 250  GR",
     "price": 23950.0,
     "currency": "Gs.",
@@ -105753,22 +105385,6 @@
     "url": "https://www.supermas.com.py/queso-cremoso-culinario-250-gr-lactolanda-p22455",
     "brand": "Lactolanda",
     "measure": "250 GR",
-    "category": "FIAMBRERIA",
-    "subcategory": "FIAMBRERIA",
-    "category_path": [
-      "FIAMBRERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "QUESO CREMOSO CULINARIO 1,8 LACTOLANDA",
-    "price": 66000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/112969.jpg",
-    "url": "https://www.supermas.com.py/queso-cremoso-culinario-1-8-lactolanda-p22456",
-    "brand": "Lactolanda",
-    "measure": "",
     "category": "FIAMBRERIA",
     "subcategory": "FIAMBRERIA",
     "category_path": [
@@ -106418,22 +106034,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PAN DULCE CHOCOLATE SUPERMAS 400GR",
-    "price": 9000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7606.png",
-    "url": "https://www.supermas.com.py/pan-dulce-chocolate-supermas-400gr-p8560",
-    "brand": "Superma",
-    "measure": "400 GR",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PAN P/ PANCHO SUPERMAS PAQ",
     "price": 6000.0,
     "currency": "Gs.",
@@ -106553,22 +106153,6 @@
     "url": "https://www.supermas.com.py/rosquita-integral-mas-paquete-500gr-p13912",
     "brand": "",
     "measure": "500 GR",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PAN INTEGRAL SEMILLAS SUPERMAS PAQ 400GR",
-    "price": 7000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98547.png",
-    "url": "https://www.supermas.com.py/pan-integral-semillas-supermas-paq-400gr-p14369",
-    "brand": "Superma",
-    "measure": "400 GR",
     "category": "PANADERIA Y CONFITERIA",
     "subcategory": "PANADERIA Y CONFITERIA",
     "category_path": [
@@ -106706,22 +106290,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PALITO CON QUESO SUPERMAS PAQ 400GR",
-    "price": 9000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/75921.jpg",
-    "url": "https://www.supermas.com.py/palito-con-queso-supermas-paq-400gr-p18318",
-    "brand": "Superma",
-    "measure": "400 GR",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PIZZETA SUPERMAS UNID",
     "price": 4700.0,
     "currency": "Gs.",
@@ -106808,22 +106376,6 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/pan-dulce-mas-chico-con-frutas-kg-p65383",
     "brand": "",
-    "measure": "KG",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ROSCA NAVIDEÑA SUPERMAS X KG",
-    "price": 19500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/rosca-navidena-supermas-x-kg-p1108",
-    "brand": "Superma",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
     "subcategory": "PANADERIA Y CONFITERIA",
@@ -107122,22 +106674,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "TORTA SUPERMAS X KG",
-    "price": 39000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/97028.jpg",
-    "url": "https://www.supermas.com.py/torta-supermas-x-kg-p13972",
-    "brand": "Superma",
-    "measure": "KG",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "GALLETITA INTEGRAL X KG",
     "price": 23900.0,
     "currency": "Gs.",
@@ -107255,22 +106791,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/mousse-de-mburukuya-smas-xkg-p34614",
-    "brand": "",
-    "measure": "KG",
-    "category": "PANADERIA Y CONFITERIA",
-    "subcategory": "PANADERIA Y CONFITERIA",
-    "category_path": [
-      "PANADERIA Y CONFITERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PAVÉ SMAS xKg",
-    "price": 41800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/pave-smas-xkg-p34615",
     "brand": "",
     "measure": "KG",
     "category": "PANADERIA Y CONFITERIA",
@@ -108722,11 +108242,43 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PAPA NEGRA KG",
+    "price": 9800.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2580.jpg",
+    "url": "https://www.supermas.com.py/papa-negra-kg-p3633",
+    "brand": "",
+    "measure": "KG",
+    "category": "FRUTAS Y VERDURAS",
+    "subcategory": "FRUTAS Y VERDURAS",
+    "category_path": [
+      "FRUTAS Y VERDURAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "LOCOTE ROJO X KG",
     "price": 42000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2600.jpg",
     "url": "https://www.supermas.com.py/locote-rojo-x-kg-p3685",
+    "brand": "",
+    "measure": "KG",
+    "category": "FRUTAS Y VERDURAS",
+    "subcategory": "FRUTAS Y VERDURAS",
+    "category_path": [
+      "FRUTAS Y VERDURAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "REPOLLO BLANCO X KG",
+    "price": 8400.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2610.jpg",
+    "url": "https://www.supermas.com.py/repollo-blanco-x-kg-p3713",
     "brand": "",
     "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
@@ -108946,22 +108498,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "LECHUGA REPOLLADA X KG",
-    "price": 33600.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2830.jpg",
-    "url": "https://www.supermas.com.py/lechuga-repollada-x-kg-p4064",
-    "brand": "",
-    "measure": "KG",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "REMOLACHA KG",
     "price": 10900.0,
     "currency": "Gs.",
@@ -109065,22 +108601,6 @@
     "url": "https://www.supermas.com.py/acelga-x-mazo-p4274",
     "brand": "",
     "measure": "",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "CIRUELA NEGRA X KG",
-    "price": 39200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2950.jpg",
-    "url": "https://www.supermas.com.py/ciruela-negra-x-kg-p4306",
-    "brand": "",
-    "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
     "subcategory": "FRUTAS Y VERDURAS",
     "category_path": [
@@ -109362,22 +108882,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "MELON NACIONAL X KG",
-    "price": 16800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5200.png",
-    "url": "https://www.supermas.com.py/melon-nacional-x-kg-p5864",
-    "brand": "",
-    "measure": "KG",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "RABANITO X UNIDAD",
     "price": 3500.0,
     "currency": "Gs.",
@@ -109385,22 +108889,6 @@
     "url": "https://www.supermas.com.py/rabanito-x-unidad-p5866",
     "brand": "",
     "measure": "",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "POROTO PEKY X KG",
-    "price": 35000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5230.png",
-    "url": "https://www.supermas.com.py/poroto-peky-x-kg-p5867",
-    "brand": "",
-    "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
     "subcategory": "FRUTAS Y VERDURAS",
     "category_path": [
@@ -109465,6 +108953,22 @@
     "url": "https://www.supermas.com.py/remedio-refrescante-x-unidad-p5871",
     "brand": "",
     "measure": "",
+    "category": "FRUTAS Y VERDURAS",
+    "subcategory": "FRUTAS Y VERDURAS",
+    "category_path": [
+      "FRUTAS Y VERDURAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "MELON BRASIL X KG",
+    "price": 12000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/5300.png",
+    "url": "https://www.supermas.com.py/melon-brasil-x-kg-p5874",
+    "brand": "",
+    "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
     "subcategory": "FRUTAS Y VERDURAS",
     "category_path": [
@@ -109625,22 +109129,6 @@
     "url": "https://www.supermas.com.py/poroto-peky-con-cascara-x-kg-p6945",
     "brand": "",
     "measure": "KG",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "LECHUGA PIRATI MAZO X UNIDAD",
-    "price": 5600.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7042.png",
-    "url": "https://www.supermas.com.py/lechuga-pirati-mazo-x-unidad-p7424",
-    "brand": "",
-    "measure": "",
     "category": "FRUTAS Y VERDURAS",
     "subcategory": "FRUTAS Y VERDURAS",
     "category_path": [
@@ -109842,22 +109330,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "RUCULA HIDROPONICA UNID",
-    "price": 3950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/42900.jpg",
-    "url": "https://www.supermas.com.py/rucula-hidroponica-unid-p16674",
-    "brand": "",
-    "measure": "",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "LIMON REAL X KG",
     "price": 21700.0,
     "currency": "Gs.",
@@ -109955,26 +109427,10 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "AGUACATE IMPORT X KG",
-    "price": 12400.0,
+    "price": 15500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/55243.jpg",
     "url": "https://www.supermas.com.py/aguacate-import-x-kg-p36022",
-    "brand": "",
-    "measure": "KG",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ARANDANOS X KG",
-    "price": 166300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/58898.jpg",
-    "url": "https://www.supermas.com.py/arandanos-x-kg-p38612",
     "brand": "",
     "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
@@ -110007,22 +109463,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/46373.png",
     "url": "https://www.supermas.com.py/pomelo-rosado-x-kg-p52716",
-    "brand": "",
-    "measure": "KG",
-    "category": "FRUTAS Y VERDURAS",
-    "subcategory": "FRUTAS Y VERDURAS",
-    "category_path": [
-      "FRUTAS Y VERDURAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "UVA ARG BANDEJA KG",
-    "price": 41900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/24270.jpg",
-    "url": "https://www.supermas.com.py/uva-arg-bandeja-kg-p54306",
     "brand": "",
     "measure": "KG",
     "category": "FRUTAS Y VERDURAS",
@@ -110530,6 +109970,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "MEZCLA PARA CHIPA GUAZU LIGHT JAKARU 1 KG",
+    "price": 44000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/92655.jpg",
+    "url": "https://www.supermas.com.py/mezcla-para-chipa-guazu-light-jakaru-1-kg-p12541",
+    "brand": "",
+    "measure": "1 KG",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "MEZCLA PARA SOPA PYA  JAKARU 1 KG",
     "price": 31450.0,
     "currency": "Gs.",
@@ -110553,6 +110009,22 @@
     "url": "https://www.supermas.com.py/carne-pollo-sadinesa-rebozado-100-gr-p12555",
     "brand": "",
     "measure": "100 GR",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "PAN DE AJO JAKARU 400GR",
+    "price": 22350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98545.jpg",
+    "url": "https://www.supermas.com.py/pan-de-ajo-jakaru-400gr-p14368",
+    "brand": "",
+    "measure": "400 GR",
     "category": "CONGELADOS",
     "subcategory": "CONGELADOS",
     "category_path": [
@@ -112009,22 +111481,6 @@
     "url": "https://www.supermas.com.py/tarta-de-queso-neva-250g-p57128",
     "brand": "",
     "measure": "250 GR",
-    "category": "CONGELADOS",
-    "subcategory": "CONGELADOS",
-    "category_path": [
-      "CONGELADOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "HELADO PALITO PISTACHO TREBOL 70GR",
-    "price": 14950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/helado-palito-pistacho-trebol-70gr-p57524",
-    "brand": "Trebol",
-    "measure": "70 GR",
     "category": "CONGELADOS",
     "subcategory": "CONGELADOS",
     "category_path": [
@@ -114514,6 +113970,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PORCION DE SALMON ATLANTICO",
+    "price": 157500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/92616.jpg",
+    "url": "https://www.supermas.com.py/porcion-de-salmon-atlantico-p12508",
+    "brand": "",
+    "measure": "",
+    "category": "CONGELADOS",
+    "subcategory": "CONGELADOS",
+    "category_path": [
+      "CONGELADOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "TILAPIA CONGELADO  500  GR",
     "price": 40750.0,
     "currency": "Gs.",
@@ -116137,6 +115609,22 @@
     "url": "https://www.supermas.com.py/edulcorante-dulkre-sobre-08-gr-p12908",
     "brand": "",
     "measure": "0.8 GR",
+    "category": "LINEA DIET",
+    "subcategory": "LINEA DIET",
+    "category_path": [
+      "LINEA DIET"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "GALLETA ARROZ MIEL ANIS B LIGHT 110  GR",
+    "price": 10100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/95354.jpg",
+    "url": "https://www.supermas.com.py/galleta-arroz-miel-anis-b-light-110-gr-p13324",
+    "brand": "",
+    "measure": "110 GR",
     "category": "LINEA DIET",
     "subcategory": "LINEA DIET",
     "category_path": [
@@ -119154,22 +118642,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "HARINA DE MAIZ PRIMERA KG",
-    "price": 5500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/2490.jpg",
-    "url": "https://www.supermas.com.py/harina-de-maiz-primera-kg-p3410",
-    "brand": "",
-    "measure": "KG",
-    "category": "OTROS ALIMENTOS",
-    "subcategory": "OTROS ALIMENTOS",
-    "category_path": [
-      "OTROS ALIMENTOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "GRASA CERDO MUTTI KG",
     "price": 28150.0,
     "currency": "Gs.",
@@ -119223,6 +118695,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/170.jpg",
     "url": "https://www.supermas.com.py/almendras-x-kg-p2007",
+    "brand": "",
+    "measure": "KG",
+    "category": "OTROS ALIMENTOS",
+    "subcategory": "OTROS ALIMENTOS",
+    "category_path": [
+      "OTROS ALIMENTOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "NUEZ MARIPOSA X KG",
+    "price": 173500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/3700.jpg",
+    "url": "https://www.supermas.com.py/nuez-mariposa-x-kg-p5114",
     "brand": "",
     "measure": "KG",
     "category": "OTROS ALIMENTOS",
@@ -119385,6 +118873,22 @@
     "url": "https://www.supermas.com.py/levadura-fresca-copalsa-500-gr-p1408",
     "brand": "",
     "measure": "500 GR",
+    "category": "OTROS ALIMENTOS",
+    "subcategory": "OTROS ALIMENTOS",
+    "category_path": [
+      "OTROS ALIMENTOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "LEVADURA COPALSA FRESCA 50  GR",
+    "price": 2100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13322_resultado.jpg",
+    "url": "https://www.supermas.com.py/levadura-copalsa-fresca-50-gr-p1409",
+    "brand": "",
+    "measure": "50 GR",
     "category": "OTROS ALIMENTOS",
     "subcategory": "OTROS ALIMENTOS",
     "category_path": [
@@ -119929,6 +119433,38 @@
     "url": "https://www.supermas.com.py/tapa-pascualina-criolla-la-saltena-2-und-x400-gr-p1421",
     "brand": "",
     "measure": "2 UN",
+    "category": "OTROS ALIMENTOS",
+    "subcategory": "OTROS ALIMENTOS",
+    "category_path": [
+      "OTROS ALIMENTOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "RAVIOLES LA ITALIANA POLLO 1 KG",
+    "price": 35950.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13438.png",
+    "url": "https://www.supermas.com.py/ravioles-la-italiana-pollo-1-kg-p1429",
+    "brand": "",
+    "measure": "1 KG",
+    "category": "OTROS ALIMENTOS",
+    "subcategory": "OTROS ALIMENTOS",
+    "category_path": [
+      "OTROS ALIMENTOS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CAPELLETTIS LA ITALIANA CARNE 1000  GR",
+    "price": 41200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/13439.jpg",
+    "url": "https://www.supermas.com.py/capellettis-la-italiana-carne-1000-gr-p1430",
+    "brand": "",
+    "measure": "1000 GR",
     "category": "OTROS ALIMENTOS",
     "subcategory": "OTROS ALIMENTOS",
     "category_path": [
@@ -120994,22 +120530,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ÑOQUIS 400 GR HRNOS CUEVAS",
-    "price": 5500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/noquis-400-gr-hrnos-cuevas-p39349",
-    "brand": "",
-    "measure": "400 GR",
-    "category": "OTROS ALIMENTOS",
-    "subcategory": "OTROS ALIMENTOS",
-    "category_path": [
-      "OTROS ALIMENTOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "TAPA PASCUALINA CON AVENA ALBERDIN 250 GR",
     "price": 6400.0,
     "currency": "Gs.",
@@ -121047,22 +120567,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/133955.jpg",
     "url": "https://www.supermas.com.py/ravioles-pasta-pora-de-carne-500gr-p44583",
-    "brand": "",
-    "measure": "500 GR",
-    "category": "OTROS ALIMENTOS",
-    "subcategory": "OTROS ALIMENTOS",
-    "category_path": [
-      "OTROS ALIMENTOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "RAVIOLES PASTA PORA DE JAMON Y QUESO 500GR.",
-    "price": 17850.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/133956.jpg",
-    "url": "https://www.supermas.com.py/ravioles-pasta-pora-de-jamon-y-queso-500gr-p44584",
     "brand": "",
     "measure": "500 GR",
     "category": "OTROS ALIMENTOS",
@@ -122471,22 +121975,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/39556.jpg",
     "url": "https://www.supermas.com.py/lapiz-labial-newcolor-lipcream-n-400-p5224",
-    "brand": "",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "LAPIZ LABIAL NEWCOLOR LIPCREAM Nº 200",
-    "price": 20700.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/39562.jpg",
-    "url": "https://www.supermas.com.py/lapiz-labial-newcolor-lipcream-n-200-p5227",
     "brand": "",
     "measure": "",
     "category": "ASEO PERSONAL",
@@ -127906,22 +127394,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ESM.RISQUE S/BL 8ML GOTA ANJOS MT",
-    "price": 10250.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/122435.png",
-    "url": "https://www.supermas.com.py/esmrisque-s-bl-8ml-gota-anjos-mt-p32355",
-    "brand": "",
-    "measure": "8 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ESM.RISQUE S/BL 8ML LAGRIMAS VENUS CR",
     "price": 10300.0,
     "currency": "Gs.",
@@ -131618,22 +131090,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "LOCION P/ BRONCEADO 80ML URUCUM REAL CARE",
-    "price": 24200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/140322.jpg",
-    "url": "https://www.supermas.com.py/locion-p-bronceado-80ml-urucum-real-care-p51160",
-    "brand": "",
-    "measure": "80 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "GEL POST SOLAR EXTRA REFRESH 200GR REAL CARE",
     "price": 14900.0,
     "currency": "Gs.",
@@ -133186,22 +132642,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ESMALTE IMP. CREMOSO DELICADO",
-    "price": 9350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/esmalte-imp-cremoso-delicado-p57363",
-    "brand": "",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ESMALTE IMP. CREMOSO PRAZERES",
     "price": 9350.0,
     "currency": "Gs.",
@@ -133271,22 +132711,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/esmalte-impala-glitter-na-mira-3d-p57374",
-    "brand": "",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ESMALTE IMPALA GLITTER VIVA COM AMOR",
-    "price": 9350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/esmalte-impala-glitter-viva-com-amor-p57375",
     "brand": "",
     "measure": "",
     "category": "ASEO PERSONAL",
@@ -133507,7 +132931,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MAQ.AFEITAR PERSONNA CALIBER 3 MASC DOBLE",
-    "price": 25000.0,
+    "price": 17500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/maqafeitar-personna-caliber-3-masc-doble-p60003",
@@ -133523,7 +132947,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MAQ.AFEITAR PERSONNA RECARG.3 MASC",
-    "price": 29400.0,
+    "price": 20580.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/maqafeitar-personna-recarg3-masc-p60004",
@@ -133539,7 +132963,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MAQ.PERSONNA CALIBER 5 MASC RECARG.",
-    "price": 51600.0,
+    "price": 36120.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/maqpersonna-caliber-5-masc-recarg-p60005",
@@ -133555,7 +132979,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MAQ.PERSONNA CALIBER 3 FEMEN DOBLE",
-    "price": 25000.0,
+    "price": 17500.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/maqpersonna-caliber-3-femen-doble-p60006",
@@ -133571,7 +132995,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "MAQ.PERSONNA CALIBER 3 FEMEN RECARG",
-    "price": 51600.0,
+    "price": 36120.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/maqpersonna-caliber-3-femen-recarg-p60007",
@@ -133906,22 +133330,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ESMALTE EFECTO GEL AUDAZ VOGUE",
-    "price": 25550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/esmalte-efecto-gel-audaz-vogue-p60423",
-    "brand": "",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ESMALTE EFECTO GEL PASIÓN 14ML VOGUE",
     "price": 25550.0,
     "currency": "Gs.",
@@ -133977,22 +133385,6 @@
     "url": "https://www.supermas.com.py/esmalte-efecto-gel-secreto-14ml-vogue-p60428",
     "brand": "",
     "measure": "14 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ESMALTE EFECTO GEL DETERMINADA VOGUE",
-    "price": 25550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/esmalte-efecto-gel-determinada-vogue-p60429",
-    "brand": "",
-    "measure": "",
     "category": "ASEO PERSONAL",
     "subcategory": "ASEO PERSONAL",
     "category_path": [
@@ -139762,22 +139154,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PAÑAL MIMO MEGA PACK PEQ.62un",
-    "price": 49800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/105626.jpg",
-    "url": "https://www.supermas.com.py/panal-mimo-mega-pack-peq62un-p15083",
-    "brand": "",
-    "measure": "62 UN",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PAÑAL MIMO MEGA PACK MED.58un",
     "price": 49800.0,
     "currency": "Gs.",
@@ -141026,22 +140402,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "DESODORANTE NIVEA BEAUTY ROLL ON 50 ML",
-    "price": 22350.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/36185.jpg",
-    "url": "https://www.supermas.com.py/desodorante-nivea-beauty-roll-on-50-ml-p5051",
-    "brand": "Nivea",
-    "measure": "50 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "DESODORANTE NIVEA BEAUTY PEARL 150 ML",
     "price": 28300.0,
     "currency": "Gs.",
@@ -141609,22 +140969,6 @@
     "url": "https://www.supermas.com.py/desod-nivea-rool-on-sens-for-men-50-ml-p8306",
     "brand": "Nivea",
     "measure": "50 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "DESODORANTE LADY SPEED STICK PRO 5X1 BARRA 45 GR",
-    "price": 17050.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7883.jpg",
-    "url": "https://www.supermas.com.py/desodorante-lady-speed-stick-pro-5x1-barra-45-gr-p9078",
-    "brand": "",
-    "measure": "45 GR",
     "category": "ASEO PERSONAL",
     "subcategory": "ASEO PERSONAL",
     "category_path": [
@@ -145362,22 +144706,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "JABON LIQ.PALMOLIVE CHERELY /ROSE 221ml",
-    "price": 10500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/110181.jpg",
-    "url": "https://www.supermas.com.py/jabon-liqpalmolive-cherely-rose-221ml-p19513",
-    "brand": "",
-    "measure": "221 ML",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "JABON LIQ.PALMOLIVE APPLE FLOWER/GARDEN 221ml",
     "price": 9800.0,
     "currency": "Gs.",
@@ -145975,22 +145303,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121600.png",
     "url": "https://www.supermas.com.py/estuche-regalo-teenagers-daily-care-p31438",
-    "brand": "",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ESTUCHE REGALO DAILY FEM",
-    "price": 37900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121601.png",
-    "url": "https://www.supermas.com.py/estuche-regalo-daily-fem-p31439",
     "brand": "",
     "measure": "",
     "category": "ASEO PERSONAL",
@@ -148248,22 +147560,6 @@
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/protector-nosotras-diario-largo-50u-p40177",
     "brand": "Nosotras",
-    "measure": "",
-    "category": "ASEO PERSONAL",
-    "subcategory": "ASEO PERSONAL",
-    "category_path": [
-      "ASEO PERSONAL"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PROTECTOR PARA LACTANCIA C/30UNI  (15 PARES)",
-    "price": 51450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/protector-para-lactancia-c-30uni-15-pares-p42216",
-    "brand": "",
     "measure": "",
     "category": "ASEO PERSONAL",
     "subcategory": "ASEO PERSONAL",
@@ -153721,10 +153017,10 @@
     "url": "https://www.supermas.com.py/tratcapilar-carey-cabdanados-x-245-gr-p8655",
     "brand": "Carey",
     "measure": "245 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153737,10 +153033,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubcendor-713-60-gr-p8690",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153753,10 +153049,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-ruclcedo-813-60-gr-p8691",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153769,10 +153065,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rumuyclce-913-60-gr-p8693",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153785,10 +153081,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubmarr-79-60-gr-p8701",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153801,10 +153097,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubclmarr-89-60-gr-p8707",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153817,10 +153113,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubcobpr-740-60-gr-p8711",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153833,10 +153129,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubmuycldo-93-60-gr-p8724",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153849,10 +153145,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rubmuycl-mali-922-60-gr-p8732",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153865,10 +153161,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-azul-correc-b-91-60-gr-p8737",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153881,10 +153177,10 @@
     "url": "https://www.supermas.com.py/pomo-carey-rojo-correc-r-92-60-gr-p8741",
     "brand": "Carey",
     "measure": "60 GR",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153897,10 +153193,10 @@
     "url": "https://www.supermas.com.py/acondicionador-loreal-elvive-total-400-ml-p9229",
     "brand": "",
     "measure": "400 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -153913,10 +153209,10 @@
     "url": "https://www.supermas.com.py/shampo-sedal-sos-ceramidas-10-ml-p9343",
     "brand": "",
     "measure": "10 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
+    "category": "ASEO PERSONAL",
+    "subcategory": "ASEO PERSONAL",
     "category_path": [
-      "TRATAMIENTO CAPILAR"
+      "ASEO PERSONAL"
     ]
   },
   {
@@ -154531,7 +153827,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ACONDICIONADOR OLIO SEMILLA DE LINO 420 ML",
-    "price": 33550.0,
+    "price": 27100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/90612.jpg",
     "url": "https://www.supermas.com.py/acondicionador-olio-semilla-de-lino-420-ml-p11707",
@@ -155202,22 +154498,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "SHAMPOO HEAD & SHOULDERS MANZANA FRESH 180 ML",
-    "price": 22000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/94566.jpg",
-    "url": "https://www.supermas.com.py/shampoo-head-shoulders-manzana-fresh-180-ml-p13067",
-    "brand": "",
-    "measure": "180 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "SHAMPOO HEAD & SHOULDERS MANZANA FRESH 375 ML",
     "price": 38750.0,
     "currency": "Gs.",
@@ -155447,22 +154727,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98963.jpg",
     "url": "https://www.supermas.com.py/shampoo-pantene-restauracion-700-ml-p14488",
-    "brand": "",
-    "measure": "700 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "SHAMPOO PANTENE RIZOS DEFINIDOS 700 ML",
-    "price": 48250.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/98966.jpg",
-    "url": "https://www.supermas.com.py/shampoo-pantene-rizos-definidos-700-ml-p14491",
     "brand": "",
     "measure": "700 ML",
     "category": "TRATAMIENTO CAPILAR",
@@ -157113,22 +156377,6 @@
     "url": "https://www.supermas.com.py/real-color-acondiciona-recarga-de-queratina-200ml-p29117",
     "brand": "",
     "measure": "200 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "REAL COLOR ACONDIONADOR . QUERATINA TAPA FLIP 1L",
-    "price": 15400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/real-color-acondionador-queratina-tapa-flip-1l-p29118",
-    "brand": "",
-    "measure": "1 LT",
     "category": "TRATAMIENTO CAPILAR",
     "subcategory": "TRATAMIENTO CAPILAR",
     "category_path": [
@@ -160930,22 +160178,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "SHAMPOO PURO RUBIO 420ML",
-    "price": 47500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/shampoo-puro-rubio-420ml-p48793",
-    "brand": "",
-    "measure": "420 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "NUTRILEA CY PACK SH. X340ML+ACOND. X190ML UV FILTR",
     "price": 18600.0,
     "currency": "Gs.",
@@ -162002,22 +161234,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ROBY MOUSSE X 190ML",
-    "price": 33000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/roby-mousse-x-190ml-p53224",
-    "brand": "",
-    "measure": "190 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ROBY PROTECTOR TERMICO X 1900ML",
     "price": 40450.0,
     "currency": "Gs.",
@@ -162866,22 +162082,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PHISALIA CREMA PEINAR NUTRIKIS 12 X 300ML",
-    "price": 18550.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/phisalia-crema-peinar-nutrikis-12-x-300ml-p55246",
-    "brand": "",
-    "measure": "300 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PHISALIA CREMA PEINAR KIDS HIDR 12 X 300ML",
     "price": 18550.0,
     "currency": "Gs.",
@@ -163495,22 +162695,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/igora-vital-10-2-est-50ml-p55585",
-    "brand": "",
-    "measure": "50 ML",
-    "category": "TRATAMIENTO CAPILAR",
-    "subcategory": "TRATAMIENTO CAPILAR",
-    "category_path": [
-      "TRATAMIENTO CAPILAR"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "IGORA VITAL 3-0 EST 50ML",
-    "price": 40900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/igora-vital-3-0-est-50ml-p55586",
     "brand": "",
     "measure": "50 ML",
     "category": "TRATAMIENTO CAPILAR",
@@ -168467,7 +167651,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIG. SUBLIME PREMIUM DH 4x50 MTS",
-    "price": 28400.0,
+    "price": 19880.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101152.jpg",
     "url": "https://www.supermas.com.py/papel-hig-sublime-premium-dh-4x50-mts-p536",
@@ -168483,7 +167667,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIGIENICO SUBLIME HOJA SIMPLE 12x30 MTS",
-    "price": 20350.0,
+    "price": 14245.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101153.jpg",
     "url": "https://www.supermas.com.py/papel-higienico-sublime-hoja-simple-12x30-mts-p537",
@@ -168515,7 +167699,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TOALLA COCINA KITCHEN JUMBO 240 UNIDADES",
-    "price": 25850.0,
+    "price": 19388.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/101401.png",
     "url": "https://www.supermas.com.py/toalla-cocina-kitchen-jumbo-240-unidades-p761",
@@ -168883,7 +168067,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TOALLA COCINA KITCHEN 2x60 MT",
-    "price": 19400.0,
+    "price": 14550.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31439.jpg",
     "url": "https://www.supermas.com.py/toalla-cocina-kitchen-2x60-mt-p4598",
@@ -170259,7 +169443,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIGIENICO EVIS H.SIMPLE 12x30 MTS",
-    "price": 18550.0,
+    "price": 13913.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/papel-higienico-evis-hsimple-12x30-mts-p39732",
@@ -170323,7 +169507,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIG.FOFINHO NEUTRO D.H.x4un",
-    "price": 12000.0,
+    "price": 9000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/131000.jpg",
     "url": "https://www.supermas.com.py/papel-higfofinho-neutro-dhx4un-p41518",
@@ -170371,7 +169555,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIG.SUBLIME NEUTRO 16x30MTS",
-    "price": 7200.0,
+    "price": 5400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31427.jpg",
     "url": "https://www.supermas.com.py/papel-higsublime-neutro-16x30mts-p43753",
@@ -170403,7 +169587,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PAPEL HIG.SUBLIME HOJA S.16x30mts",
-    "price": 44000.0,
+    "price": 33000.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/papel-higsublime-hoja-s16x30mts-p44101",
@@ -170435,7 +169619,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TOALLA COCINA SORELLA x200 UNI",
-    "price": 10800.0,
+    "price": 8640.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/toalla-cocina-sorella-x200-uni-p46171",
@@ -170451,7 +169635,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TOALLA SORELLA MAXI x600 UNI",
-    "price": 31500.0,
+    "price": 25200.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/toalla-sorella-maxi-x600-uni-p46172",
@@ -170659,7 +169843,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "TOALLA SORELLA ABS.x2 ROLLOS",
-    "price": 9700.0,
+    "price": 7760.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/toalla-sorella-absx2-rollos-p54259",
@@ -172946,22 +172130,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "DETERGENTE QUATRO MANZANA 500 CC",
-    "price": 3100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/28773.jpg",
-    "url": "https://www.supermas.com.py/detergente-quatro-manzana-500-cc-p4185",
-    "brand": "",
-    "measure": "500 CC",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "DETERGENTE QUATRO MANZANA 5 LT",
     "price": 18150.0,
     "currency": "Gs.",
@@ -173394,22 +172562,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "DETERGENTE LIMPOL LIMON 500 ML",
-    "price": 2950.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/28891.jpg",
-    "url": "https://www.supermas.com.py/detergente-limpol-limon-500-ml-p4218",
-    "brand": "",
-    "measure": "500 ML",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "LIMPADOR SAPOLIO CREMOSO LAVANDA 250ml",
     "price": 7500.0,
     "currency": "Gs.",
@@ -173778,22 +172930,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "VELA PALOMA Nº6 AMARILLO LARGO X 8 UNIDADES",
-    "price": 12450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/29210.jpg",
-    "url": "https://www.supermas.com.py/vela-paloma-n-6-amarillo-largo-x-8-unidades-p4276",
-    "brand": "",
-    "measure": "",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "VELA PALOMA Nº 6 ROJO LARGO X 8 UNIDADES",
     "price": 12450.0,
     "currency": "Gs.",
@@ -174009,22 +173145,6 @@
     "url": "https://www.supermas.com.py/lavandina-quatro-1-lt-p4430",
     "brand": "",
     "measure": "1 LT",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "DETERGENTE QUATRO NEUTRO 500 CC",
-    "price": 3100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/30204.jpg",
-    "url": "https://www.supermas.com.py/detergente-quatro-neutro-500-cc-p4431",
-    "brand": "",
-    "measure": "500 CC",
     "category": "LIMPIEZA",
     "subcategory": "LIMPIEZA",
     "category_path": [
@@ -174498,6 +173618,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "PANTALLA NATURAL X UNIDAD",
+    "price": 5300.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7377.jpg",
+    "url": "https://www.supermas.com.py/pantalla-natural-x-unidad-p8121",
+    "brand": "Natura",
+    "measure": "",
+    "category": "LIMPIEZA",
+    "subcategory": "LIMPIEZA",
+    "category_path": [
+      "LIMPIEZA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "PANTALLA PLANCHADA X UNIDAD",
     "price": 6350.0,
     "currency": "Gs.",
@@ -174803,7 +173939,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIA VIDRIOS PROCENEX DOY PACK 420 ML",
-    "price": 12250.0,
+    "price": 9800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/78987.jpg",
     "url": "https://www.supermas.com.py/limpia-vidrios-procenex-doy-pack-420-ml-p9095",
@@ -175075,7 +174211,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ANTIGRASA PROCENEX NARANJA DOY PACK 420 ML",
-    "price": 12450.0,
+    "price": 9960.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/91733.jpg",
     "url": "https://www.supermas.com.py/antigrasa-procenex-naranja-doy-pack-420-ml-p12137",
@@ -176121,6 +175257,22 @@
     "url": "https://www.supermas.com.py/toallas-papel-petalos-2x55p-p31606",
     "brand": "",
     "measure": "",
+    "category": "LIMPIEZA",
+    "subcategory": "LIMPIEZA",
+    "category_path": [
+      "LIMPIEZA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "DETERGENTE MANZANA GIR.SOL 1L",
+    "price": 7000.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/detergente-manzana-girsol-1l-p31608",
+    "brand": "",
+    "measure": "1 LT",
     "category": "LIMPIEZA",
     "subcategory": "LIMPIEZA",
     "category_path": [
@@ -178323,7 +177475,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX BAÑO DOY PACK 420 ML",
-    "price": 14650.0,
+    "price": 11720.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/80705.jpeg",
     "url": "https://www.supermas.com.py/limpiador-procenex-bano-doy-pack-420-ml-p9525",
@@ -178921,6 +178073,22 @@
     "url": "https://www.supermas.com.py/desinfectante-trad-lavanda-girsol-2l-p31771",
     "brand": "",
     "measure": "2 LT",
+    "category": "LIMPIEZA",
+    "subcategory": "LIMPIEZA",
+    "category_path": [
+      "LIMPIEZA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "DESINFECTANTE GIR. SOL JAZMIN 500ML",
+    "price": 5500.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/desinfectante-gir-sol-jazmin-500ml-p31788",
+    "brand": "",
+    "measure": "500 ML",
     "category": "LIMPIEZA",
     "subcategory": "LIMPIEZA",
     "category_path": [
@@ -179731,7 +178899,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "APRESTO ROBIN TRIGGER 500 CC",
-    "price": 38500.0,
+    "price": 26950.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/29610.jpg",
     "url": "https://www.supermas.com.py/apresto-robin-trigger-500-cc-p4317",
@@ -179747,7 +178915,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "APRESTO ROBIN DOY PACK 400 ML",
-    "price": 15400.0,
+    "price": 10780.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/29613.png",
     "url": "https://www.supermas.com.py/apresto-robin-doy-pack-400-ml-p4318",
@@ -180787,7 +179955,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "VANISH QUITA MANCHAS PRE LAVADO 400 ML",
-    "price": 21700.0,
+    "price": 15190.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/63777.jpg",
     "url": "https://www.supermas.com.py/vanish-quita-manchas-pre-lavado-400-ml-p6413",
@@ -180803,7 +179971,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "VANISH QUITA MANCHA OXY GEL 400 ML",
-    "price": 23100.0,
+    "price": 16170.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/63782.jpg",
     "url": "https://www.supermas.com.py/vanish-quita-mancha-oxy-gel-400-ml-p6414",
@@ -181379,7 +180547,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "QUITA MANCHA VANISH  DOY PACK RINDE 2XMAS 400 ML",
-    "price": 23000.0,
+    "price": 16100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87408.jpeg",
     "url": "https://www.supermas.com.py/quita-mancha-vanish-doy-pack-rinde-2xmas-400-ml-p10797",
@@ -181395,7 +180563,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "QUITA MANCHA VANISH  LIQUIDO 400 ML",
-    "price": 23000.0,
+    "price": 16100.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87410.jpg",
     "url": "https://www.supermas.com.py/quita-mancha-vanish-liquido-400-ml-p10799",
@@ -181987,7 +181155,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "VANISH POWER ROSA DOY PACK 450GR",
-    "price": 47100.0,
+    "price": 32970.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/95533.jpg",
     "url": "https://www.supermas.com.py/vanish-power-rosa-doy-pack-450gr-p13355",
@@ -182099,7 +181267,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "QUITA MANCHAS POLVO VANISH BLANCO DPACK 450 GR",
-    "price": 47100.0,
+    "price": 32970.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/96155.jpg",
     "url": "https://www.supermas.com.py/quita-manchas-polvo-vanish-blanco-dpack-450-gr-p13668",
@@ -182147,7 +181315,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "QUITA MANCHAS LIQUIDO VANISH DOY PACK 650 ML",
-    "price": 30950.0,
+    "price": 21665.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99461.jpg",
     "url": "https://www.supermas.com.py/quita-manchas-liquido-vanish-doy-pack-650-ml-p14665",
@@ -182163,7 +181331,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "QUITA MANCHAS LIQUIDO VANISH WHITE 650 ML",
-    "price": 30950.0,
+    "price": 21665.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/99462.jpg",
     "url": "https://www.supermas.com.py/quita-manchas-liquido-vanish-white-650-ml-p14666",
@@ -183618,6 +182786,22 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "JABON .POLVO ROSA GIR.SOL SACHET 400g",
+    "price": 6200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121899.jpg",
+    "url": "https://www.supermas.com.py/jabon-polvo-rosa-girsol-sachet-400g-p31778",
+    "brand": "",
+    "measure": "400 GR",
+    "category": "LIMPIEZA",
+    "subcategory": "LIMPIEZA",
+    "category_path": [
+      "LIMPIEZA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "JABON .POLVO AZUL GIR.SOL SACHET 800g",
     "price": 11500.0,
     "currency": "Gs.",
@@ -183639,6 +182823,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121903.jpg",
     "url": "https://www.supermas.com.py/jabon-polvo-azul-girsol-sachet-400g-p31782",
+    "brand": "",
+    "measure": "400 GR",
+    "category": "LIMPIEZA",
+    "subcategory": "LIMPIEZA",
+    "category_path": [
+      "LIMPIEZA"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "JABON .POLVO VERD GIR.SOL SACHET 400g",
+    "price": 6200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/121907.jpg",
+    "url": "https://www.supermas.com.py/jabon-polvo-verd-girsol-sachet-400g-p31786",
     "brand": "",
     "measure": "400 GR",
     "category": "LIMPIEZA",
@@ -185827,7 +185027,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "JABON POLVO VANISH WHITE 120gr DOY P.",
-    "price": 19500.0,
+    "price": 13650.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/jabon-polvo-vanish-white-120gr-doy-p-p60468",
@@ -187635,7 +186835,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ESCURRIDOR TIRACQUA CON PALO REF RD180",
-    "price": 28400.0,
+    "price": 19880.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/27499.png",
     "url": "https://www.supermas.com.py/escurridor-tiracqua-con-palo-ref-rd180-p3954",
@@ -187651,7 +186851,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ESCURRIDOR MAGNUN RD 182 x12cm",
-    "price": 34100.0,
+    "price": 23870.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/27501_resultado.jpg",
     "url": "https://www.supermas.com.py/escurridor-magnun-rd-182-x12cm-p3956",
@@ -187683,7 +186883,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ESCOBA LINDONA VS 38",
-    "price": 17200.0,
+    "price": 12040.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/27514.jpg",
     "url": "https://www.supermas.com.py/escoba-lindona-vs-38-p3959",
@@ -187715,7 +186915,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "ESCOBA LADY VS58",
-    "price": 24100.0,
+    "price": 16870.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/27521.jpg",
     "url": "https://www.supermas.com.py/escoba-lady-vs58-p3962",
@@ -188851,7 +188051,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX  ORIGINAL DE PISO 1,8LT",
-    "price": 24000.0,
+    "price": 16800.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87323.jpg",
     "url": "https://www.supermas.com.py/limpiador-procenex-original-de-piso-1-8lt-p10750",
@@ -188883,7 +188083,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX PERFUME DE LIMON 1.800 CC",
-    "price": 22200.0,
+    "price": 15540.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87325.jpg",
     "url": "https://www.supermas.com.py/limpiador-procenex-perfume-de-limon-1800-cc-p10752",
@@ -188899,7 +188099,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX PERFUME MARINA 900 CC",
-    "price": 12000.0,
+    "price": 8400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87326.jpg",
     "url": "https://www.supermas.com.py/limpiador-procenex-perfume-marina-900-cc-p10753",
@@ -188915,7 +188115,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR LIQUIDO PROCENEX PERFUME MARINA 1.8 LT",
-    "price": 22200.0,
+    "price": 15540.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87397.jpg",
     "url": "https://www.supermas.com.py/limpiador-liquido-procenex-perfume-marina-18-lt-p10786",
@@ -188947,7 +188147,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX PERFUME LAVANDA 900 ML",
-    "price": 12000.0,
+    "price": 8400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/87399.jpg",
     "url": "https://www.supermas.com.py/limpiador-procenex-perfume-lavanda-900-ml-p10788",
@@ -191106,22 +190306,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PALITA PLASTICA P/BASURA POLIFOAM",
-    "price": 7700.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/palita-plastica-p-basura-polifoam-p28088",
-    "brand": "",
-    "measure": "",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ESCOBA DE JARDIN POLIFOAM",
     "price": 16000.0,
     "currency": "Gs.",
@@ -191699,7 +190883,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX  FLORAL 900ml",
-    "price": 12000.0,
+    "price": 8400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/limpiador-procenex-floral-900ml-p44096",
@@ -191715,7 +190899,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX TROPICAL 900ml",
-    "price": 12000.0,
+    "price": 8400.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/limpiador-procenex-tropical-900ml-p44097",
@@ -191731,7 +190915,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX TROPICAL 1,8 ml",
-    "price": 22200.0,
+    "price": 15540.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/limpiador-procenex-tropical-1-8-ml-p44098",
@@ -191747,7 +190931,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "LIMPIADOR PROCENEX FLORAL 1,8 ml",
-    "price": 22200.0,
+    "price": 15540.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/limpiador-procenex-floral-1-8-ml-p44099",
@@ -192674,22 +191858,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "DESOD AMB AEROS. FEBREZE AIR HAWAIIN ALOHA 250GX6I",
-    "price": 35400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/desod-amb-aeros-febreze-air-hawaiin-aloha-250gx6i-p56937",
-    "brand": "",
-    "measure": "",
-    "category": "LIMPIEZA",
-    "subcategory": "LIMPIEZA",
-    "category_path": [
-      "LIMPIEZA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "DESOD AMB AEROS.FEBREZE AIR OCEAN 230gr",
     "price": 35400.0,
     "currency": "Gs.",
@@ -193273,22 +192441,6 @@
     "url": "https://www.supermas.com.py/alimento-cachorros-dog-chow-15-kg-p4664",
     "brand": "",
     "measure": "1.5 KG",
-    "category": "MASCOTAS",
-    "subcategory": "MASCOTAS",
-    "category_path": [
-      "MASCOTAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ALIMENTO PARA CACHORRO DOG CHOW LIFE 1,5 KG",
-    "price": 31540.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/31673.png",
-    "url": "https://www.supermas.com.py/alimento-para-cachorro-dog-chow-life-1-5-kg-p4666",
-    "brand": "",
-    "measure": "1,5 KG",
     "category": "MASCOTAS",
     "subcategory": "MASCOTAS",
     "category_path": [
@@ -195591,22 +194743,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/134604.jpg",
     "url": "https://www.supermas.com.py/femur-suina-gran-cani-p45242",
-    "brand": "",
-    "measure": "",
-    "category": "MASCOTAS",
-    "subcategory": "MASCOTAS",
-    "category_path": [
-      "MASCOTAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "HUMERO SUINO GRAN CANI",
-    "price": 7500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/humero-suino-gran-cani-p45243",
     "brand": "",
     "measure": "",
     "category": "MASCOTAS",
@@ -198339,7 +197475,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "SANITARIO MINERAL NIC PARA GATOS 2 KG",
-    "price": 20700.0,
+    "price": 16560.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/81661.png",
     "url": "https://www.supermas.com.py/sanitario-mineral-nic-para-gatos-2-kg-p9689",
@@ -198355,7 +197491,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "SANITARIO MINERAL NIC PARA GATOS 4 KG",
-    "price": 40950.0,
+    "price": 32760.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/81662.png",
     "url": "https://www.supermas.com.py/sanitario-mineral-nic-para-gatos-4-kg-p9690",
@@ -198371,7 +197507,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "SANITARIO MINERAL CLEVER CAT PARA GATOS 2 KG",
-    "price": 26650.0,
+    "price": 17323.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/81663.png",
     "url": "https://www.supermas.com.py/sanitario-mineral-clever-cat-para-gatos-2-kg-p9691",
@@ -198409,22 +197545,6 @@
     "url": "https://www.supermas.com.py/jabon-pulgafin-plus-80-gr-p10369",
     "brand": "",
     "measure": "80 GR",
-    "category": "MASCOTAS",
-    "subcategory": "MASCOTAS",
-    "category_path": [
-      "MASCOTAS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "SHAMPOO DENUCIO SECO 100  GR  REF 2208",
-    "price": 38400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/92112.jpeg",
-    "url": "https://www.supermas.com.py/shampoo-denucio-seco-100-gr-ref-2208-p12326",
-    "brand": "",
-    "measure": "100 GR",
     "category": "MASCOTAS",
     "subcategory": "MASCOTAS",
     "category_path": [
@@ -199603,7 +198723,7 @@
     "site": "Supermas",
     "site_id": "supermas",
     "name": "PIEDRA SANIT.GATOS THE BEST 1,8kg LAVANDA",
-    "price": 23650.0,
+    "price": 18920.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/piedra-sanitgatos-the-best-1-8kg-lavanda-p50509",
@@ -202402,22 +201522,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "KARSTEN TOALLA ROSTRO UNIKA 48X80 BLANCO",
-    "price": 33400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/karsten-toalla-rostro-unika-48x80-blanco-p29314",
-    "brand": "",
-    "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "KARSTEN REPASADOR FRUTAS 46X65",
     "price": 14550.0,
     "currency": "Gs.",
@@ -202905,22 +202009,6 @@
     "url": "https://www.supermas.com.py/exprimidora-1l-ref-150094-p29653",
     "brand": "",
     "measure": "1 LT",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "LICUADORA CLASSIC PLASTICA NARANJA 1,5 CF 999",
-    "price": 106500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/licuadora-classic-plastica-naranja-1-5-cf-999-p29657",
-    "brand": "",
-    "measure": "",
     "category": "NO TRADICIONALES",
     "subcategory": "NO TRADICIONALES",
     "category_path": [
@@ -217170,22 +216258,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PANELART PAVA NÂ12 243",
-    "price": 48900.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/panelart-pava-n-12-243-p47029",
-    "brand": "",
-    "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PANELART VASO 200ML ALUMINIO 257",
     "price": 8500.0,
     "currency": "Gs.",
@@ -226802,22 +225874,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "ZAPATILLA BABY MASC. BM013 ROJO/AZUL Nº 17/24",
-    "price": 21100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/zapatilla-baby-masc-bm013-rojo-azul-n-17-24-p54586",
-    "brand": "",
-    "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ZAPATILLA BABY FEM. BM006 AMARILLO/PINK Nº 17/24",
     "price": 21100.0,
     "currency": "Gs.",
@@ -228450,22 +227506,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PORTA ROLLO DE PAPEL EN METAL",
-    "price": 9400.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/porta-rollo-de-papel-en-metal-p56260",
-    "brand": "",
-    "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "SOMBREROS TELA COLORES VARIOS",
     "price": 15650.0,
     "currency": "Gs.",
@@ -228617,22 +227657,6 @@
     "url": "https://www.supermas.com.py/kepies-para-adultos-p56375",
     "brand": "",
     "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "HOPPIE AUTOSEVANTE 750ML ACERO.INOX.FORRADO LUO",
-    "price": 56500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/hoppie-autosevante-750ml-aceroinoxforrado-luo-p56377",
-    "brand": "",
-    "measure": "750 ML",
     "category": "NO TRADICIONALES",
     "subcategory": "NO TRADICIONALES",
     "category_path": [
@@ -230199,22 +229223,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/zapatilla-havaianas-rojo-apache-378-p58058",
-    "brand": "",
-    "measure": "",
-    "category": "NO TRADICIONALES",
-    "subcategory": "NO TRADICIONALES",
-    "category_path": [
-      "NO TRADICIONALES"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "ZAPATILLA HAVAIANAS ROSA BALLET 356",
-    "price": 34000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/zapatilla-havaianas-rosa-ballet-356-p58060",
     "brand": "",
     "measure": "",
     "category": "NO TRADICIONALES",
@@ -231970,6 +230978,118 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
+    "name": "CRAYOLA FABER OIL PASTEL BLACK EDITION X12UND. REF",
+    "price": 21650.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/147843.jpg",
+    "url": "https://www.supermas.com.py/crayola-faber-oil-pastel-black-edition-x12und-ref-p58855",
+    "brand": "",
+    "measure": "12 UN",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TEMPERA FABER 250 ML VERDE",
+    "price": 16350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/70946.jpg",
+    "url": "https://www.supermas.com.py/tempera-faber-250-ml-verde-p58857",
+    "brand": "",
+    "measure": "250 ML",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "COLA BLANCO FABER 40 ML. REF. 220140",
+    "price": 2600.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/100527.jpg",
+    "url": "https://www.supermas.com.py/cola-blanco-faber-40-ml-ref-220140-p58893",
+    "brand": "",
+    "measure": "40 ML",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "BOLIGRAFO FABER TRIFLOW MULTICOLOR Ref. 340808",
+    "price": 17100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/147880.jpg",
+    "url": "https://www.supermas.com.py/boligrafo-faber-triflow-multicolor-ref-340808-p58895",
+    "brand": "",
+    "measure": "",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "REGLA T ESCOLAR FABER 50CM REF. 457-50A",
+    "price": 22150.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/147881.jpg",
+    "url": "https://www.supermas.com.py/regla-t-escolar-faber-50cm-ref-457-50a-p58896",
+    "brand": "",
+    "measure": "",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "MARCADOR FABER GRIP FINEPEN X10",
+    "price": 27100.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/147883.jpg",
+    "url": "https://www.supermas.com.py/marcador-faber-grip-finepen-x10-p58898",
+    "brand": "",
+    "measure": "",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "TEMPERA FABER AZUL 250ML No. 1641",
+    "price": 16350.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/147884.jpg",
+    "url": "https://www.supermas.com.py/tempera-faber-azul-250ml-no-1641-p58899",
+    "brand": "",
+    "measure": "250 ML",
+    "category": "NO TRADICIONALES",
+    "subcategory": "NO TRADICIONALES",
+    "category_path": [
+      "NO TRADICIONALES"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
     "name": "FOCO PHILIPS CLARA 60W E27.",
     "price": 3650.0,
     "currency": "Gs.",
@@ -232537,6 +231657,22 @@
     "url": "https://www.supermas.com.py/carbon-super-carbon-5kg-p65108",
     "brand": "",
     "measure": "5 KG",
+    "category": "CARBON",
+    "subcategory": "CARBON",
+    "category_path": [
+      "CARBON"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "CARBON SUPER CARBON 2,5kg",
+    "price": 8250.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/carbon-super-carbon-2-5kg-p65109",
+    "brand": "",
+    "measure": "2,5 KG",
     "category": "CARBON",
     "subcategory": "CARBON",
     "category_path": [
@@ -233415,6 +232551,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7375.png",
     "url": "https://www.supermas.com.py/bandejas-d-carton-lelis-panchox30-arpar-p8119",
+    "brand": "",
+    "measure": "",
+    "category": "COTILLON",
+    "subcategory": "COTILLON",
+    "category_path": [
+      "COTILLON"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "BANDEJAS D/CARTON LELYS SUPER PANCHOX30 ARPAR",
+    "price": 5200.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/7376.png",
+    "url": "https://www.supermas.com.py/bandejas-d-carton-lelys-super-panchox30-arpar-p8120",
     "brand": "",
     "measure": "",
     "category": "COTILLON",
@@ -234455,22 +233607,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/pirotin-confesta-kraft-nro-0-p11475",
-    "brand": "",
-    "measure": "",
-    "category": "COTILLON",
-    "subcategory": "COTILLON",
-    "category_path": [
-      "COTILLON"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "PIROTIN CONFESTA NRO.08 -AZUL.",
-    "price": 8450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/pirotin-confesta-nro08-azul-p11476",
     "brand": "",
     "measure": "",
     "category": "COTILLON",
@@ -241842,22 +240978,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "BANDERIN FELIZ AÑO NUEVO",
-    "price": 5750.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/banderin-feliz-ano-nuevo-p57022",
-    "brand": "",
-    "measure": "",
-    "category": "COTILLON",
-    "subcategory": "COTILLON",
-    "category_path": [
-      "COTILLON"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "GLOBOS N 9 MENTALIZADOS LILA BOLSA  X 25",
     "price": 17200.0,
     "currency": "Gs.",
@@ -243522,22 +242642,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "VELA BENGALA BRINDIS X 2 unid",
-    "price": 9200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/vela-bengala-brindis-x-2-unid-p66177",
-    "brand": "",
-    "measure": "2 UN",
-    "category": "COTILLON",
-    "subcategory": "COTILLON",
-    "category_path": [
-      "COTILLON"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "VELA BENGALA TROPICAL  X 2 unid",
     "price": 9200.0,
     "currency": "Gs.",
@@ -243895,6 +242999,22 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/alguisida-manttecnoclor-1lt-p61914",
+    "brand": "",
+    "measure": "1 LT",
+    "category": "PISCINAS",
+    "subcategory": "PISCINAS",
+    "category_path": [
+      "PISCINAS"
+    ]
+  },
+  {
+    "site": "Supermas",
+    "site_id": "supermas",
+    "name": "REDUCTOR PH TECNO CLOR 1LT",
+    "price": 21700.0,
+    "currency": "Gs.",
+    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
+    "url": "https://www.supermas.com.py/reductor-ph-tecno-clor-1lt-p61915",
     "brand": "",
     "measure": "1 LT",
     "category": "PISCINAS",
@@ -244802,22 +243922,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "PEGAMENTO LA GOTITA 2 ML,",
-    "price": 9800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/49540.jpg",
-    "url": "https://www.supermas.com.py/pegamento-la-gotita-2-ml-p5784",
-    "brand": "",
-    "measure": "2 ML",
-    "category": "FERRETERIA",
-    "subcategory": "FERRETERIA",
-    "category_path": [
-      "FERRETERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "ARRANCADOR S-10  PHILIPS",
     "price": 4500.0,
     "currency": "Gs.",
@@ -245255,22 +244359,6 @@
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/cinta-aisladora-10-mts-p32912",
-    "brand": "",
-    "measure": "",
-    "category": "FERRETERIA",
-    "subcategory": "FERRETERIA",
-    "category_path": [
-      "FERRETERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "CAPACITOR PARA VENTILADOR DE TECHO",
-    "price": 7500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/capacitor-para-ventilador-de-techo-p32913",
     "brand": "",
     "measure": "",
     "category": "FERRETERIA",
@@ -247186,22 +246274,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "CANILLA METAL CROMADA 1/2",
-    "price": 37450.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/canilla-metal-cromada-1-2-p53669",
-    "brand": "",
-    "measure": "",
-    "category": "FERRETERIA",
-    "subcategory": "FERRETERIA",
-    "category_path": [
-      "FERRETERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "CANILLA METAL BRONCE 1/2",
     "price": 26200.0,
     "currency": "Gs.",
@@ -247257,22 +246329,6 @@
     "url": "https://www.supermas.com.py/codo-90-roscable-1-2-p53692",
     "brand": "",
     "measure": "",
-    "category": "FERRETERIA",
-    "subcategory": "FERRETERIA",
-    "category_path": [
-      "FERRETERIA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "INFLADOR MANUAL X 1 UN CORINTER",
-    "price": 11800.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/inflador-manual-x-1-un-corinter-p56417",
-    "brand": "",
-    "measure": "1 UN",
     "category": "FERRETERIA",
     "subcategory": "FERRETERIA",
     "category_path": [
@@ -250066,22 +249122,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "CONTENEDOR POTE REDONDO 740",
-    "price": 3500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/contenedor-pote-redondo-740-p38305",
-    "brand": "",
-    "measure": "",
-    "category": "COCINA",
-    "subcategory": "COCINA",
-    "category_path": [
-      "COCINA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "KIT DE 3 PIEZAS 230/390/690ML",
     "price": 8050.0,
     "currency": "Gs.",
@@ -250642,43 +249682,11 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "TABLA DE PICAR GRANDE 45 X 27",
-    "price": 32100.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/tabla-de-picar-grande-45-x-27-p51538",
-    "brand": "",
-    "measure": "",
-    "category": "COCINA",
-    "subcategory": "COCINA",
-    "category_path": [
-      "COCINA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "GUAMPA P/ MATE GRANDE 002 GARIBALDI",
     "price": 33650.0,
     "currency": "Gs.",
     "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
     "url": "https://www.supermas.com.py/guampa-p-mate-grande-002-garibaldi-p51994",
-    "brand": "",
-    "measure": "",
-    "category": "COCINA",
-    "subcategory": "COCINA",
-    "category_path": [
-      "COCINA"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "GUAMPA CORTO FORRO SUBLIMADO 008 GARIBALDI",
-    "price": 23700.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/guampa-corto-forro-sublimado-008-garibaldi-p51999",
     "brand": "",
     "measure": "",
     "category": "COCINA",
@@ -254866,22 +253874,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "BOTELLA CILINDRICA DECORA 970ML CAPIBARA",
-    "price": 14000.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/botella-cilindrica-decora-970ml-capibara-p58765",
-    "brand": "",
-    "measure": "970 ML",
-    "category": "PLASTICOS",
-    "subcategory": "PLASTICOS",
-    "category_path": [
-      "PLASTICOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "BOTELLA ABRE FACIL CASA MAGICA DA GABBY 530ML",
     "price": 11500.0,
     "currency": "Gs.",
@@ -255394,22 +254386,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "CONSERVADORA SOPRANO AZUL 19 lt",
-    "price": 77500.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/conservadora-soprano-azul-19-lt-p66161",
-    "brand": "",
-    "measure": "19 LT",
-    "category": "PLASTICOS",
-    "subcategory": "PLASTICOS",
-    "category_path": [
-      "PLASTICOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "PLATO PLASTICO",
     "price": 11900.0,
     "currency": "Gs.",
@@ -255513,22 +254489,6 @@
     "url": "https://www.supermas.com.py/copa-sm-royal-vino-320ml-p984",
     "brand": "",
     "measure": "320 ML",
-    "category": "VIDRIOS",
-    "subcategory": "VIDRIOS",
-    "category_path": [
-      "VIDRIOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "VASO NADIR CERVEZA 300ml",
-    "price": 6850.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/vaso-nadir-cerveza-300ml-p5609",
-    "brand": "",
-    "measure": "300 ML",
     "category": "VIDRIOS",
     "subcategory": "VIDRIOS",
     "category_path": [
@@ -255906,22 +254866,6 @@
   {
     "site": "Supermas",
     "site_id": "supermas",
-    "name": "COPA BRILLANCE CHAMPAGNE 220ML",
-    "price": 11200.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/copa-brillance-champagne-220ml-p49388",
-    "brand": "",
-    "measure": "220 ML",
-    "category": "VIDRIOS",
-    "subcategory": "VIDRIOS",
-    "category_path": [
-      "VIDRIOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
     "name": "COPA CHAMPAGNE DELICATE 180ML",
     "price": 10500.0,
     "currency": "Gs.",
@@ -256025,22 +254969,6 @@
     "url": "https://www.supermas.com.py/tazas-de-colores-varios-p55896",
     "brand": "",
     "measure": "",
-    "category": "VIDRIOS",
-    "subcategory": "VIDRIOS",
-    "category_path": [
-      "VIDRIOS"
-    ]
-  },
-  {
-    "site": "Supermas",
-    "site_id": "supermas",
-    "name": "COPA SM ROYAL 185 ML",
-    "price": 7300.0,
-    "currency": "Gs.",
-    "image": "https://supermas.cdn1.dattamax.com/userfiles/images/productos/448/sin-imagen.png",
-    "url": "https://www.supermas.com.py/copa-sm-royal-185-ml-p55972",
-    "brand": "",
-    "measure": "185 ML",
     "category": "VIDRIOS",
     "subcategory": "VIDRIOS",
     "category_path": [
